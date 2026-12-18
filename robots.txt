@@ -1,0 +1,13 @@
+# PlanRoad Tools — 셀러 마진 계산기 robots.txt
+
+User-agent: *
+Allow: /
+
+# Google AdSense 크롤러(광고 게재 심사) 허용
+User-agent: Mediapartners-Google
+Allow: /
+
+User-agent: AdsBot-Google
+Allow: /
+
+Sitemap: https://cigcc888-oss.github.io/sitemap.xml

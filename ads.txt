@@ -1,0 +1,2 @@
+# ads.txt — PlanRoad Tools (셀러 마진 계산기) · Google AdSense
+google.com, pub-6139395021940745, DIRECT, f08c47fec0942fa0
