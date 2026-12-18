@@ -1,0 +1,1091 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Creator &amp; Seller Fee Calculator — Gumroad, Etsy, Amazon KDP, eBay &amp; Payoneer Payouts | PlanRoad Tools</title>
+  <meta name="description" content="Free calculator for digital creators and online sellers: see your real take-home from Gumroad, Etsy, Amazon KDP and eBay after per-order fees, delivery and printing costs, then convert USD→KRW or EUR→USD with Payoneer fees included.">
+  <meta name="keywords" content="Gumroad fee calculator, Etsy fee calculator, Amazon KDP royalty calculator, eBay fee calculator, Payoneer fee calculator, USD to KRW, EUR to USD, seller margin calculator, creator payout calculator, take-home pay calculator">
+  <meta name="author" content="PlanRoad Tools">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#0f766e">
+  <link rel="canonical" href="https://cigcc888-oss.github.io/en/">
+  <link rel="alternate" hreflang="ko" href="https://cigcc888-oss.github.io/">
+  <link rel="alternate" hreflang="en" href="https://cigcc888-oss.github.io/en/">
+  <link rel="alternate" hreflang="x-default" href="https://cigcc888-oss.github.io/">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="PlanRoad Tools">
+  <meta property="og:title" content="Creator &amp; Seller Fee Calculator — Gumroad, Etsy, KDP, eBay, Payoneer">
+  <meta property="og:description" content="See what really lands in your bank account: platform fees, KDP delivery and printing costs, and Payoneer conversion fees (USD→KRW, EUR→USD) in one free calculator.">
+  <meta property="og:url" content="https://cigcc888-oss.github.io/en/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Creator &amp; Seller Fee Calculator — PlanRoad Tools">
+  <meta name="twitter:description" content="Real take-home for Gumroad, Etsy, Amazon KDP and eBay sales — with Payoneer fees and FX included.">
+
+  <!-- Google AdSense (publisher ID: ca-pub-6139395021940745) -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6139395021940745" crossorigin="anonymous"></script>
+  <meta name="google-adsense-account" content="ca-pub-6139395021940745">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://cigcc888-oss.github.io/en/#website",
+        "url": "https://cigcc888-oss.github.io/en/",
+        "name": "PlanRoad Tools — Creator & Seller Fee Calculator",
+        "inLanguage": "en",
+        "publisher": { "@id": "https://cigcc888-oss.github.io/#organization" }
+      },
+      {
+        "@type": "WebApplication",
+        "@id": "https://cigcc888-oss.github.io/en/#app",
+        "name": "Creator & Seller Fee Calculator",
+        "url": "https://cigcc888-oss.github.io/en/",
+        "applicationCategory": "FinanceApplication",
+        "applicationSubCategory": "Fee and payout calculator",
+        "operatingSystem": "Any modern web browser (desktop and mobile)",
+        "browserRequirements": "Requires JavaScript",
+        "inLanguage": "en",
+        "isAccessibleForFree": true,
+        "description": "Calculates real take-home pay from Gumroad, Etsy, Amazon KDP and eBay sales after platform fees, delivery and printing costs, plus Payoneer withdrawal and currency conversion fees for USD→KRW and EUR→USD.",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "featureList": [
+          "Gumroad fee calculator (Direct and Discover)",
+          "Etsy fee calculator (US and South Korea payout accounts)",
+          "Amazon KDP royalty calculator (eBook 70%/35%, paperback, Expanded Distribution)",
+          "eBay final value fee and international fee calculator",
+          "Payoneer payout and FX calculator (USD→KRW, EUR→USD, EUR→KRW)",
+          "Six-platform payout comparison"
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://cigcc888-oss.github.io/en/#breadcrumb",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://cigcc888-oss.github.io/en/" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://cigcc888-oss.github.io/en/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why does Etsy take more than the 6.5% transaction fee?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Etsy charges 6.5% of the order total, plus an Etsy Payments processing fee that depends on your bank country (3% + $0.25 for the United States, 6.5% + $0.30 for South Korea), plus $0.20 per listing. For a US seller that adds up to about 9.5% + $0.45 per order; for a South Korean payout account it is about 13% + $0.50. Offsite Ads (12–15%) and a 2.5% currency conversion fee can add more." }
+          },
+          {
+            "@type": "Question",
+            "name": "Is Gumroad Discover's 30% fee ever cheaper than direct sales?",
+            "acceptedAnswer": { "@type": "Answer", "text": "For a low-priced product it can be. A direct Gumroad sale costs 10% + $0.50 plus 2.9% + $0.30 card processing, which is 12.9% + $0.80. Discover is a flat 30%. The two are equal at $4.68 (0.30x = 0.129x + $0.80). Below $4.68 the 30% Discover fee is slightly cheaper; above it, direct sales keep more." }
+          },
+          {
+            "@type": "Question",
+            "name": "How is the Amazon KDP 70% eBook royalty calculated?",
+            "acceptedAnswer": { "@type": "Answer", "text": "On Amazon.com the 70% royalty applies to list prices from $2.99 to $12.99 (expanded from $9.99 on July 7, 2026). Royalty = 70% × (list price − delivery cost). Delivery cost is $0.15 per MB on Amazon.com, with a $0.01 minimum. For a $5.99 book with a 2 MB file: $0.30 delivery, then 70% × $5.69 = $3.98 per sale. Outside the price band, KDP pays 35% of list price." }
+          },
+          {
+            "@type": "Question",
+            "name": "Why is my KDP paperback royalty lower than 60% of the list price?",
+            "acceptedAnswer": { "@type": "Answer", "text": "The paperback royalty is (royalty rate × list price) − printing cost. On Amazon.com the rate is 60% for list prices of $9.99 or more and 50% for $9.98 or less. Printing cost depends on page count, ink and trim: for example, a 250-page black-ink regular-trim paperback costs $1.00 + 250 × $0.012 = $4.00. At $14.99: 60% × $14.99 − $4.00 = $4.99 per sale." }
+          },
+          {
+            "@type": "Question",
+            "name": "Which eBay fees apply to international sales?",
+            "acceptedAnswer": { "@type": "Answer", "text": "eBay charges a final value fee of 13.6% on most categories (Books & Magazines 15.3%), plus $0.40 per order over $10 ($0.30 for orders up to $10). Sellers registered in South Korea also pay a 1.45% international fee (US-registered sellers pay 1.65%, waived when eBay International Shipping is used). eBay also builds a 3.25% currency conversion fee into payouts for sellers registered in Korea or Japan." }
+          },
+          {
+            "@type": "Question",
+            "name": "When is Payoneer's 0.5% + $1.50 route cheaper than a 1.2% withdrawal?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Payoneer quotes local-currency bank withdrawals at 1.2%–4% depending on your account. Converting your USD balance to KRW at 0.5% and then withdrawing for $1.50 costs less once the payout is above $214.29: $1.50 ÷ (1.2% − 0.5%) = $214.29. Below that amount the percentage-based direct withdrawal is cheaper." }
+          },
+          {
+            "@type": "Question",
+            "name": "Which exchange rates does the calculator use?",
+            "acceptedAnswer": { "@type": "Answer", "text": "The defaults are indicative rates for December 18, 2026: ₩1,341.80 per $1, $1.0737 per €1, and a EUR→KRW cross rate of ₩1,440.70 (1,341.80 × 1.0737). Every rate field is editable, so enter the rate your bank or Payoneer quotes you before confirming a conversion." }
+          },
+          {
+            "@type": "Question",
+            "name": "Are fees also charged on shipping and tax?",
+            "acceptedAnswer": { "@type": "Answer", "text": "It depends on the platform. Etsy's transaction and payment processing fees are calculated on the order total including shipping and gift wrap; eBay's final value fee applies to the total the buyer pays including shipping and tax; Gumroad's fee is per transaction including sales tax. If shipping is a large part of your price, add it to the sale price in the calculator and keep your actual cost in the cost or other-cost fields." }
+          },
+          {
+            "@type": "Question",
+            "name": "Is my input stored or sent anywhere?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No. Every calculation runs in your browser and is never sent to a server. Inputs are saved only in your browser's localStorage so they are still there when you come back; the Reset buttons clear them back to defaults." }
+          },
+          {
+            "@type": "Question",
+            "name": "How current are these rates, and how do I report a change?",
+            "acceptedAnswer": { "@type": "Answer", "text": "All fee data was checked against each platform's official pricing or help pages on December 18, 2026. Platforms can change fees or add category exceptions at any time, so every rate field is editable and you should confirm the latest notice in your seller dashboard before pricing. To report a change or an error, email contact@byulun.com." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="PlanRoad Tools home">
+        <span class="logo-mark" aria-hidden="true">$</span>
+        <span class="logo-text">
+          <small>PlanRoad Tools</small>
+          <b>Creator Fee Calculator</b>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Main menu">
+        <a href="#calculator" class="is-current">Calculator</a>
+        <a href="#compare">Compare</a>
+        <a href="#guide">Fee guide</a>
+        <a href="#faq">FAQ</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <span class="lang-switch" aria-label="Language">
+        <a href="../index.html" hreflang="ko" lang="ko">KO</a><a href="index.html" class="is-current" aria-current="page" hreflang="en" lang="en">EN</a>
+      </span>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ================= Hero ================= -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-badge"><span class="dot" aria-hidden="true"></span>Fee data checked December 18, 2026</span>
+          <h1>Creator &amp; seller <span class="accent">fee calculator</span><br>See what actually lands in your bank</h1>
+          <p class="hero-lead">
+            Work out the real payout from <strong>Gumroad, Etsy, Amazon KDP and eBay</strong> — including per-order fees,
+            KDP delivery and printing costs — then see exactly what arrives after <strong>Payoneer</strong> withdrawal and
+            currency conversion fees for <strong>USD→KRW</strong> and <strong>EUR→USD</strong>.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#calculator" data-goto-tab="platform">Platform payout calculator</a>
+            <a class="btn btn-secondary" href="#calculator" data-goto-tab="kdp">Amazon KDP royalty</a>
+            <a class="btn btn-secondary" href="#calculator" data-goto-tab="fx">Payoneer FX</a>
+          </div>
+          <ul class="hero-chips">
+            <li>Free, no sign-up</li>
+            <li>Runs in your browser</li>
+            <li>Every fee rate editable</li>
+            <li>Mobile friendly</li>
+          </ul>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-card">
+            <div class="hero-card-top"><span>Example · Gumroad $4.99</span><span class="pill">Live math</span></div>
+            <div class="hero-card-amount">₩4,701</div>
+            <div class="hero-card-sub">Gumroad 12.9% + $0.80 → $3.55 left · Payoneer 1.2% → $3.50 · at ₩1,341.80/USD</div>
+            <div class="hero-bars">
+              <div class="hero-bar"><span>Sale</span><i style="--w:100%"></i><span>$4.99</span></div>
+              <div class="hero-bar neg"><span>Fees</span><i style="--w:30%"></i><span>−$1.49</span></div>
+              <div class="hero-bar neg"><span>Payout</span><i style="--w:1%"></i><span>−$0.04</span></div>
+              <div class="hero-bar"><span>Net</span><i style="--w:70%"></i><span>$3.50</span></div>
+            </div>
+          </div>
+          <div class="hero-float">Take-home <b>70.2%</b> · Total fees <b>29.8%</b></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <!-- ===== Ad slot: top leaderboard =====
+           After creating an ad unit in AdSense, replace data-ad-slot with the real unit ID and uncomment this block. (Auto ads can serve without it.)
+           <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-6139395021940745" data-ad-slot="0000000001" data-ad-format="auto" data-full-width-responsive="true"></ins>
+           <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      -->
+      <div class="ad-slot" role="complementary" aria-label="Advertising area">
+        <span>Ad space · Google AdSense (top leaderboard)</span>
+      </div>
+    </div>
+
+    <!-- ================= Calculators ================= -->
+    <section class="section section-tight" id="calculator">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Free calculators</span>
+          <h2>Three calculators. One honest number.</h2>
+          <p class="section-desc">Pick a preset, then adjust any rate to match your account, category or country. Results update as you type, and nothing leaves your browser.</p>
+        </div>
+
+        <div class="calc-tabs" role="tablist" aria-label="Calculator type">
+          <button type="button" class="calc-tab is-active" id="tab-platform" role="tab" aria-selected="true" aria-controls="panel-platform" data-tab="platform"><span class="tab-ico" aria-hidden="true">$</span>Platform payout</button>
+          <button type="button" class="calc-tab" id="tab-kdp" role="tab" aria-selected="false" aria-controls="panel-kdp" data-tab="kdp" tabindex="-1"><span class="tab-ico" aria-hidden="true">K</span>Amazon KDP royalty</button>
+          <button type="button" class="calc-tab" id="tab-fx" role="tab" aria-selected="false" aria-controls="panel-fx" data-tab="fx" tabindex="-1"><span class="tab-ico" aria-hidden="true">⇄</span>Payoneer FX</button>
+        </div>
+
+        <!-- ============ 1. Platform payout calculator ============ -->
+        <div class="calc-panel" id="panel-platform" role="tabpanel" aria-labelledby="tab-platform">
+          <div class="calc-grid">
+            <form class="calc-inputs card" id="platform-form" autocomplete="off" novalidate onsubmit="return false;">
+              <div class="card-head">
+                <h3><span class="step">1</span>Sale details</h3>
+              </div>
+
+              <div class="field">
+                <label for="p-platform">Platform</label>
+                <select id="p-platform" name="platform"></select>
+              </div>
+              <p class="field-hint" id="p-platform-note">Choose a platform to see which fees are included.</p>
+
+              <div class="field-grid">
+                <div class="field">
+                  <label for="p-sale">Sale price <span class="opt">(USD)</span></label>
+                  <input type="text" id="p-sale" name="sale" value="4.99" inputmode="decimal">
+                </div>
+                <div class="field">
+                  <label for="p-cost">Product cost <span class="opt">(USD, optional)</span></label>
+                  <input type="text" id="p-cost" name="cost" value="0" inputmode="decimal">
+                </div>
+                <div class="field">
+                  <label for="p-other">Other costs per sale <span class="opt">(USD)</span></label>
+                  <input type="text" id="p-other" name="other" value="0" inputmode="decimal">
+                </div>
+                <div class="field">
+                  <label for="p-fx">FX rate <span class="opt">(KRW per USD)</span></label>
+                  <input type="text" id="p-fx" name="fx" value="1,341.80" inputmode="decimal">
+                </div>
+              </div>
+
+              <div class="field-grid three" style="margin-top:12px">
+                <div class="field">
+                  <label for="p-fee-rate">Platform fee rate (%)</label>
+                  <input type="text" id="p-fee-rate" name="feeRate" value="12.9" inputmode="decimal">
+                </div>
+                <div class="field">
+                  <label for="p-fee-fixed">Fixed fee per sale ($)</label>
+                  <input type="text" id="p-fee-fixed" name="feeFixed" value="0.80" inputmode="decimal">
+                </div>
+                <div class="field">
+                  <label for="p-payout-method">Payout method</label>
+                  <select id="p-payout-method" name="payoutMethod">
+                    <option value="direct">Payoneer → KRW bank (1.2%)</option>
+                    <option value="twostep">Convert 0.5% + $1.50 withdrawal</option>
+                    <option value="none">No payout fee (already in USD)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="field-row" style="margin-top:12px">
+                <div class="field" id="p-payout-rate-wrap">
+                  <label for="p-payout-rate">Payoneer payout fee (%)</label>
+                  <input type="text" id="p-payout-rate" name="payoutRate" value="1.2" inputmode="decimal">
+                </div>
+              </div>
+              <p class="field-hint">Payoneer local-bank withdrawals are quoted at 1.2%–4% depending on your account; the 0.5% + $1.50 route wins above $214.29 per payout.</p>
+
+              <div class="example-row">
+                <span>Try an example</span>
+                <button type="button" class="chip" data-p-example="gumroad">Gumroad $4.99</button>
+                <button type="button" class="chip" data-p-example="etsy">Etsy $24.99</button>
+                <button type="button" class="chip" data-p-example="ebay">eBay $49.99</button>
+                <button type="button" class="chip" data-p-example="kdp">KDP $5.99</button>
+                <button type="button" class="chip ghost" id="p-reset">Reset</button>
+              </div>
+            </form>
+
+            <aside class="calc-results card" aria-live="polite" aria-label="Platform payout results">
+              <div class="result-top">
+                <span class="result-label">Net payout in KRW</span>
+                <span class="badge badge--good" id="p-badge">Standard</span>
+              </div>
+              <div class="big-number is-positive" id="p-net-krw">₩4,701</div>
+              <p class="big-sub" id="p-net-sub">Net $3.50 after fees · take-home 70.2% · rate 1,341.80 KRW/USD</p>
+
+              <div class="stat-grid">
+                <div class="stat">
+                  <span>Take-home rate</span>
+                  <strong id="p-net-rate">70.2%</strong>
+                  <small>Net payout ÷ sale price</small>
+                </div>
+                <div class="stat">
+                  <span>Total fee rate</span>
+                  <strong id="p-total-fee-rate">29.8%</strong>
+                  <small>Platform + payout fees</small>
+                </div>
+                <div class="stat">
+                  <span>Net payout (USD)</span>
+                  <strong id="p-net-usd">$3.50</strong>
+                  <small>After platform &amp; payout fees</small>
+                </div>
+                <div class="stat">
+                  <span>Payout fee</span>
+                  <strong id="p-stat-payout">$0.04</strong>
+                  <small>Payoneer withdrawal</small>
+                </div>
+                <div class="stat wide">
+                  <span id="p-profit-label">Profit after product costs (no cost entered)</span>
+                  <strong id="p-profit-krw">₩4,701</strong>
+                  <small><span id="p-profit-usd">$3.50</span> · <span id="p-profit-sub">Profit margin 70.2% of the sale price</span></small>
+                </div>
+              </div>
+
+              <details class="breakdown" open>
+                <summary>See the full breakdown</summary>
+                <dl class="breakdown-list">
+                  <div>
+                    <dt>Sale price</dt>
+                    <dd id="p-bd-sale">$4.99</dd>
+                  </div>
+                  <div>
+                    <dt>Platform fee <small id="p-bd-platform-note">12.9% + $0.80</small></dt>
+                    <dd id="p-bd-platform">$1.44</dd>
+                  </div>
+                  <div>
+                    <dt>After platform fees</dt>
+                    <dd id="p-bd-after">$3.55</dd>
+                  </div>
+                  <div>
+                    <dt>Payoneer payout fee <small id="p-bd-payout-note">Direct withdrawal 1.2%</small></dt>
+                    <dd id="p-bd-payout">$0.04</dd>
+                  </div>
+                  <div>
+                    <dt>Net payout in USD</dt>
+                    <dd id="p-bd-net-usd">$3.50</dd>
+                  </div>
+                  <div>
+                    <dt>Gross sale in KRW <small>sale × FX rate</small></dt>
+                    <dd id="p-bd-gross-krw">₩6,696</dd>
+                  </div>
+                  <div>
+                    <dt>Net payout in KRW</dt>
+                    <dd id="p-bd-net-krw">₩4,701</dd>
+                  </div>
+                  <div>
+                    <dt>Product + other costs</dt>
+                    <dd id="p-bd-cost">$0.00</dd>
+                  </div>
+                  <div>
+                    <dt>Profit after costs (USD)</dt>
+                    <dd id="p-bd-profit-usd">$3.50</dd>
+                  </div>
+                  <div>
+                    <dt>Profit after costs (KRW)</dt>
+                    <dd id="p-bd-profit-krw">₩4,701</dd>
+                  </div>
+                </dl>
+              </details>
+              <p class="result-note">All calculations run inside this browser; nothing is sent to a server. Fees are indicative — edit any rate to match your account.</p>
+            </aside>
+          </div>
+        </div>
+
+        <!-- ============ 2. Amazon KDP royalty calculator ============ -->
+        <div class="calc-panel" id="panel-kdp" role="tabpanel" aria-labelledby="tab-kdp" hidden>
+          <div class="calc-grid">
+            <form class="calc-inputs card" id="kdp-form" autocomplete="off" novalidate onsubmit="return false;">
+              <div class="card-head">
+                <h3><span class="step">2</span>Amazon KDP book details</h3>
+              </div>
+
+              <div class="field-row">
+                <div class="field">
+                  <label for="k-format">Format &amp; royalty option</label>
+                  <select id="k-format" name="format"></select>
+                </div>
+                <div class="field">
+                  <label for="k-list">List price <span class="opt">(USD, before tax)</span></label>
+                  <input type="text" id="k-list" name="listPrice" value="5.99" inputmode="decimal">
+                </div>
+              </div>
+
+              <div class="field-row" id="k-ebook-row" style="margin-top:12px">
+                <div class="field">
+                  <label for="k-file">File size <span class="opt">(MB)</span></label>
+                  <input type="text" id="k-file" name="fileMB" value="2" inputmode="decimal">
+                </div>
+                <div class="field">
+                  <label for="k-delivery">Delivery cost per MB <span class="opt">($)</span></label>
+                  <input type="text" id="k-delivery" name="deliveryPerMB" value="0.15" inputmode="decimal">
+                </div>
+              </div>
+
+              <div class="field-row" id="k-print-row" style="margin-top:12px" hidden>
+                <div class="field">
+                  <label for="k-pages">Page count</label>
+                  <input type="text" id="k-pages" name="pages" value="250" inputmode="numeric">
+                </div>
+                <div class="field">
+                  <label for="k-ink-trim">Ink &amp; trim size</label>
+                  <select id="k-ink-trim" name="inkTrim">
+                    <option value="black-regular">Black ink · Regular trim</option>
+                    <option value="black-large">Black ink · Large trim</option>
+                    <option value="premium-regular">Premium color · Regular trim</option>
+                    <option value="premium-large">Premium color · Large trim</option>
+                    <option value="standard-regular">Standard color · Regular trim</option>
+                    <option value="standard-large">Standard color · Large trim</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="field-grid three" style="margin-top:12px">
+                <div class="field">
+                  <label for="k-other">Other cost per sale <span class="opt">(USD)</span></label>
+                  <input type="text" id="k-other" name="other" value="0" inputmode="decimal">
+                </div>
+                <div class="field">
+                  <label for="k-payout-method">Payout method</label>
+                  <select id="k-payout-method" name="payoutMethod">
+                    <option value="direct">Payoneer → KRW bank (1.2%)</option>
+                    <option value="twostep">Convert 0.5% + $1.50 withdrawal</option>
+                    <option value="none">No payout fee (already in USD)</option>
+                  </select>
+                </div>
+                <div class="field" id="k-payout-rate-wrap">
+                  <label for="k-payout-rate">Payoneer fee (%)</label>
+                  <input type="text" id="k-payout-rate" name="payoutRate" value="1.2" inputmode="decimal">
+                </div>
+              </div>
+
+              <div class="field-row" style="margin-top:12px">
+                <div class="field">
+                  <label for="k-fx">FX rate <span class="opt">(KRW per USD)</span></label>
+                  <input type="text" id="k-fx" name="fx" value="1,341.80" inputmode="decimal">
+                </div>
+              </div>
+
+              <p class="field-hint">Amazon.com rates in USD, checked December 18, 2026: eBook 70% for $2.99–$12.99 (delivery cost deducted) or 35% outside that band; paperback 60% at $9.99+ (50% at $9.98 or less) minus printing cost; Expanded Distribution 40%. VAT/sales tax and returns are not modeled.</p>
+
+              <div class="example-row">
+                <span>Try an example</span>
+                <button type="button" class="chip" data-k-example="ebook-5-99">eBook $5.99 · 2 MB</button>
+                <button type="button" class="chip" data-k-example="ebook-9-99">eBook $9.99 · 1 MB</button>
+                <button type="button" class="chip" data-k-example="paperback">Paperback $14.99</button>
+                <button type="button" class="chip ghost" id="k-reset">Reset</button>
+              </div>
+            </form>
+
+            <aside class="calc-results card" aria-live="polite" aria-label="KDP royalty results">
+              <div class="result-top">
+                <span class="result-label">Royalty per sale</span>
+                <span class="badge badge--good" id="k-badge">70% royalty</span>
+              </div>
+              <div class="big-number is-positive" id="k-royalty">$3.98</div>
+              <p class="big-sub" id="k-royalty-sub">Effective royalty 66.4% of list price · take-home after payout $3.93</p>
+              <p class="inline-note" id="k-warning" hidden></p>
+
+              <div class="stat-grid">
+                <div class="stat">
+                  <span>Effective royalty</span>
+                  <strong id="k-eff-rate">66.4%</strong>
+                  <small>Royalty ÷ list price</small>
+                </div>
+                <div class="stat">
+                  <span>Delivery / print cost</span>
+                  <strong id="k-cost-per-sale">$0.30</strong>
+                  <small>Deducted from royalty</small>
+                </div>
+                <div class="stat">
+                  <span>Take-home (USD)</span>
+                  <strong id="k-net-usd">$3.93</strong>
+                  <small>After Payoneer fee</small>
+                </div>
+                <div class="stat">
+                  <span>Take-home (KRW)</span>
+                  <strong id="k-net-krw">₩5,276</strong>
+                  <small>At the FX rate above</small>
+                </div>
+                <div class="stat wide">
+                  <span>Net after other costs</span>
+                  <strong id="k-profit-krw">₩5,276</strong>
+                  <small id="k-profit-sub">Royalty minus payout fee. Add other costs to include them.</small>
+                </div>
+              </div>
+
+              <details class="breakdown" open>
+                <summary>See the full breakdown</summary>
+                <dl class="breakdown-list">
+                  <div>
+                    <dt>List price</dt>
+                    <dd id="k-bd-list">$5.99</dd>
+                  </div>
+                  <div>
+                    <dt>Royalty rule</dt>
+                    <dd id="k-bd-rate">70% royalty</dd>
+                  </div>
+                  <div>
+                    <dt>Royalty before payout</dt>
+                    <dd id="k-bd-royalty">$3.98</dd>
+                  </div>
+                  <div>
+                    <dt id="k-bd-cost-label">Delivery cost (2 MB × $0.15/MB)</dt>
+                    <dd id="k-bd-cost">$0.30</dd>
+                  </div>
+                  <div>
+                    <dt>Payout fee <small id="k-bd-fee-label">Direct withdrawal 1.2%</small></dt>
+                    <dd id="k-bd-fee">$0.05</dd>
+                  </div>
+                  <div>
+                    <dt>Net payout (USD)</dt>
+                    <dd id="k-bd-net-usd">$3.93</dd>
+                  </div>
+                  <div>
+                    <dt>Net payout (KRW)</dt>
+                    <dd id="k-bd-net-krw">₩5,276</dd>
+                  </div>
+                  <div>
+                    <dt>Other costs per sale</dt>
+                    <dd id="k-bd-other">$0.00</dd>
+                  </div>
+                  <div>
+                    <dt>Net after other costs (KRW)</dt>
+                    <dd id="k-bd-profit-krw">₩5,276</dd>
+                  </div>
+                </dl>
+              </details>
+              <p class="result-note">Figures follow Amazon.com KDP help pages (eBook royalties, paperback royalty and printing cost) as of December 18, 2026. Other marketplaces use different currencies and printing rates.</p>
+            </aside>
+          </div>
+        </div>
+
+        <!-- ============ 3. Payoneer FX & payout calculator ============ -->
+        <div class="calc-panel" id="panel-fx" role="tabpanel" aria-labelledby="tab-fx" hidden>
+          <div class="calc-grid">
+            <form class="calc-inputs card" id="fx-form" autocomplete="off" novalidate onsubmit="return false;">
+              <div class="card-head">
+                <h3><span class="step">3</span>Payoneer conversion details</h3>
+              </div>
+
+              <div class="field-row">
+                <div class="field">
+                  <label for="f-amount">Amount</label>
+                  <input type="text" id="f-amount" name="amount" value="500" inputmode="decimal">
+                </div>
+                <div class="field">
+                  <label for="f-pair">Currency pair</label>
+                  <select id="f-pair" name="pair"></select>
+                </div>
+              </div>
+
+              <div class="field-row" style="margin-top:12px">
+                <div class="field">
+                  <label for="f-rate">Exchange rate <span class="opt">(target per 1 unit)</span></label>
+                  <input type="text" id="f-rate" name="rate" value="1,341.80" inputmode="decimal">
+                </div>
+                <div class="field">
+                  <label for="f-method">Payoneer fee method</label>
+                  <select id="f-method" name="method"></select>
+                </div>
+              </div>
+
+              <div class="field-row" style="margin-top:12px">
+                <div class="field">
+                  <label for="f-fee-rate">Fee rate (%)</label>
+                  <input type="text" id="f-fee-rate" name="feeRate" value="1.2" inputmode="decimal">
+                </div>
+                <div class="field">
+                  <label for="f-fee-fixed">Fixed fee <span class="opt">(in source currency)</span></label>
+                  <input type="text" id="f-fee-fixed" name="fixedFee" value="0" inputmode="decimal">
+                </div>
+              </div>
+              <p class="field-hint">Default rates (Dec 18, 2026): ₩1,341.80 per $1; $1.0737 per €1; EUR→KRW cross rate ₩1,440.70. Payoneer: local-bank withdrawal 1.2%–4% all-in, balance conversion 0.5%, or convert 0.5% then withdraw for $1.50. Editing a fee field switches the method to Custom.</p>
+
+              <div class="example-row">
+                <span>Quick reset</span>
+                <span class="field-hint-inline">USD→KRW $500 at 1.2% direct withdrawal</span>
+                <button type="button" class="chip ghost" id="f-reset">Reset</button>
+              </div>
+            </form>
+
+            <aside class="calc-results card" aria-live="polite" aria-label="Payoneer FX results">
+              <div class="result-top">
+                <span class="result-label">You receive</span>
+                <span class="badge badge--good">Payoneer fees applied</span>
+              </div>
+              <div class="big-number is-positive" id="f-received">₩662,849</div>
+              <p class="big-sub" id="f-received-sub">$500.00 → ₩662,849 · rate 1,341.80 · total fee 1.20%</p>
+
+              <div class="stat-grid">
+                <div class="stat">
+                  <span>Effective fee</span>
+                  <strong id="f-eff-fee">1.20%</strong>
+                  <small>Fee ÷ amount</small>
+                </div>
+                <div class="stat">
+                  <span>Fee</span>
+                  <strong id="f-stat-fee">$6.00</strong>
+                  <small>Payoneer charge</small>
+                </div>
+                <div class="stat">
+                  <span>Exchange rate</span>
+                  <strong id="f-rate-out">1,341.80</strong>
+                  <small>Editable reference rate</small>
+                </div>
+                <div class="stat">
+                  <span>Net before conversion</span>
+                  <strong id="f-net">$494.00</strong>
+                  <small>Amount minus fee</small>
+                </div>
+              </div>
+
+              <details class="breakdown" open>
+                <summary>See the full breakdown</summary>
+                <dl class="breakdown-list">
+                  <div>
+                    <dt>Amount sent</dt>
+                    <dd id="f-bd-amount">$500.00</dd>
+                  </div>
+                  <div>
+                    <dt>Exchange rate</dt>
+                    <dd id="f-bd-rate">1 USD = 1,341.80 KRW</dd>
+                  </div>
+                  <div>
+                    <dt>Value before fees</dt>
+                    <dd id="f-bd-gross">₩670,900</dd>
+                  </div>
+                  <div>
+                    <dt>Payoneer fee <small id="f-bd-fee-label">Direct withdrawal to local bank 1.2%</small></dt>
+                    <dd id="f-bd-fee">$6.00</dd>
+                  </div>
+                  <div>
+                    <dt>Net amount</dt>
+                    <dd id="f-bd-net">$494.00</dd>
+                  </div>
+                  <div>
+                    <dt>Converted amount</dt>
+                    <dd id="f-bd-received">₩662,849</dd>
+                  </div>
+                </dl>
+              </details>
+
+              <div id="f-compare-wrap" style="margin-top:16px">
+                <h3 style="font-size:14px;margin:0 0 8px">Direct withdrawal vs balance conversion</h3>
+                <div class="table-wrap" style="box-shadow:none">
+                  <table class="fx-compare">
+                    <thead>
+                      <tr>
+                        <th scope="col">Method</th>
+                        <th scope="col">Fee</th>
+                        <th scope="col">Net</th>
+                        <th scope="col">You receive</th>
+                      </tr>
+                    </thead>
+                    <tbody id="f-compare-body"></tbody>
+                  </table>
+                </div>
+                <p class="section-note" id="f-threshold-note">Break-even: the 0.5% + $1.50 route is cheaper than a 1.2% direct withdrawal above $214.29 per payout.</p>
+              </div>
+              <p class="result-note">Exchange rates are indicative for December 18, 2026. Payoneer shows the exact rate and fee before you confirm any conversion or withdrawal.</p>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Comparison ================= -->
+    <section class="section" id="compare">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Platform comparison</span>
+          <h2>One sale, six platforms — which keeps the most?</h2>
+          <p class="section-desc">Uses the sale price, costs and payout settings from the Platform payout tab, then applies each platform's fee preset. Press “Apply” to load that platform into the calculator.</p>
+        </div>
+        <div class="table-wrap">
+          <table class="compare-table" aria-describedby="compare-basis">
+            <thead>
+              <tr>
+                <th scope="col">Platform</th>
+                <th scope="col">Platform fee</th>
+                <th scope="col">Payout fee</th>
+                <th scope="col">Net (USD)</th>
+                <th scope="col">Net (KRW)</th>
+                <th scope="col">Take-home</th>
+                <th scope="col">Profit (USD)</th>
+                <th scope="col">Apply</th>
+              </tr>
+            </thead>
+            <tbody id="compare-body">
+              <!-- Filled by en-app.js -->
+            </tbody>
+          </table>
+        </div>
+        <p class="section-note" id="compare-basis">Loading your inputs…</p>
+        <p class="table-footnote">
+          ※ Assumes each platform's standard first-tier rate and a Payoneer payout to a local KRW bank account (unless changed above). Etsy and eBay rates differ by seller country; Gumroad Discover is the 30% marketplace rate. KDP royalties depend on price band, file size and printing cost — use the Amazon KDP royalty tab for an exact figure. All amounts are estimates.
+        </p>
+      </div>
+    </section>
+
+    <div class="container">
+      <!-- ===== Ad slot: mid-article =====
+           After creating an ad unit in AdSense, replace data-ad-slot with the real unit ID and uncomment this block. (Auto ads can serve without it.)
+           <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-6139395021940745" data-ad-slot="0000000002" data-ad-format="auto" data-full-width-responsive="true"></ins>
+           <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      -->
+      <div class="ad-slot" role="complementary" aria-label="Advertising area">
+        <span>Ad space · Google AdSense (in-article)</span>
+      </div>
+    </div>
+
+    <!-- ================= Fee guide ================= -->
+    <section class="section" id="guide">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Fee guide</span>
+          <h2>2026 platform fees at a glance</h2>
+          <p class="section-desc">Compiled from each platform's official pricing and help pages, checked December 18, 2026. Rates vary by category, account and country — confirm the latest notice in your seller dashboard, or just type your real rate into the calculator.</p>
+        </div>
+
+        <div class="market-cards">
+          <article class="market-card">
+            <div class="market-card-top">
+              <h3>Gumroad</h3>
+              <span class="market-icon" aria-hidden="true">G</span>
+            </div>
+            <div class="market-rate">12.9% + $0.80<small>direct sale</small></div>
+            <ul>
+              <li>Direct sales: 10% + $0.50 plus card processing 2.9% + $0.30</li>
+              <li>Discover marketplace: flat 30%, processing included</li>
+              <li>$20,000+ in monthly paid sales → new direct sales drop to 5% + $0.50</li>
+              <li>Merchant of record since Jan 1, 2025 — Gumroad handles sales tax</li>
+            </ul>
+            <a class="more" href="#calculator" data-goto-tab="platform">Calculate Gumroad payout →</a>
+          </article>
+
+          <article class="market-card">
+            <div class="market-card-top">
+              <h3>Etsy</h3>
+              <span class="market-icon" aria-hidden="true">E</span>
+            </div>
+            <div class="market-rate">6.5% + processing<small>+ $0.20 listing</small></div>
+            <ul>
+              <li>Transaction fee 6.5% of the order total (including shipping)</li>
+              <li>Etsy Payments: US 3% + $0.25 · South Korea 6.5% + $0.30</li>
+              <li>Listing fee $0.20 (renewed every 4 months and per extra unit sold)</li>
+              <li>Currency conversion 2.5%; Offsite Ads 12–15% when they apply</li>
+            </ul>
+            <a class="more" href="#calculator" data-goto-tab="platform">Calculate Etsy payout →</a>
+          </article>
+
+          <article class="market-card">
+            <div class="market-card-top">
+              <h3>Amazon KDP</h3>
+              <span class="market-icon" aria-hidden="true">K</span>
+            </div>
+            <div class="market-rate">70% / 35% · 60% / 50%<small>eBook · paperback</small></div>
+            <ul>
+              <li>eBook 70% for $2.99–$12.99 (since Jul 7, 2026), less $0.15/MB delivery</li>
+              <li>eBook 35% outside the band, with no delivery cost deducted</li>
+              <li>Paperback 60% at $9.99+ (50% at $9.98 or less) minus printing cost</li>
+              <li>Example printing: black ink, regular trim — $2.30 up to 110 pages, then $1.00 + $0.012/page</li>
+            </ul>
+            <a class="more" href="#calculator" data-goto-tab="kdp">Calculate KDP royalty →</a>
+          </article>
+
+          <article class="market-card">
+            <div class="market-card-top">
+              <h3>eBay</h3>
+              <span class="market-icon" aria-hidden="true">e</span>
+            </div>
+            <div class="market-rate">13.6% + $0.40<small>most categories</small></div>
+            <ul>
+              <li>Final value fee 13.6% + $0.40 per order over $10 ($0.30 up to $10); Books 15.3%</li>
+              <li>International fee: 1.45% for South Korea-registered sellers, 1.65% for US sellers</li>
+              <li>3.25% currency conversion fee for Korea- and Japan-registered sellers</li>
+              <li>Fee applies to the full amount the buyer pays, including shipping and tax</li>
+            </ul>
+            <a class="more" href="#calculator" data-goto-tab="platform">Calculate eBay payout →</a>
+          </article>
+
+          <article class="market-card">
+            <div class="market-card-top">
+              <h3>Payoneer</h3>
+              <span class="market-icon" aria-hidden="true">P</span>
+            </div>
+            <div class="market-rate">1.2–4% · 0.5% + $1.50<small>withdrawal options</small></div>
+            <ul>
+              <li>Withdraw to a local bank in local currency: quoted at 1.2%–4% by account</li>
+              <li>Convert balance (0.5%) then withdraw to a Korean bank for $1.50</li>
+              <li>Break-even vs a 1.2% direct withdrawal: $1.50 ÷ 0.7% = $214.29</li>
+              <li>EUR→USD balance conversion: flat 0.5% on top of the market rate</li>
+            </ul>
+            <a class="more" href="#calculator" data-goto-tab="fx">Calculate Payoneer payout →</a>
+          </article>
+        </div>
+
+        <h3 style="margin:28px 0 10px;font-size:18px">How each calculation works</h3>
+        <div class="formula-grid">
+          <div class="formula-card">
+            <h3>① Platform net payout</h3>
+            <p>Sale price − (fee rate × sale price + fixed fee) − Payoneer fee = <strong>net USD</strong>. Net USD × FX rate = <strong>net KRW</strong>.</p>
+          </div>
+          <div class="formula-card">
+            <h3>② KDP eBook 70%</h3>
+            <p><code>0.70 × (list price − delivery cost)</code><br>Delivery cost = file size (MB) × $0.15 (minimum $0.01) on Amazon.com.</p>
+          </div>
+          <div class="formula-card">
+            <h3>③ KDP paperback</h3>
+            <p><code>royalty rate × list price − printing cost</code><br>Printing cost = fixed cost + (pages × per-page cost) for your ink and trim.</p>
+          </div>
+          <div class="formula-card">
+            <h3>④ Payoneer break-even</h3>
+            <p><code>fixed withdrawal fee ÷ (direct rate − 0.5%)</code><br>$1.50 ÷ 0.7% = <strong>$214.29</strong> — above this, convert first then withdraw.</p>
+          </div>
+        </div>
+
+        <div class="callout" style="margin-top:18px">
+          <strong>Worked example — Gumroad $4.99 digital product</strong><br>
+          Gumroad direct fee: 12.9% × $4.99 + $0.80 = $1.44 → $3.55 left. Payoneer direct withdrawal 1.2% = $0.04 → <strong>net $3.50</strong>.
+          At ₩1,341.80/USD that is <strong>₩4,701</strong> — a take-home rate of <strong>70.2%</strong> (total fees 29.8%).
+          The same $4.99 through Gumroad Discover (30% flat) keeps $3.45 (₩4,631).
+        </div>
+
+        <div class="table-wrap" style="margin-top:22px">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th scope="col">Sale</th>
+                <th scope="col">Platform fee</th>
+                <th scope="col">After platform</th>
+                <th scope="col">Payoneer fee</th>
+                <th scope="col">Net (USD)</th>
+                <th scope="col">Net (KRW)</th>
+                <th scope="col">Take-home</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row"><span class="mk-name">Gumroad — $4.99 direct</span><span class="mk-sub">12.9% + $0.80</span></th>
+                <td>$1.44</td>
+                <td>$3.55</td>
+                <td>$0.04</td>
+                <td><strong>$3.50</strong></td>
+                <td><strong>₩4,701</strong></td>
+                <td>70.2%</td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="mk-name">Etsy (South Korea) — $24.99</span><span class="mk-sub">13% + $0.50</span></th>
+                <td>$3.75</td>
+                <td>$21.24</td>
+                <td>$0.25</td>
+                <td><strong>$20.99</strong></td>
+                <td><strong>₩28,160</strong></td>
+                <td>84.0%</td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="mk-name">Etsy (United States) — $24.99</span><span class="mk-sub">9.5% + $0.45</span></th>
+                <td>$2.82</td>
+                <td>$22.17</td>
+                <td>$0.27</td>
+                <td><strong>$21.90</strong></td>
+                <td><strong>₩29,385</strong></td>
+                <td>87.6%</td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="mk-name">eBay (South Korea) — $49.99</span><span class="mk-sub">15.05% + $0.40</span></th>
+                <td>$7.92</td>
+                <td>$42.07</td>
+                <td>$0.50</td>
+                <td><strong>$41.56</strong></td>
+                <td><strong>₩55,767</strong></td>
+                <td>83.1%</td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="mk-name">Amazon KDP eBook — $5.99, 2 MB, 70%</span><span class="mk-sub">70% × ($5.99 − $0.30 delivery)</span></th>
+                <td>—</td>
+                <td>$3.98 royalty</td>
+                <td>$0.05</td>
+                <td><strong>$3.93</strong></td>
+                <td><strong>₩5,276</strong></td>
+                <td>65.6%</td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="mk-name">Amazon KDP Paperback — $14.99, 250 pp. black ink</span><span class="mk-sub">60% × $14.99 − $4.00 printing</span></th>
+                <td>—</td>
+                <td>$4.99 royalty</td>
+                <td>$0.06</td>
+                <td><strong>$4.93</strong></td>
+                <td><strong>₩6,615</strong></td>
+                <td>32.9%</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-footnote">※ Take-home is measured against the buyer's price. All examples assume a 1.2% Payoneer direct withdrawal and ₩1,341.80/USD; KDP examples assume Amazon.com and no VAT.</p>
+
+        <h3 style="margin:28px 0 10px;font-size:18px">Fee traps that quietly eat your margin</h3>
+        <div class="formula-grid">
+          <div class="formula-card">
+            <h3>Low-price Gumroad products</h3>
+            <p>Because direct sales carry a fixed $0.80, a 30% Discover fee is actually cheaper below $4.68 — above that, direct links keep more. Price your low-ticket items with the fixed fee in mind.</p>
+          </div>
+          <div class="formula-card">
+            <h3>Etsy is not just 6.5%</h3>
+            <p>Add payment processing (3% + $0.25 in the US; 6.5% + $0.30 in South Korea), the $0.20 listing fee and 2.5% currency conversion. Offsite Ads can add 12–15% on orders they bring in.</p>
+          </div>
+          <div class="formula-card">
+            <h3>KDP delivery and print costs</h3>
+            <p>A 2 MB eBook costs $0.30 to deliver, and a 300-page black-ink paperback costs $4.60 to print. Ignoring those turns a "70% royalty" into far less than 70% on the receipt.</p>
+          </div>
+          <div class="formula-card">
+            <h3>Payoneer's fixed $1.50</h3>
+            <p>On small payouts the $1.50 withdrawal fee is a big percentage. If you withdraw often, the 1.2% direct route is cheaper below $214.29; batch payouts above that to use convert-then-withdraw.</p>
+          </div>
+        </div>
+
+        <div class="cta-band" style="margin-top:26px">
+          <div>
+            <h2>Need the Korean-market version?</h2>
+            <p>Coupang, Naver Smart Store, KREAM, Today's House and Bunjang fee, VAT and break-even calculators are on the Korean page.</p>
+          </div>
+          <a class="btn" href="../index.html">View the Korean calculator →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Frequently asked questions</span>
+          <h2>What creators and sellers ask before pricing</h2>
+          <p class="section-desc">Platform fees, KDP royalties, Payoneer conversions and the small print behind each number.</p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Why does Etsy take more than the 6.5% transaction fee?</summary>
+            <div class="faq-answer">
+              <p>Because Etsy stacks several fees on one order. There is a <strong>6.5% transaction fee</strong> on the order total (including shipping and gift wrap), an <strong>Etsy Payments processing fee</strong> that depends on your bank country — <strong>3% + $0.25</strong> in the United States and <strong>6.5% + $0.30</strong> in South Korea — and a <strong>$0.20 listing fee</strong> per listing. For a US seller that is about <strong>9.5% + $0.45</strong> per order; for a South Korean payout account it is about <strong>13% + $0.50</strong>. Offsite Ads (12–15%) and a 2.5% currency conversion fee can add more.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Is Gumroad Discover's 30% fee ever cheaper than direct sales?</summary>
+            <div class="faq-answer">
+              <p>For a low-priced product it can be. A direct Gumroad sale costs 10% + $0.50 plus 2.9% + $0.30 card processing — <strong>12.9% + $0.80</strong>. Discover is a flat <strong>30%</strong>. The two are equal at $4.68 (0.30x = 0.129x + $0.80). Below $4.68 the flat 30% Discover fee is slightly cheaper; above it, direct sales keep more. Discover only applies to new customers who find you through Gumroad's marketplace; repeat buyers you bring yourself pay the direct rate.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>How is the Amazon KDP 70% eBook royalty calculated?</summary>
+            <div class="faq-answer">
+              <p>On Amazon.com the 70% royalty option applies to list prices from <strong>$2.99 to $12.99</strong> (expanded from $9.99 on July 7, 2026). The formula is <strong>70% × (list price − delivery cost)</strong>. Delivery cost is <strong>$0.15 per MB</strong> on Amazon.com with a $0.01 minimum. For a $5.99 book with a 2 MB file: $0.30 delivery, then 70% × $5.69 = <strong>$3.98 per sale</strong>. Outside the price band (or for sales outside the 70% territories) KDP pays 35% of list price with no delivery cost deducted.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Why is my KDP paperback royalty lower than 60% of the list price?</summary>
+            <div class="faq-answer">
+              <p>The paperback royalty is <strong>(royalty rate × list price) − printing cost</strong>. On Amazon.com the rate is <strong>60%</strong> for list prices of $9.99 or more and <strong>50%</strong> for $9.98 or less. Printing cost depends on page count, ink and trim: a 250-page black-ink regular-trim paperback costs $1.00 + 250 × $0.012 = <strong>$4.00</strong>. At $14.99: 60% × $14.99 − $4.00 = <strong>$4.99 per sale</strong>. Expanded Distribution pays 40% of list price minus the same printing cost.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Which eBay fees apply to international sales?</summary>
+            <div class="faq-answer">
+              <p>eBay charges a <strong>final value fee of 13.6%</strong> on most categories (Books &amp; Magazines 15.3%) plus <strong>$0.40 per order over $10</strong> ($0.30 for orders up to $10). Sellers registered in South Korea also pay a <strong>1.45% international fee</strong>; US-registered sellers pay 1.65%, which is waived when eBay International Shipping handles the order. eBay also builds a <strong>3.25% currency conversion fee</strong> into payouts for sellers registered in Korea or Japan. The fee is calculated on the total the buyer pays, including shipping and tax.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>When is Payoneer's 0.5% + $1.50 route cheaper than a 1.2% withdrawal?</summary>
+            <div class="faq-answer">
+              <p>Payoneer quotes local-currency bank withdrawals at <strong>1.2%–4%</strong> depending on your account and corridor. Converting your USD balance to KRW at <strong>0.5%</strong> and then withdrawing for <strong>$1.50</strong> costs less once the payout is above <strong>$214.29</strong>: $1.50 ÷ (1.2% − 0.5%) = $214.29. Below that amount the percentage-based direct withdrawal is cheaper. Check your Payoneer fee page because the exact direct rate on your account may be higher than 1.2%.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Which exchange rates does the calculator use?</summary>
+            <div class="faq-answer">
+              <p>The defaults are indicative rates for December 18, 2026: <strong>₩1,341.80 per $1</strong>, <strong>$1.0737 per €1</strong>, and a EUR→KRW cross rate of <strong>₩1,440.70</strong> (1,341.80 × 1.0737). Every rate field is editable, so enter the rate your bank or Payoneer quotes you before confirming a conversion — the actual rate and fee are always shown in your Payoneer account before you approve.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Are fees also charged on shipping and tax?</summary>
+            <div class="faq-answer">
+              <p>It depends on the platform. Etsy's transaction and payment processing fees are calculated on the order total including shipping and gift wrap; eBay's final value fee applies to the total the buyer pays including shipping and tax; Gumroad charges its fee per transaction including sales tax. If shipping is a large part of your price, add it to the sale price in the calculator and keep your actual shipping label cost in the cost or other-cost fields.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Is my input stored or sent anywhere?</summary>
+            <div class="faq-answer">
+              <p>No. Every calculation runs in your browser and is never sent to a server. Inputs are saved only in your browser's localStorage so they are still there when you return, and the Reset buttons put them back to defaults. See the <a href="privacy.html">Privacy Policy</a> for details.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>How current are these rates, and how do I report a change?</summary>
+            <div class="faq-answer">
+              <p>All fee data was checked against each platform's official pricing or help pages on <strong>December 18, 2026</strong>. Platforms can change fees or add category exceptions at any time, so every rate field is editable and you should confirm the latest notice in your seller dashboard before pricing. To report a changed rate or an error, email <a href="mailto:contact@byulun.com">contact@byulun.com</a>.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <!-- ===== Ad slot: bottom =====
+           After creating an ad unit in AdSense, replace data-ad-slot with the real unit ID and uncomment this block. (Auto ads can serve without it.)
+           <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-6139395021940745" data-ad-slot="0000000003" data-ad-format="auto" data-full-width-responsive="true"></ins>
+           <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      -->
+      <div class="ad-slot" role="complementary" aria-label="Advertising area">
+        <span>Ad space · Google AdSense (bottom)</span>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="logo" href="index.html">
+            <span class="logo-mark" aria-hidden="true">$</span>
+            <span class="logo-text"><small>PlanRoad Tools</small><b>Creator Fee Calculator</b></span>
+          </a>
+          <p>A free calculator for digital creators, authors and online sellers who want to see what actually lands in their bank account after platform fees, printing costs and currency conversion.</p>
+          <p class="footer-disclaimer">This site is an independent tool and is not affiliated with, endorsed by or sponsored by Gumroad, Etsy, Amazon, eBay or Payoneer. All trademarks belong to their respective owners. Results are estimates for guidance only and are not legal, tax or accounting advice.</p>
+        </div>
+        <div>
+          <h3>Menu</h3>
+          <ul class="footer-links">
+            <li><a href="#calculator">Payout calculator</a></li>
+            <li><a href="#calculator" data-goto-tab="kdp">KDP royalty calculator</a></li>
+            <li><a href="#calculator" data-goto-tab="fx">Payoneer FX calculator</a></li>
+            <li><a href="#compare">Platform comparison</a></li>
+            <li><a href="#guide">Fee guide</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Site info</h3>
+          <ul class="footer-links">
+            <li><a href="about.html">About this tool</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms of Use</a></li>
+            <li><a href="../index.html">한국어 버전 (Korean)</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-info" style="margin-top:22px">
+        <strong>Operator</strong> Ssitap · CEO Choi Min-jun · Business Registration No. 619-05-11117 · Mail-order sales report 2024-Goyang-Ilsanseo-1197<br>
+        <strong>Address</strong> 5F 502-B05, 15 Sanhyeon-ro, Ilsanseo-gu, Goyang-si, Gyeonggi-do, Republic of Korea · <strong>Email</strong> <a href="mailto:contact@byulun.com">contact@byulun.com</a>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 PlanRoad Tools. All rights reserved.</span>
+        <span>Fee data: 2026-12-18 · FX reference: 2026-12-18 (₩1,341.80/USD · $1.0737/EUR)</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/en-core.js" defer></script>
+  <script src="assets/en-app.js" defer></script>
+</body>
+</html>

@@ -18,6 +18,7 @@
   - 광고 슬롯(`<ins class="adsbygoogle">`)은 `data-ad-slot` 실제 값(AdSense 광고 단위 ID)이 아직 없어 주석 상태로 둠 (자동 광고로 게재 가능)
 - **남은 것**: AdSense → 사이트 → 새 사이트에 `cigcc888-oss.github.io` 추가·검토 요청, 광고 단위 생성 시 슬롯 주석 해제, Search Console에 sitemap 제출
 - **재배포**: 이 폴더에서 `git push origin main` → GitHub Pages가 1~2분 내 자동 반영
+- **영문 버전 (`/en/`)**: https://cigcc888-oss.github.io/en/ — Gumroad·Etsy(미국/한국)·Amazon KDP·eBay 수수료/로열티 계산기 + Payoneer 환전(USD→KRW, EUR→USD, EUR→KRW) 계산기. `en/index.html` + 영문 신뢰 페이지(`about`·`contact`·`privacy`·`terms`) + `en/assets/en-core.js`·`en-app.js`. 한국어 페이지 상단 헤더에 `KO | EN` 전환 스위치 추가.
 
 ---
 
@@ -31,6 +32,10 @@ web-tools/reseller-margin-calculator/
 ├── privacy.html               # 개인정보처리방침 (AdSense 쿠키 안내 포함)
 ├── terms.html                 # 이용약관
 ├── contact.html               # 문의하기
+├── en/                        # 영문 버전 (/en/)
+│   ├── index.html             # 플랫폼 정산 · Amazon KDP 로열티 · Payoneer FX 계산기 + 비교표·수수료 가이드·FAQ
+│   ├── about.html / contact.html / privacy.html / terms.html   # 영문 신뢰 페이지
+│   └── assets/en-core.js · en-app.js                          # 영문 계산 엔진·UI
 ├── robots.txt                 # 크롤링 허용 + Mediapartners-Google 허용 + sitemap
 ├── sitemap.xml                # 6개 URL
 ├── ads.txt                    # AdSense 승인 후 pub ID 입력용 템플릿
@@ -133,3 +138,4 @@ grep -rl "planroad-tools.example" . | xargs sed -i 's#https://planroad-tools.exa
 - 확인된 예시 ②: Gumroad $4.99 직접 판매 · 환율 1,341.80원/$ · Payoneer 1.2% → 최종 $3.50, 원화 4,701원, 실수령률 70.2%
 - 확인된 예시 ③: Etsy $100 → 플랫폼 수수료 $13.50 → Payoneer 후 $85.46 → 114,673원
 - 엣지 케이스: 판매가 0(수수료 0, NaN 없음), 수수료율 200%(손익분기 ‘계산 불가’), 크림 수수료 상한 300,000원 적용, 2단계 Payoneer 출금($1.93 at $86.50) — 모두 정상
+- **영문 버전 검증**: `work/verify_margin_en.py` (Playwright Chromium) → **279/279 통과**. 5개 영문 페이지 HTTP 200·콘솔 오류 없음·JSON-LD 파싱·내부 링크/리소스·한국어 미혼입, `KO | EN` 전환(데스크톱·모바일), sitemap `/en/` 포함, 플랫폼 정산(Gumroad $4.99 → $3.50/₩4,701, Etsy KR $24.99 → ₩28,160, eBay KR $49.99 → ₩55,767, Custom·2단계·none·FX 수정·판매가 0 엣지), KDP 로열티(eBook 70% $5.99·2MB → $3.98/₩5,276, 35% 폴백, paperback 60%/50%·인쇄비 공식, Expanded 40%, premium/standard color), Payoneer FX(USD→KRW 1.2%·0.5%+$1.50·convert, EUR→USD $1.0737, EUR→KRW ₩1,440.70), localStorage 복원, 해시 딥링크, 모바일 390px 가로 스크롤 없음 — 전부 통과. 스크린샷: `downloads/margin-calc-en-*.png`
