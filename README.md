@@ -8,6 +8,19 @@
 
 ---
 
+## 0. 배포 현황 (2026-12-18)
+
+- **라이브 URL**: https://cigcc888-oss.github.io/
+- **저장소**: https://github.com/cigcc888-oss/cigcc888-oss.github.io (public, `main` 브랜치 루트 → Settings → Pages: Deploy from a branch, `.nojekyll`로 Jekyll 비활성화)
+- **반영된 값**: 도메인 `https://cigcc888-oss.github.io` · 문의 이메일 `contact@byulun.com` · AdSense 퍼블리셔 ID `ca-pub-6139395021940745`
+  - `index.html`·`guide.html` head의 AdSense 스크립트 + `google-adsense-account` 메타 태그 활성화
+  - `ads.txt`: `google.com, pub-6139395021940745, DIRECT, f08c47fec0942fa0`
+  - 광고 슬롯(`<ins class="adsbygoogle">`)은 `data-ad-slot` 실제 값(AdSense 광고 단위 ID)이 아직 없어 주석 상태로 둠 (자동 광고로 게재 가능)
+- **남은 것**: AdSense → 사이트 → 새 사이트에 `cigcc888-oss.github.io` 추가·검토 요청, 광고 단위 생성 시 슬롯 주석 해제, Search Console에 sitemap 제출
+- **재배포**: 이 폴더에서 `git push origin main` → GitHub Pages가 1~2분 내 자동 반영
+
+---
+
 ## 1. 폴더 구조
 
 ```
