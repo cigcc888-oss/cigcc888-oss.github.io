@@ -1,0 +1,497 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>아틀리에 선 ATELIER SEON — 인테리어 시공사례 포트폴리오 웹 (포트폴리오 샘플)</title>
+<meta name="description" content="인테리어·리모델링 시공사례 포트폴리오 웹 샘플. 가상 브랜드 '아틀리에 선'으로 제작한 예시이며 실제 고객사 의뢰가 아닙니다.">
+<style>
+  :root{
+    --paper:#f6f2ea; --paper2:#fbf9f4; --ink:#26221d; --ink2:#4b443b;
+    --muted:#857c6f; --line:#ded5c6; --accent:#9a5f3a; --accent-soft:#eadfce;
+    --olive:#6e6a54; --white:#fff;
+    --serif:"Noto Serif CJK KR","Noto Serif KR",serif;
+    --sans:"Noto Sans CJK KR","Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:86px}
+  body{font-family:var(--sans);background:var(--paper2);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;word-break:keep-all}
+  a{color:inherit;text-decoration:none}
+  img{display:block;max-width:100%}
+  button{font:inherit;cursor:pointer}
+  .wrap{max-width:1200px;margin:0 auto;padding:0 28px}
+  .serif{font-family:var(--serif)}
+
+  .sample-bar{background:var(--ink);color:#e7dfd1;font-size:12.5px;text-align:center;padding:8px 16px}
+  .sample-bar b{color:#e2b98d;font-weight:700}
+
+  /* header */
+  header{position:sticky;top:0;z-index:50;background:rgba(251,249,244,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:16px}
+  .logo{display:flex;align-items:baseline;gap:10px}
+  .logo .en{font-family:var(--serif);font-size:21px;letter-spacing:.16em;font-weight:700}
+  .logo .ko{font-size:12px;color:var(--muted);letter-spacing:.28em}
+  nav{display:flex;gap:30px;font-size:14px;color:var(--ink2);font-weight:500}
+  nav a{position:relative;padding:4px 0}
+  nav a::after{content:"";position:absolute;left:0;right:100%;bottom:-2px;height:1px;background:var(--ink);transition:right .25s}
+  nav a:hover::after{right:0}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 22px;border-radius:2px;font-weight:600;font-size:14px;border:1px solid var(--ink);transition:.18s;white-space:nowrap}
+  .btn-dark{background:var(--ink);color:var(--paper2)}
+  .btn-dark:hover{background:var(--accent);border-color:var(--accent)}
+  .btn-line{background:transparent;color:var(--ink)}
+  .btn-line:hover{background:var(--ink);color:var(--paper2)}
+  .btn-lg{padding:15px 30px;font-size:15px}
+
+  /* hero */
+  .hero{padding:48px 0 0;background:var(--paper);overflow:hidden}
+  .hero .head{display:grid;grid-template-columns:1.35fr .65fr;gap:40px;align-items:end;padding-bottom:34px}
+  .kicker{font-size:12px;letter-spacing:.24em;color:var(--accent);font-weight:600;text-transform:uppercase;margin-bottom:18px}
+  h1{font-family:var(--serif);font-size:64px;line-height:1.14;letter-spacing:-.03em;font-weight:600}
+  h1 em{font-style:italic;color:var(--accent)}
+  .hero .aside{padding-bottom:8px}
+  .hero .aside p{font-size:15px;color:var(--ink2);margin-bottom:20px}
+  .hero .facts{display:flex;gap:26px;margin-top:20px}
+  .hero .facts b{font-family:var(--serif);font-size:26px;letter-spacing:-.02em;display:block;line-height:1.1}
+  .hero .facts span{font-size:12px;color:var(--muted)}
+  .hero-figure{position:relative;border-radius:4px;overflow:hidden;margin:0 -28px}
+  .hero-figure img{width:100%;height:min(62vh,620px);object-fit:cover}
+  .hero-figure figcaption{position:absolute;left:28px;bottom:22px;background:rgba(251,249,244,.9);padding:8px 14px;font-size:12px;letter-spacing:.04em;color:var(--ink2)}
+
+  /* section base */
+  section{padding:92px 0}
+  .sec-label{display:flex;align-items:center;gap:14px;font-size:12px;letter-spacing:.22em;color:var(--accent);font-weight:600;margin-bottom:16px}
+  .sec-label::before{content:"";width:34px;height:1px;background:var(--accent)}
+  .sec-title{font-family:var(--serif);font-size:40px;letter-spacing:-.03em;font-weight:600;line-height:1.25}
+  .sec-desc{color:var(--muted);font-size:15px;margin-top:12px;max-width:560px}
+  .sec-top{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:38px;flex-wrap:wrap}
+
+  /* filter tabs */
+  .filters{display:flex;gap:8px;flex-wrap:wrap}
+  .filters button{padding:9px 18px;border:1px solid var(--line);border-radius:999px;background:transparent;font-size:13.5px;font-weight:600;color:var(--ink2);transition:.18s}
+  .filters button:hover{border-color:var(--ink)}
+  .filters button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--paper2)}
+
+  /* project grid */
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:46px 34px}
+  .card{transition:opacity .25s}
+  .card.hide{display:none}
+  .ba{position:relative;overflow:hidden;border-radius:4px;background:#ddd;--pos:50%;aspect-ratio:4/3;user-select:none}
+  .ba img{width:100%;height:100%;object-fit:cover;pointer-events:none}
+  .ba .before-layer{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
+  .ba .before-layer img{width:100%;height:100%;object-fit:cover}
+  .ba .handle{position:absolute;top:0;bottom:0;left:var(--pos);width:1px;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.08);pointer-events:none}
+  .ba .handle::after{content:"⟨⟩";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:36px;height:36px;border-radius:50%;background:#fff;color:var(--ink);display:grid;place-items:center;font-size:13px;letter-spacing:-.1em;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+  .ba .lbl{position:absolute;top:14px;font-size:10.5px;font-weight:700;letter-spacing:.14em;padding:5px 9px;background:rgba(20,18,15,.62);color:#fff;border-radius:2px;pointer-events:none}
+  .ba .lbl-b{left:14px}
+  .ba .lbl-a{right:14px}
+  .ba input[type=range]{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+  .ba:focus-within{outline:2px solid var(--accent);outline-offset:3px}
+  .card .meta{display:flex;justify-content:space-between;align-items:baseline;gap:14px;margin-top:18px}
+  .card .cat{font-size:11.5px;letter-spacing:.14em;color:var(--accent);font-weight:700}
+  .card .loc{font-size:12px;color:var(--muted)}
+  .card h3{font-family:var(--serif);font-size:25px;letter-spacing:-.02em;margin:6px 0 8px;font-weight:600}
+  .card p{font-size:14px;color:var(--ink2);max-width:480px}
+  .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+  .tags span{font-size:11.5px;color:var(--muted);border:1px solid var(--line);padding:4px 9px;border-radius:999px}
+
+  /* studio */
+  .studio{background:var(--paper)}
+  .studio .cols{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+  .studio .lead{font-family:var(--serif);font-size:24px;line-height:1.55;letter-spacing:-.02em;color:var(--ink);margin-bottom:18px}
+  .studio .body p{font-size:15px;color:var(--ink2);margin-bottom:16px}
+  .principles{display:grid;gap:0;margin-top:8px;border-top:1px solid var(--line)}
+  .principle{display:grid;grid-template-columns:56px 1fr;gap:14px;padding:20px 0;border-bottom:1px solid var(--line)}
+  .principle .n{font-family:var(--serif);font-size:20px;color:var(--accent)}
+  .principle h4{font-size:16.5px;margin-bottom:4px;letter-spacing:-.01em}
+  .principle p{font-size:13.5px;color:var(--muted);margin:0}
+  .studio .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
+  .studio .stat{border-left:1px solid var(--line);padding-left:14px}
+  .studio .stat b{font-family:var(--serif);font-size:28px;display:block;letter-spacing:-.02em}
+  .studio .stat span{font-size:12px;color:var(--muted)}
+
+  /* process */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;border-top:1px solid var(--line);padding-top:30px}
+  .step .n{font-family:var(--serif);font-size:15px;color:var(--accent);letter-spacing:.06em}
+  .step h3{font-family:var(--serif);font-size:20px;margin:10px 0 8px;letter-spacing:-.02em;font-weight:600}
+  .step p{font-size:13.5px;color:var(--ink2)}
+
+  /* consult */
+  .consult{background:var(--ink);color:#efe7db}
+  .consult .cols{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:start}
+  .consult .sec-label{color:#d8ad84}
+  .consult .sec-label::before{background:#d8ad84}
+  .consult .sec-title{color:#fbf7ef}
+  .consult .sec-desc{color:#b8ad9c}
+  .consult .info{margin-top:30px;display:grid;gap:14px;font-size:14px;color:#b8ad9c}
+  .consult .info div{display:flex;gap:14px}
+  .consult .info b{color:#efe7db;min-width:70px}
+  .form{background:var(--paper2);color:var(--ink);padding:34px 34px 36px;border-radius:3px}
+  .form h3{font-family:var(--serif);font-size:24px;letter-spacing:-.02em;margin-bottom:4px;font-weight:600}
+  .form > p{font-size:12.5px;color:var(--muted);margin-bottom:22px}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .fg{margin-bottom:16px}
+  .fg label{display:block;font-size:12px;font-weight:700;letter-spacing:.04em;margin-bottom:6px;color:var(--ink2)}
+  .fg label span{color:var(--accent)}
+  .fg input,.fg select,.fg textarea{width:100%;border:0;border-bottom:1px solid #cfc5b5;background:transparent;padding:9px 2px;font:inherit;font-size:14.5px;color:var(--ink);border-radius:0}
+  .fg textarea{min-height:76px;resize:vertical;border:1px solid #cfc5b5;padding:10px}
+  .fg input:focus,.fg select:focus,.fg textarea:focus{outline:none;border-color:var(--accent)}
+  .fg.invalid input,.fg.invalid select{border-color:#b3261e}
+  .fg .err{display:none;font-size:11.5px;color:#b3261e;margin-top:4px}
+  .fg.invalid .err{display:block}
+  .agree{display:flex;gap:8px;align-items:flex-start;font-size:12px;color:var(--muted);margin-bottom:18px}
+  .agree input{margin-top:3px;accent-color:var(--accent);width:15px;height:15px}
+  .form .btn{width:100%}
+  .result{display:none;margin-top:14px;font-size:13px;color:#7a4b2a;background:#efe3d2;padding:12px 14px;border-radius:3px}
+  .result.show{display:block}
+
+  footer{background:#1c1915;color:#958b7c;font-size:12.5px;padding:34px 0 40px}
+  footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+  footer b{color:#e7dfd1}
+  footer .note{max-width:600px;line-height:1.6}
+
+  .m-cta{display:none;position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(251,249,244,.97);border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom))}
+  .m-cta .btn{width:100%;padding:14px}
+
+  @media (max-width:980px){
+    nav{display:none}
+    .hero .head{grid-template-columns:1fr;gap:20px}
+    h1{font-size:46px}
+    .grid{grid-template-columns:1fr}
+    .studio .cols,.consult .cols{grid-template-columns:1fr;gap:34px}
+    .steps{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:640px){
+    .wrap{padding:0 18px}
+    body{padding-bottom:72px}
+    section{padding:60px 0}
+    h1{font-size:36px}
+    .hero{padding-top:32px}
+    .hero-figure{margin:0 -18px}
+    .hero-figure img{height:52vh}
+    .sec-title{font-size:28px}
+    .sec-top{align-items:flex-start}
+    .row{grid-template-columns:1fr}
+    .form{padding:24px 18px}
+    .steps{grid-template-columns:1fr}
+    .studio .stats{grid-template-columns:repeat(3,1fr);gap:8px}
+    .studio .stat b{font-size:22px}
+    .m-cta{display:block}
+    header .wrap{height:62px;gap:8px}
+    header .wrap > .btn{display:none}
+    .logo .en{font-size:17px;letter-spacing:.12em}
+    .logo .ko{display:none}
+  }
+</style>
+</head>
+<body>
+
+<div class="sample-bar">이 페이지는 <b>포트폴리오용 샘플</b>입니다 · 가상 브랜드 <b>아틀리에 선(ATELIER SEON)</b>으로 제작한 예시이며 특정 고객사의 실제 의뢰가 아닙니다.</div>
+
+<header>
+  <div class="wrap">
+    <a href="#top" class="logo" aria-label="아틀리에 선 홈">
+      <span class="en">ATELIER SEON</span><span class="ko">아틀리에 선</span>
+    </a>
+    <nav aria-label="주요 메뉴">
+      <a href="#projects">프로젝트</a>
+      <a href="#studio">스튜디오</a>
+      <a href="#process">진행 과정</a>
+      <a href="#consult">상담</a>
+    </nav>
+    <a href="#consult" class="btn btn-dark">무료 견적 상담</a>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <div class="kicker">Interior &amp; Remodeling Studio</div>
+          <h1>머무는 시간을<br><em>설계</em>합니다</h1>
+        </div>
+        <div class="aside">
+          <p>빛과 여백, 오래 쓰는 소재. 주거와 상업공간의 리모델링을 처음부터 끝까지 한 팀이 책임집니다.</p>
+          <a href="#projects" class="btn btn-line">시공 사례 보기</a>
+          <div class="facts">
+            <div><b>34평</b><span>대표 주거 프로젝트</span></div>
+            <div><b>4주</b><span>평균 시공 기간</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="assets/hero.jpg" alt="아틀리에 선 시공 사례 예시 — 자연광이 드는 미니멀 거실" width="1344" height="756">
+      <figcaption>REMODELING CASE 01 · 고양 일산 · 34평 아파트</figcaption>
+    </figure>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="wrap">
+      <div class="sec-top">
+        <div>
+          <div class="sec-label">PORTFOLIO</div>
+          <h2 class="sec-title">시공 사례</h2>
+          <p class="sec-desc">이미지를 좌우로 드래그하면 시공 전(BEFORE)과 후(AFTER)를 비교할 수 있습니다.</p>
+        </div>
+        <div class="filters" role="group" aria-label="공간별 시공 사례 필터">
+          <button type="button" data-filter="all" aria-pressed="true">전체</button>
+          <button type="button" data-filter="living" aria-pressed="false">거실</button>
+          <button type="button" data-filter="kitchen" aria-pressed="false">주방</button>
+          <button type="button" data-filter="commercial" aria-pressed="false">상업공간</button>
+        </div>
+      </div>
+
+      <div class="grid" id="projectGrid">
+        <article class="card" data-cat="living">
+          <div class="ba" style="--pos:50%">
+            <img class="after" src="assets/living1_after.jpg" alt="거실 시공 후 — 곡선 소파와 원목 수납장" loading="lazy">
+            <div class="before-layer"><img src="assets/living1_before.jpg" alt="거실 시공 전" loading="lazy"></div>
+            <span class="lbl lbl-b">BEFORE</span><span class="lbl lbl-a">AFTER</span>
+            <div class="handle" aria-hidden="true"></div>
+            <input type="range" min="2" max="98" value="50" aria-label="거실 시공 전후 비교 슬라이더">
+          </div>
+          <div class="meta"><span class="cat">거실 LIVING</span><span class="loc">고양 일산 · 34평</span></div>
+          <h3>빛이 머무는 거실</h3>
+          <p>막혀 있던 창가를 살리고, 곡선 가구와 원목 수납으로 시선의 흐름을 정리한 리모델링.</p>
+          <div class="tags"><span>원목 수납</span><span>간접 조명</span><span>라임워시</span></div>
+        </article>
+
+        <article class="card" data-cat="kitchen">
+          <div class="ba" style="--pos:50%">
+            <img class="after" src="assets/kitchen_after.jpg" alt="주방 시공 후 — 세이지 그린 수납과 아일랜드" loading="lazy">
+            <div class="before-layer"><img src="assets/kitchen_before.jpg" alt="주방 시공 전" loading="lazy"></div>
+            <span class="lbl lbl-b">BEFORE</span><span class="lbl lbl-a">AFTER</span>
+            <div class="handle" aria-hidden="true"></div>
+            <input type="range" min="2" max="98" value="50" aria-label="주방 시공 전후 비교 슬라이더">
+          </div>
+          <div class="meta"><span class="cat">주방 KITCHEN</span><span class="loc">서울 마포 · 32평</span></div>
+          <h3>세이지의 주방</h3>
+          <p>어두운 원목 가구를 세이지 그린으로 바꾸고, 아일랜드를 더해 가족이 모이는 동선으로 재구성했습니다.</p>
+          <div class="tags"><span>세이지 그린</span><span>아일랜드</span><span>스톤 상판</span></div>
+        </article>
+
+        <article class="card" data-cat="living">
+          <div class="ba" style="--pos:50%">
+            <img class="after" src="assets/living2_after.jpg" alt="거실 시공 후 — 통창과 라운지 소파" loading="lazy">
+            <div class="before-layer"><img src="assets/living2_before.jpg" alt="거실 시공 전" loading="lazy"></div>
+            <span class="lbl lbl-b">BEFORE</span><span class="lbl lbl-a">AFTER</span>
+            <div class="handle" aria-hidden="true"></div>
+            <input type="range" min="2" max="98" value="50" aria-label="거실 시공 전후 비교 슬라이더">
+          </div>
+          <div class="meta"><span class="cat">거실 LIVING</span><span class="loc">서울 송파 · 45평</span></div>
+          <h3>창가의 라운지</h3>
+          <p>통창을 그대로 살려 낮은 모듈 소파와 라탄 펜던트로 호텔 라운지 같은 휴식감을 더한 공간.</p>
+          <div class="tags"><span>통창</span><span>모듈 소파</span><span>페일 오크</span></div>
+        </article>
+
+        <article class="card" data-cat="commercial">
+          <div class="ba" style="--pos:50%">
+            <img class="after" src="assets/commercial_after.jpg" alt="상업공간 시공 후 — 아치가 있는 쇼룸" loading="lazy">
+            <div class="before-layer"><img src="assets/commercial_before.jpg" alt="상업공간 시공 전" loading="lazy"></div>
+            <span class="lbl lbl-b">BEFORE</span><span class="lbl lbl-a">AFTER</span>
+            <div class="handle" aria-hidden="true"></div>
+            <input type="range" min="2" max="98" value="50" aria-label="상업공간 시공 전후 비교 슬라이더">
+          </div>
+          <div class="meta"><span class="cat">상업공간 COMMERCIAL</span><span class="loc">서울 성수 · 28평</span></div>
+          <h3>아치의 쇼룸</h3>
+          <p>오래된 골목 상가를 아치와 테라코타 톤으로 정돈해, 제품이 주인공이 되는 쇼룸으로 탈바꿈했습니다.</p>
+          <div class="tags"><span>아치</span><span>테라코타</span><span>트랙 조명</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- STUDIO -->
+  <section id="studio" class="studio">
+    <div class="wrap cols">
+      <div>
+        <div class="sec-label">STUDIO</div>
+        <h2 class="sec-title">우리에 대하여</h2>
+        <p class="lead" style="margin-top:22px">"화려하게 바꾸기보다,<br>오래 편안한 공간을 만듭니다."</p>
+        <div class="body">
+          <p>아틀리에 선은 주거와 상업공간의 부분 시공부터 전체 리모델링까지 다루는 소규모 디자인 스튜디오입니다. 설계와 시공을 한 팀이 맡아, 도면과 현장의 차이를 줄입니다.</p>
+          <p>과한 장식 대신 빛이 드는 방식, 사람이 걷는 동선, 손이 자주 닿는 마감재를 먼저 살핍니다.</p>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>2014</b><span>스튜디오 설립</span></div>
+          <div class="stat"><b>142</b><span>누적 시공 프로젝트</span></div>
+          <div class="stat"><b>96%</b><span>고객 재의뢰·추천</span></div>
+        </div>
+        <p style="font-size:11.5px;color:#9a9083;margin-top:14px">* 위 수치는 가상 브랜드 샘플을 위한 예시 값입니다.</p>
+      </div>
+      <div class="principles">
+        <div class="principle">
+          <span class="n">01</span>
+          <div><h4>빛을 먼저 봅니다</h4><p>어느 시간대에 빛이 어디까지 드는지 확인한 뒤, 창과 조명, 벽의 위치를 정합니다.</p></div>
+        </div>
+        <div class="principle">
+          <span class="n">02</span>
+          <div><h4>동선을 단순하게</h4><p>짐을 들고 들어와 앉고, 일어나 다시 나가는 길이 곧게 이어지도록 배치합니다.</p></div>
+        </div>
+        <div class="principle">
+          <span class="n">03</span>
+          <div><h4>오래 견디는 소재</h4><p>원목, 석재, 무광 도장처럼 시간이 지나며 멋스러워지는 마감재를 고릅니다.</p></div>
+        </div>
+        <div class="principle">
+          <span class="n">04</span>
+          <div><h4>하나의 팀이 끝까지</h4><p>상담·설계·시공·사후 점검을 같은 담당자가 이어 맡아 책임을 나누지 않습니다.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process">
+    <div class="wrap">
+      <div class="sec-top">
+        <div>
+          <div class="sec-label">PROCESS</div>
+          <h2 class="sec-title">시공 진행 과정</h2>
+          <p class="sec-desc">상담부터 사후 점검까지, 평균 4~6주가 걸립니다.</p>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step"><div class="n">STEP 01</div><h3>무료 상담</h3><p>공간 사진과 희망 사항을 바탕으로 예산 범위와 일정을 먼저 맞춥니다.</p></div>
+        <div class="step"><div class="n">STEP 02</div><h3>현장 실측 · 제안</h3><p>현장을 직접 재고, 무드보드와 예상 견적서를 정리해 드립니다.</p></div>
+        <div class="step"><div class="n">STEP 03</div><h3>설계 · 시공</h3><p>도면 확정 후 일정표에 따라 철거, 목공, 도장, 마감을 순차로 진행합니다.</p></div>
+        <div class="step"><div class="n">STEP 04</div><h3>준공 · 사후 점검</h3><p>함께 현장을 확인하고, 입주 후 1개월·3개월 시점에 점검을 진행합니다.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONSULT -->
+  <section id="consult" class="consult">
+    <div class="wrap cols">
+      <div>
+        <div class="sec-label">CONTACT</div>
+        <h2 class="sec-title">무료 견적 상담</h2>
+        <p class="sec-desc" style="color:#b8ad9c">공간 유형과 평형, 예산을 남겨 주시면 1영업일 이내에 담당자가 연락드립니다.</p>
+        <div class="info">
+          <div><b>상담 시간</b><span>화~토 10:00 – 18:30</span></div>
+          <div><b>진행 방식</b><span>상담 신청 → 전화 상담 → 현장 실측 → 견적 제안</span></div>
+          <div><b>안내</b><span>이 페이지는 포트폴리오 샘플입니다. 폼은 실제로 접수되지 않습니다.</span></div>
+        </div>
+      </div>
+
+      <form class="form" id="consultForm" novalidate>
+        <h3>상담 신청서</h3>
+        <p><span style="color:#9a5f3a">*</span> 표시는 필수 입력 항목입니다. (샘플 폼 · 실제 접수 없음)</p>
+        <div class="row">
+          <div class="fg" id="fgName">
+            <label for="name">이름 <span>*</span></label>
+            <input id="name" type="text" placeholder="홍길동" autocomplete="name" required>
+            <div class="err">이름을 입력해 주세요.</div>
+          </div>
+          <div class="fg" id="fgPhone">
+            <label for="phone">연락처 <span>*</span></label>
+            <input id="phone" type="tel" placeholder="010-0000-0000" autocomplete="tel" required>
+            <div class="err">연락처를 입력해 주세요.</div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="fg">
+            <label for="space">공간 유형</label>
+            <select id="space">
+              <option>거실 · 단일 공간</option>
+              <option selected>주거 전체 리모델링</option>
+              <option>주방 · 욕실 부분 시공</option>
+              <option>상업공간 (카페 · 쇼룸 · 사무실)</option>
+            </select>
+          </div>
+          <div class="fg">
+            <label for="pyeong">평형</label>
+            <select id="pyeong">
+              <option>20평 미만</option>
+              <option selected>20~35평</option>
+              <option>35~50평</option>
+              <option>50평 이상</option>
+            </select>
+          </div>
+        </div>
+        <div class="fg">
+          <label for="budget">예상 예산</label>
+          <select id="budget">
+            <option>1,000만 원 미만</option>
+            <option>1,000만 ~ 2,000만 원</option>
+            <option selected>2,000만 ~ 4,000만 원</option>
+            <option>4,000만 원 이상</option>
+          </select>
+        </div>
+        <div class="fg">
+          <label for="message">상담 내용 (선택)</label>
+          <textarea id="message" placeholder="원하는 분위기, 공사 시기, 궁금한 점을 자유롭게 적어 주세요."></textarea>
+        </div>
+        <label class="agree" for="agree">
+          <input type="checkbox" id="agree">
+          <span>[필수] 개인정보 수집·이용에 동의합니다. (상담 목적 외 사용하지 않으며, 이 샘플 페이지에서는 저장되지 않습니다.)</span>
+        </label>
+        <button type="submit" class="btn btn-dark btn-lg">무료 견적 상담 신청하기</button>
+        <div class="result" id="result" role="status"></div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>ATELIER SEON 아틀리에 선</b> · 인테리어 시공사례 포트폴리오 웹<br>포트폴리오 샘플 · 2026</div>
+    <div class="note">본 페이지는 특정 고객사의 실제 의뢰가 아닌 <b>포트폴리오용 샘플</b>입니다. ‘아틀리에 선’은 가상 브랜드이며 모든 이미지·수치·문구는 예시입니다.</div>
+  </div>
+</footer>
+
+<div class="m-cta"><a href="#consult" class="btn btn-dark">무료 견적 상담 신청</a></div>
+
+<script>
+(function(){
+  // ---- before/after sliders ----
+  document.querySelectorAll('.ba').forEach(function(ba){
+    var range = ba.querySelector('input[type=range]');
+    if(!range) return;
+    var set = function(){ ba.style.setProperty('--pos', range.value + '%'); };
+    range.addEventListener('input', set);
+    set();
+  });
+
+  // ---- filter tabs ----
+  var filterWrap = document.querySelector('.filters');
+  var cards = document.querySelectorAll('#projectGrid .card');
+  filterWrap.addEventListener('click', function(e){
+    var b = e.target.closest('button');
+    if(!b) return;
+    var f = b.getAttribute('data-filter');
+    filterWrap.querySelectorAll('button').forEach(function(x){
+      x.setAttribute('aria-pressed', x === b ? 'true' : 'false');
+    });
+    cards.forEach(function(c){
+      c.classList.toggle('hide', f !== 'all' && c.getAttribute('data-cat') !== f);
+    });
+  });
+
+  // ---- form (sample only) ----
+  var form = document.getElementById('consultForm');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var ok = true;
+    var checks = [
+      ['fgName', document.getElementById('name').value.trim().length > 1],
+      ['fgPhone', document.getElementById('phone').value.trim().length >= 8]
+    ];
+    checks.forEach(function(c){
+      var el = document.getElementById(c[0]);
+      el.classList.toggle('invalid', !c[1]);
+      if(!c[1]) ok = false;
+    });
+    var res = document.getElementById('result');
+    if(!ok){ res.className = 'result show'; res.textContent = '필수 항목(*)을 모두 입력해 주세요.'; return; }
+    if(!document.getElementById('agree').checked){ res.className = 'result show'; res.textContent = '개인정보 수집·이용 동의에 체크해 주세요.'; return; }
+    res.className = 'result show';
+    res.textContent = '샘플 페이지입니다. 실제 상담 접수는 이루어지지 않으며, 입력하신 내용은 어디에도 전송·저장되지 않습니다.';
+  });
+})();
+</script>
+</body>
+</html>

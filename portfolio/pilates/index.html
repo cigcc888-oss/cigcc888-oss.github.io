@@ -1,0 +1,576 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>밸런스랩 BALANCE LAB — 프리미엄 필라테스 스튜디오 예약 랜딩 (포트폴리오 샘플)</title>
+<meta name="description" content="로컬 비즈니스 예약 유도 랜딩페이지 포트폴리오 샘플. 가상 브랜드 '밸런스랩'으로 제작한 예시이며 실제 고객사 의뢰가 아닙니다.">
+<style>
+  :root{
+    --ivory:#f8f5ef; --ivory2:#fdfcf9; --forest:#2d4034; --forest2:#3e5545;
+    --sage:#8fa58f; --sage-l:#dde5d9; --sand:#ece5d8; --ink:#22261f;
+    --muted:#7b8377; --line:#e2dbcd; --gold:#b08d57; --white:#fff;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:84px}
+  body{font-family:"Noto Sans CJK KR","Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:var(--ink);background:var(--ivory2);line-height:1.6;-webkit-font-smoothing:antialiased;word-break:keep-all}
+  a{color:inherit;text-decoration:none}
+  img{display:block;max-width:100%}
+  button{font:inherit;cursor:pointer}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+  .sample-bar{background:var(--forest);color:#dbe5d9;font-size:12.5px;text-align:center;padding:8px 16px}
+  .sample-bar b{color:#f1d9ae;font-weight:700}
+
+  header{position:sticky;top:0;z-index:50;background:rgba(253,252,249,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;height:70px;gap:16px}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.02em;font-size:18px}
+  .logo .mark{width:34px;height:34px;border-radius:50%;border:2px solid var(--forest);display:grid;place-items:center;font-size:12px;font-weight:800;color:var(--forest)}
+  .logo small{display:block;font-size:10px;letter-spacing:.2em;color:var(--muted);font-weight:600}
+  nav{display:flex;gap:24px;font-size:14.5px;font-weight:600;color:var(--muted)}
+  nav a:hover{color:var(--ink)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:12px 22px;border-radius:999px;font-weight:700;font-size:14.5px;border:1px solid transparent;transition:.18s;white-space:nowrap}
+  .btn-forest{background:var(--forest);color:#fff}
+  .btn-forest:hover{background:var(--forest2)}
+  .btn-line{background:transparent;border-color:#c6c0b1;color:var(--ink)}
+  .btn-line:hover{border-color:var(--forest)}
+  .btn-lg{padding:16px 30px;font-size:16px}
+
+  /* hero */
+  .hero{background:linear-gradient(180deg,#eef1ea 0%,var(--ivory2) 100%);padding:54px 0 54px;overflow:hidden}
+  .hero .grid{display:grid;grid-template-columns:1.02fr .98fr;gap:48px;align-items:center}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.16em;color:var(--forest);background:var(--sage-l);padding:7px 13px;border-radius:999px}
+  h1{font-size:54px;line-height:1.16;letter-spacing:-.035em;margin:20px 0 18px;font-weight:800}
+  h1 em{font-style:normal;color:#6f8a6f}
+  .hero p.lead{font-size:17px;color:var(--muted);max-width:480px}
+  .hero .cta{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}
+  .hero .meta{display:flex;gap:26px;margin-top:30px;flex-wrap:wrap}
+  .hero .meta div{border-left:1px solid var(--line);padding-left:14px}
+  .hero .meta b{display:block;font-size:19px;letter-spacing:-.02em}
+  .hero .meta span{font-size:12.5px;color:var(--muted)}
+  .hero-visual{position:relative}
+  .hero-visual .main{border-radius:26px;overflow:hidden;box-shadow:0 30px 70px rgba(45,64,52,.2)}
+  .hero-visual .main img{width:100%;aspect-ratio:16/11;object-fit:cover}
+  .float-card{position:absolute;background:#fff;border-radius:16px;padding:14px 18px;box-shadow:0 16px 38px rgba(45,64,52,.16);border:1px solid var(--line)}
+  .float-card small{display:block;font-size:11.5px;color:var(--muted)}
+  .float-card b{font-size:15.5px;letter-spacing:-.01em}
+  .fc1{top:24px;right:-18px}
+  .fc2{left:-22px;bottom:26px;display:flex;align-items:center;gap:11px}
+  .fc2 .ic{width:40px;height:40px;border-radius:50%;background:var(--sage-l);display:grid;place-items:center;font-size:18px}
+
+  .quick{background:var(--forest);color:#e7eee5}
+  .quick .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:22px 24px}
+  .quick b{display:block;font-size:16px;color:#f1d9ae}
+  .quick span{font-size:12.5px;color:#b9c8b6}
+
+  section{padding:84px 0}
+  section.alt{background:#f1ede4}
+  .sec-head{max-width:640px;margin:0 auto 44px;text-align:center}
+  .sec-head h2{font-size:36px;letter-spacing:-.03em;line-height:1.25;font-weight:800;margin-top:12px}
+  .sec-head p{color:var(--muted);margin-top:12px;font-size:15.5px}
+
+  /* programs */
+  .prog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .prog{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px 26px;display:flex;flex-direction:column;position:relative}
+  .prog.featured{border-color:var(--forest);box-shadow:0 18px 44px rgba(45,64,52,.12)}
+  .prog .badge{position:absolute;top:-13px;left:26px;background:var(--forest);color:#f1d9ae;font-size:11.5px;font-weight:700;padding:5px 12px;border-radius:999px;letter-spacing:.04em}
+  .prog .p-ico{width:46px;height:46px;border-radius:14px;background:var(--sage-l);display:grid;place-items:center;font-size:20px;margin-bottom:14px}
+  .prog h3{font-size:21px;letter-spacing:-.02em}
+  .prog .sub{font-size:13px;color:var(--muted);margin:4px 0 14px}
+  .prog p.desc{font-size:14px;color:#5d6559;flex:1}
+  .prog .price{margin-top:20px;padding-top:16px;border-top:1px dashed var(--line)}
+  .prog .price small{font-size:12px;color:var(--muted);display:block}
+  .prog .price b{font-size:23px;letter-spacing:-.02em}
+  .prog .price b span{font-size:13px;font-weight:600;color:var(--muted)}
+  .prog .btn{margin-top:16px;width:100%}
+
+  /* instructors */
+  .inst-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .inst{background:#fff;border-radius:22px;overflow:hidden;border:1px solid var(--line)}
+  .inst .ph{aspect-ratio:4/4.6;overflow:hidden;background:var(--sand)}
+  .inst .ph img{width:100%;height:100%;object-fit:cover;object-position:center 22%;transition:transform .5s}
+  .inst:hover .ph img{transform:scale(1.03)}
+  .inst .body{padding:20px 22px 24px}
+  .inst .role{font-size:11.5px;font-weight:700;letter-spacing:.12em;color:#6f8a6f}
+  .inst h3{font-size:20px;margin:6px 0 2px;letter-spacing:-.02em}
+  .inst .spec{font-size:13px;color:var(--muted);margin-bottom:10px}
+  .inst p{font-size:13.5px;color:#5d6559}
+  .inst .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+  .inst .tags span{font-size:11.5px;background:var(--ivory);border:1px solid var(--line);border-radius:999px;padding:4px 10px;color:#5d6559}
+  .ai-note{text-align:center;font-size:11.5px;color:#9aa294;margin-top:16px}
+
+  /* timetable */
+  .tt-tabs{display:flex;justify-content:center;gap:8px;margin-bottom:26px;flex-wrap:wrap}
+  .tt-tabs button{padding:10px 20px;border-radius:999px;border:1px solid #cdc7b8;background:transparent;font-weight:700;font-size:14px;color:#5d6559}
+  .tt-tabs button[aria-pressed=true]{background:var(--forest);border-color:var(--forest);color:#fff}
+  .tt-wrap{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px;overflow:hidden}
+  .tt-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  table.timetable{width:100%;border-collapse:separate;border-spacing:6px;min-width:620px}
+  table.timetable th{font-size:12.5px;color:var(--muted);font-weight:700;padding:6px 4px;text-align:center}
+  table.timetable th.rh{text-align:left;white-space:nowrap;font-size:13px;color:var(--ink);padding-right:10px}
+  table.timetable td{text-align:center;border-radius:10px;padding:11px 4px;font-size:12.5px;font-weight:700;background:#f2efe7;color:#8c9387}
+  table.timetable td.open{background:#e3ecd9;color:#33503a}
+  table.timetable td.full{background:#f3e6e0;color:#a07563}
+  .tt-legend{display:flex;gap:16px;justify-content:flex-start;margin-top:16px;font-size:12px;color:var(--muted);flex-wrap:wrap}
+  .tt-legend i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+  .price-compare{width:100%;border-collapse:collapse;font-size:14px;margin-top:26px}
+  .price-compare caption{text-align:left;font-size:16px;font-weight:800;letter-spacing:-.02em;padding-bottom:10px}
+  .price-compare th,.price-compare td{padding:12px 8px;border-bottom:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums}
+  .price-compare th:first-child,.price-compare td:first-child{text-align:left}
+  .price-compare thead th{font-size:12.5px;color:var(--muted);font-weight:700}
+  .price-compare tbody tr.active{background:#eef3ea}
+  .price-compare tbody td{font-weight:600}
+  .price-compare tbody td:first-child{font-weight:800}
+
+  /* band */
+  .band{background:linear-gradient(120deg,var(--forest) 0%,#3c5644 100%);color:#fff;border-radius:26px;padding:44px 46px;display:flex;align-items:center;justify-content:space-between;gap:26px;flex-wrap:wrap;margin:0 auto}
+  .band h2{font-size:30px;letter-spacing:-.03em;line-height:1.3}
+  .band p{color:#c1d0be;margin-top:6px;font-size:15px}
+  .band .btn{background:#f1d9ae;color:var(--forest);padding:16px 28px}
+  .band .btn:hover{background:#fff}
+
+  /* reserve form */
+  .reserve{background:#f1ede4}
+  .reserve .cols{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}
+  .reserve .sec-head{text-align:left;margin:0}
+  .reserve .info{margin-top:24px;display:grid;gap:12px;font-size:14px;color:#5d6559}
+  .reserve .info div{display:flex;gap:12px}
+  .reserve .info b{color:var(--ink);min-width:70px}
+  .form-card{background:#fff;border-radius:24px;padding:32px;border:1px solid var(--line)}
+  .form-card h3{font-size:21px;letter-spacing:-.02em;margin-bottom:4px}
+  .form-card > p{font-size:12.5px;color:var(--muted);margin-bottom:20px}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .fg{margin-bottom:14px}
+  .fg label{display:block;font-size:12.5px;font-weight:700;margin-bottom:6px}
+  .fg label span{color:#6f8a6f}
+  .fg input,.fg select,.fg textarea{width:100%;border:1px solid #d8d1c2;border-radius:12px;padding:12px 13px;font:inherit;font-size:14.5px;background:#fcfbf7;color:var(--ink)}
+  .fg input:focus,.fg select:focus,.fg textarea:focus{outline:2px solid var(--sage);border-color:var(--sage);background:#fff}
+  .fg textarea{min-height:80px;resize:vertical}
+  .fg.invalid input,.fg.invalid select{border-color:#b3261e}
+  .fg .err{display:none;font-size:11.5px;color:#b3261e;margin-top:4px}
+  .fg.invalid .err{display:block}
+  .agree{display:flex;gap:9px;align-items:flex-start;font-size:12.5px;color:var(--muted);margin:4px 0 18px}
+  .agree input{margin-top:3px;accent-color:var(--forest);width:16px;height:16px}
+  .form-card .btn{width:100%}
+  .result{display:none;margin-top:14px;padding:12px 15px;border-radius:12px;background:#e9efe4;color:#33503a;font-size:13.5px}
+  .result.show{display:block}
+
+  footer{background:#222c24;color:#9eac9b;font-size:12.5px;padding:34px 0 40px}
+  footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+  footer b{color:#e7eee5}
+  footer .note{max-width:600px;line-height:1.6}
+
+  .m-cta{display:none;position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(253,252,249,.97);border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom));gap:8px}
+  .m-cta .btn{flex:1;padding:14px 10px}
+
+  @media (max-width:980px){
+    nav{display:none}
+    .hero .grid{grid-template-columns:1fr;gap:30px}
+    h1{font-size:42px}
+    .prog-grid,.inst-grid{grid-template-columns:1fr}
+    .reserve .cols{grid-template-columns:1fr;gap:30px}
+    .quick .wrap{grid-template-columns:repeat(2,1fr)}
+    .fc1{right:10px}
+    .fc2{left:10px}
+  }
+  @media (max-width:640px){
+    .wrap{padding:0 18px}
+    body{padding-bottom:76px}
+    section{padding:60px 0}
+    h1{font-size:34px}
+    .hero{padding:34px 0}
+    .sec-head h2{font-size:27px}
+    .row{grid-template-columns:1fr}
+    .form-card{padding:24px 18px}
+    .tt-wrap{padding:18px 14px}
+    .band{padding:30px 24px}
+    .band h2{font-size:24px}
+    .m-cta{display:flex}
+    header .wrap{height:60px}
+    .logo{font-size:16px}
+    header .btn{padding:10px 14px;font-size:13px}
+    .hero .meta{gap:14px}
+    .hero .meta b{font-size:16px}
+  }
+</style>
+</head>
+<body>
+
+<div class="sample-bar">이 페이지는 <b>포트폴리오용 샘플</b>입니다 · 가상 브랜드 <b>밸런스랩(BALANCE LAB)</b>으로 제작한 예시이며 특정 고객사의 실제 의뢰가 아닙니다.</div>
+
+<header>
+  <div class="wrap">
+    <a href="#top" class="logo" aria-label="밸런스랩 홈">
+      <span class="mark">BL</span>
+      <span>밸런스랩<small>BALANCE LAB</small></span>
+    </a>
+    <nav aria-label="주요 메뉴">
+      <a href="#programs">프로그램</a>
+      <a href="#teachers">강사진</a>
+      <a href="#timetable">시간표·가격</a>
+      <a href="#reserve">예약</a>
+    </nav>
+    <a href="#reserve" class="btn btn-forest">체험 수업 예약</a>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap grid">
+      <div>
+        <span class="eyebrow">PREMIUM PILATES STUDIO</span>
+        <h1>몸의 균형을<br>되찾는 <em>50분</em></h1>
+        <p class="lead">소수 정예 4:1 수업과 1:1 개인 레슨. 오전 7시부터 밤 10시까지, 나의 일정에 맞춰 움직임을 설계합니다.</p>
+        <div class="cta">
+          <a href="#reserve" class="btn btn-forest btn-lg">체험 수업 예약하기</a>
+          <a href="#timetable" class="btn btn-line btn-lg">시간표 · 가격 보기</a>
+        </div>
+        <div class="meta">
+          <div><b>07:00 – 22:00</b><span>운영 시간</span></div>
+          <div><b>4:1</b><span>소수 정예 그룹</span></div>
+          <div><b>25,000원</b><span>체험 수업 1회</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="main"><img src="assets/hero.jpg" alt="밸런스랩 필라테스 스튜디오 내부 예시 이미지" width="1344" height="756"></div>
+        <div class="float-card fc1"><small>수업 정원</small><b>4:1 소수 정예</b></div>
+        <div class="float-card fc2"><span class="ic" aria-hidden="true">🧘</span><span><small>오늘도 예약 가능</small><b>체험 수업 1회 25,000원</b></span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="quick">
+    <div class="wrap">
+      <div><b>07:00 – 22:00</b><span>평일 · 토요일 운영</span></div>
+      <div><b>1:1 / 2:1 / 4:1</b><span>수준에 맞는 세 가지 수업</span></div>
+      <div><b>체형 분석 포함</b><span>첫 방문 시 무료 체형 분석</span></div>
+      <div><b>샤워실 · 주차</b><span>건물 내 주차 1시간 무료</span></div>
+    </div>
+  </div>
+
+  <!-- PROGRAMS -->
+  <section id="programs">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">PROGRAMS</span>
+        <h2>나에게 맞는 수업을<br>골라 보세요</h2>
+        <p>모든 수업은 리포머(Reformer)를 기본으로 하며, 강사가 체형과 목표에 맞춰 강도를 조절합니다.</p>
+      </div>
+      <div class="prog-grid">
+        <article class="prog">
+          <div class="p-ico" aria-hidden="true">👤</div>
+          <h3>1:1 개인 레슨</h3>
+          <div class="sub">50분 · 강사 1명 · 정원 1명</div>
+          <p class="desc">통증·체형 교정이나 대회 준비처럼 개인 목표가 뚜렷한 분께. 모든 동작을 세밀하게 코칭합니다.</p>
+          <div class="price"><small>1회 체험</small><b>90,000<span>원</span></b></div>
+          <a href="#reserve" class="btn btn-line">개인 레슨 예약</a>
+        </article>
+        <article class="prog featured">
+          <span class="badge">가장 인기</span>
+          <div class="p-ico" aria-hidden="true">👥</div>
+          <h3>2:1 듀엣 레슨</h3>
+          <div class="sub">50분 · 강사 1명 · 정원 2명</div>
+          <p class="desc">친구·배우자와 함께. 개인 레슨처럼 촘촘한 코칭을 받으면서 부담은 나눌 수 있는 수업입니다.</p>
+          <div class="price"><small>1회 체험</small><b>60,000<span>원</span></b></div>
+          <a href="#reserve" class="btn btn-forest">듀엣 레슨 예약</a>
+        </article>
+        <article class="prog">
+          <div class="p-ico" aria-hidden="true">🫧</div>
+          <h3>4:1 소그룹</h3>
+          <div class="sub">50분 · 강사 1명 · 정원 4명</div>
+          <p class="desc">리포머가 처음이어도 괜찮습니다. 또래 그룹과 함께 재미있게 기초부터 탄탄하게 쌓아갑니다.</p>
+          <div class="price"><small>1회 체험</small><b>35,000<span>원</span></b></div>
+          <a href="#reserve" class="btn btn-line">소그룹 예약</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEACHERS -->
+  <section id="teachers" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">INSTRUCTORS</span>
+        <h2>당신의 몸을 읽는<br>세 명의 강사</h2>
+        <p>모두 국제 필라테스 자격을 보유하고, 매년 정기 보수 교육을 이수합니다.</p>
+      </div>
+      <div class="inst-grid">
+        <article class="inst">
+          <div class="ph"><img src="assets/teacher1.jpg" alt="김서연 원장 (가상 인물 샘플 이미지)" loading="lazy"></div>
+          <div class="body">
+            <div class="role">원장 · 대표</div>
+            <h3>김서연</h3>
+            <div class="spec">재활 필라테스 12년 · 체형 분석</div>
+            <p>수술 후 재활과 골반·척추 정렬 교정을 주로 담당합니다. “아프지 않게, 오래 쓰는 몸”을 목표로 합니다.</p>
+            <div class="tags"><span>재활</span><span>체형 교정</span><span>1:1 개인</span></div>
+          </div>
+        </article>
+        <article class="inst">
+          <div class="ph"><img src="assets/teacher2.jpg" alt="윤하은 강사 (가상 인물 샘플 이미지)" loading="lazy"></div>
+          <div class="body">
+            <div class="role">강사</div>
+            <h3>윤하은</h3>
+            <div class="spec">매트 · 소도구 6년</div>
+            <p>소도구와 매트를 활용해 대근육을 깨우는 수업을 진행합니다. 임산부·산후 회복 그룹도 함께합니다.</p>
+            <div class="tags"><span>매트</span><span>소도구</span><span>산후 회복</span></div>
+          </div>
+        </article>
+        <article class="inst">
+          <div class="ph"><img src="assets/teacher3.jpg" alt="박지훈 강사 (가상 인물 샘플 이미지)" loading="lazy"></div>
+          <div class="body">
+            <div class="role">강사</div>
+            <h3>박지훈</h3>
+            <div class="spec">운동처방 · 컨디셔닝 8년</div>
+            <p>러닝·골프 등 운동 수행 능력을 높이는 근력 수업을 맡습니다. 남성 회원을 위한 개인 레슨도 진행합니다.</p>
+            <div class="tags"><span>근력</span><span>러너 · 골퍼</span><span>2:1 듀엣</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="ai-note">* 강사 사진은 샘플용 AI 생성 이미지이며, 등장인물은 실제 인물이 아닌 가상의 인물입니다.</p>
+    </div>
+  </section>
+
+  <!-- TIMETABLE + PRICING -->
+  <section id="timetable">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">TIMETABLE &amp; PRICE</span>
+        <h2>이번 주 시간표와<br>가격 비교</h2>
+        <p>수업 종류를 바꿔 보면 해당 수업의 시간표와 요금이 표시됩니다. 시간표는 예시 데이터입니다.</p>
+      </div>
+
+      <div class="tt-tabs" role="group" aria-label="수업 종류 선택" id="ttTabs">
+        <button type="button" data-prog="personal" aria-pressed="true">1:1 개인</button>
+        <button type="button" data-prog="duet" aria-pressed="false">2:1 듀엣</button>
+        <button type="button" data-prog="group" aria-pressed="false">4:1 소그룹</button>
+      </div>
+
+      <div class="tt-wrap">
+        <div class="tt-scroll">
+          <table class="timetable" id="timetableTable">
+            <caption style="position:absolute;left:-9999px">주간 시간표</caption>
+            <thead>
+              <tr><th scope="col" style="text-align:left">시간대</th><th scope="col">월</th><th scope="col">화</th><th scope="col">수</th><th scope="col">목</th><th scope="col">금</th><th scope="col">토</th></tr>
+            </thead>
+            <tbody id="ttBody"></tbody>
+          </table>
+        </div>
+        <div class="tt-legend">
+          <span><i style="background:#e3ecd9"></i>예약 가능</span>
+          <span><i style="background:#f3e6e0"></i>마감</span>
+          <span><i style="background:#f2efe7"></i>수업 없음</span>
+          <span style="margin-left:auto">* 샘플 시간표입니다</span>
+        </div>
+
+        <table class="price-compare" id="priceTable">
+          <caption>수업별 가격 비교 (샘플 요금표)</caption>
+          <thead>
+            <tr><th scope="col">프로그램</th><th scope="col">체험 1회</th><th scope="col">10회권</th><th scope="col">20회권</th></tr>
+          </thead>
+          <tbody>
+            <tr data-prog="personal"><td>1:1 개인 레슨</td><td>90,000원</td><td>810,000원</td><td>1,520,000원</td></tr>
+            <tr data-prog="duet"><td>2:1 듀엣 레슨</td><td>60,000원</td><td>540,000원</td><td>1,020,000원</td></tr>
+            <tr data-prog="group"><td>4:1 소그룹</td><td>35,000원</td><td>315,000원</td><td>590,000원</td></tr>
+          </tbody>
+        </table>
+        <p style="font-size:11.5px;color:#9aa294;margin-top:12px">* 첫 방문 체험 수업은 전 프로그램 1회 25,000원(샘플 기준)이며, 10회권·20회권은 3개월 유효입니다. 모든 요금은 예시입니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BAND -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2>첫 수업이 궁금하세요?</h2>
+          <p>체험 수업 1회 25,000원 — 체형 분석까지 함께 받아 보세요.</p>
+        </div>
+        <a href="#reserve" class="btn btn-lg">체험 수업 예약하기 →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESERVE -->
+  <section id="reserve" class="reserve">
+    <div class="wrap cols">
+      <div>
+        <div class="sec-head">
+          <span class="eyebrow">RESERVATION</span>
+          <h2>체험 수업 예약</h2>
+          <p>아래 내용을 남겨 주시면 담당자가 1영업일 이내에 시간을 확정해 드립니다.</p>
+        </div>
+        <div class="info">
+          <div><b>운영 시간</b><span>평일 07:00 – 22:00 · 토요일 09:00 – 15:00 (일요일 휴무)</span></div>
+          <div><b>예약 안내</b><span>체험 수업은 하루 전까지 예약·변경이 가능합니다.</span></div>
+          <div><b>안내</b><span>이 페이지는 포트폴리오 샘플입니다. 예약 폼은 실제로 접수되지 않습니다.</span></div>
+        </div>
+      </div>
+
+      <form class="form-card" id="reserveForm" novalidate>
+        <h3>체험 수업 신청서</h3>
+        <p><span style="color:#6f8a6f">*</span> 표시는 필수 항목입니다. (샘플 폼 · 실제 예약 없음)</p>
+        <div class="row">
+          <div class="fg" id="fgName">
+            <label for="name">이름 <span>*</span></label>
+            <input id="name" type="text" placeholder="홍길동" autocomplete="name" required>
+            <div class="err">이름을 입력해 주세요.</div>
+          </div>
+          <div class="fg" id="fgPhone">
+            <label for="phone">연락처 <span>*</span></label>
+            <input id="phone" type="tel" placeholder="010-0000-0000" autocomplete="tel" required>
+            <div class="err">연락처를 입력해 주세요.</div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="fg">
+            <label for="program">관심 프로그램</label>
+            <select id="program">
+              <option>1:1 개인 레슨</option>
+              <option selected>2:1 듀엣 레슨</option>
+              <option>4:1 소그룹</option>
+              <option>아직 미정 (상담 후 결정)</option>
+            </select>
+          </div>
+          <div class="fg">
+            <label for="teacher">희망 강사</label>
+            <select id="teacher">
+              <option>무관 (가능한 강사 배정)</option>
+              <option>김서연 원장</option>
+              <option>윤하은 강사</option>
+              <option>박지훈 강사</option>
+            </select>
+          </div>
+        </div>
+        <div class="row">
+          <div class="fg">
+            <label for="day">희망 요일</label>
+            <select id="day">
+              <option>월요일</option><option>화요일</option><option selected>수요일</option>
+              <option>목요일</option><option>금요일</option><option>토요일</option>
+            </select>
+          </div>
+          <div class="fg">
+            <label for="time">희망 시간대</label>
+            <select id="time">
+              <option>오전 (07:00 – 12:00)</option>
+              <option selected>오후 (12:00 – 18:00)</option>
+              <option>저녁 (18:00 – 22:00)</option>
+            </select>
+          </div>
+        </div>
+        <div class="fg">
+          <label for="message">남기실 말 (선택)</label>
+          <textarea id="message" placeholder="운동 경험, 통증 부위, 궁금한 점을 자유롭게 적어 주세요."></textarea>
+        </div>
+        <label class="agree" for="agree">
+          <input type="checkbox" id="agree">
+          <span>[필수] 개인정보 수집·이용에 동의합니다. (예약 목적 외 사용하지 않으며, 이 샘플 페이지에서는 저장되지 않습니다.)</span>
+        </label>
+        <button type="submit" class="btn btn-forest btn-lg">체험 수업 예약 신청하기</button>
+        <div class="result" id="result" role="status"></div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>BALANCE LAB 밸런스랩</b> · 프리미엄 필라테스 스튜디오 예약 랜딩<br>포트폴리오 샘플 · 2026</div>
+    <div class="note">본 페이지는 특정 고객사의 실제 의뢰가 아닌 <b>포트폴리오용 샘플</b>입니다. ‘밸런스랩’은 가상 브랜드이며, 모든 요금·시간표·인물은 예시입니다.</div>
+  </div>
+</footer>
+
+<div class="m-cta" aria-label="모바일 고정 예약 버튼">
+  <a href="#timetable" class="btn btn-line">시간표</a>
+  <a href="#reserve" class="btn btn-forest">체험 수업 예약하기</a>
+</div>
+
+<script>
+(function(){
+  var TIMES = ['07:00','09:00','10:30','12:00','18:30','20:00'];
+  var DATA = {
+    personal: [
+      ['open','full','open','full','open','open'],
+      ['open','open','open','open','open','open'],
+      ['full','open','full','open','open','open'],
+      ['open','open','open','open','open','open'],
+      ['full','full','open','full','full','none'],
+      ['open','full','open','full','open','none']
+    ],
+    duet: [
+      ['full','open','full','open','full','open'],
+      ['open','full','open','full','open','open'],
+      ['open','open','full','open','open','full'],
+      ['open','open','open','open','open','none'],
+      ['full','full','open','full','full','none'],
+      ['open','open','full','full','open','none']
+    ],
+    group: [
+      ['open','open','open','open','open','open'],
+      ['full','open','full','open','full','open'],
+      ['open','full','open','full','open','open'],
+      ['open','full','open','open','open','none'],
+      ['open','full','open','full','open','none'],
+      ['full','open','open','full','open','none']
+    ]
+  };
+  var LABEL = { open:'예약 가능', full:'마감', none:'–' };
+
+  var body = document.getElementById('ttBody');
+  var tabs = document.getElementById('ttTabs');
+  var priceRows = document.querySelectorAll('#priceTable tbody tr');
+
+  function render(prog){
+    var rows = DATA[prog];
+    var html = '';
+    rows.forEach(function(row, i){
+      html += '<tr><th scope="row" class="rh">' + TIMES[i] + '</th>';
+      row.forEach(function(cell){
+        if(cell === 'none') html += '<td class="none" aria-label="수업 없음">–</td>';
+        else html += '<td class="' + cell + '">' + (cell === 'open' ? '예약 가능' : '마감') + '</td>';
+      });
+      html += '</tr>';
+    });
+    body.innerHTML = html;
+    priceRows.forEach(function(r){
+      r.classList.toggle('active', r.getAttribute('data-prog') === prog);
+    });
+  }
+
+  tabs.addEventListener('click', function(e){
+    var b = e.target.closest('button');
+    if(!b) return;
+    var prog = b.getAttribute('data-prog');
+    tabs.querySelectorAll('button').forEach(function(x){
+      x.setAttribute('aria-pressed', x === b ? 'true' : 'false');
+    });
+    render(prog);
+  });
+  render('personal');
+
+  // ---- form (sample only) ----
+  var form = document.getElementById('reserveForm');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var ok = true;
+    var checks = [
+      ['fgName', document.getElementById('name').value.trim().length > 1],
+      ['fgPhone', document.getElementById('phone').value.trim().length >= 8]
+    ];
+    checks.forEach(function(c){
+      var el = document.getElementById(c[0]);
+      el.classList.toggle('invalid', !c[1]);
+      if(!c[1]) ok = false;
+    });
+    var res = document.getElementById('result');
+    if(!ok){ res.className = 'result show'; res.textContent = '필수 항목(*)을 모두 입력해 주세요.'; return; }
+    if(!document.getElementById('agree').checked){ res.className = 'result show'; res.textContent = '개인정보 수집·이용 동의에 체크해 주세요.'; return; }
+    res.className = 'result show';
+    res.textContent = '샘플 페이지입니다. 실제 예약은 접수되지 않으며, 입력하신 내용은 어디에도 전송·저장되지 않습니다.';
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>루멘 아크 LUMEN ARC — 이커머스 상세페이지 쇼케이스 860px (포트폴리오 샘플)</title>
+<meta name="description" content="이커머스 AI 제품 연출컷 및 860px 모바일 상세페이지 쇼케이스 포트폴리오 샘플. 가상 상품 '루멘 아크'로 제작한 예시입니다.">
+<style>
+  :root{
+    --bg:#e8e2d8; --paper:#fffdf9; --ink:#2a221b; --ink2:#564c42; --muted:#8b8175;
+    --line:#e8e1d5; --amber:#b87a3b; --amber-d:#8f5a24; --amber-l:#f6ead9;
+    --espresso:#2c2118; --white:#fff;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"Noto Sans CJK KR","Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;word-break:keep-all}
+  a{color:inherit;text-decoration:none}
+  img{display:block;max-width:100%}
+  button{font:inherit;cursor:pointer}
+
+  /* showcase top bar */
+  .showcase-bar{background:var(--espresso);color:#e4d6c4;text-align:center;font-size:12.5px;padding:10px 16px;letter-spacing:-.01em}
+  .showcase-bar b{color:#f0c48d}
+  .showcase-meta{max-width:860px;margin:26px auto 12px;padding:0 16px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;color:#6d6357;font-size:12px;letter-spacing:.06em}
+  .showcase-meta b{color:var(--ink);letter-spacing:0;font-size:13px}
+  .showcase-meta .pill{background:#fff;border:1px solid #d7cfc2;border-radius:999px;padding:5px 12px;font-weight:700;color:var(--ink)}
+
+  /* 860px detail canvas */
+  .canvas{width:860px;max-width:calc(100% - 24px);margin:0 auto 40px;background:var(--paper);box-shadow:0 30px 80px rgba(44,33,24,.18);overflow:hidden}
+  .pad{padding:0 44px}
+
+  /* detail hero */
+  .d-hero{position:relative}
+  .d-hero img{width:100%;aspect-ratio:16/9.5;object-fit:cover}
+  .d-hero .tag{position:absolute;left:26px;top:22px;background:rgba(44,33,24,.72);color:#f0c48d;font-size:11.5px;letter-spacing:.16em;font-weight:700;padding:7px 12px}
+  .brand-line{display:flex;justify-content:space-between;align-items:center;padding:26px 0 0;font-size:12px;letter-spacing:.18em;color:var(--amber-d);font-weight:700}
+  .brand-line span:last-child{color:var(--muted);letter-spacing:.04em}
+  h1{font-size:44px;line-height:1.22;letter-spacing:-.035em;font-weight:800;margin:14px 0 12px}
+  h1 em{font-style:normal;color:var(--amber)}
+  .d-lead{font-size:16px;color:var(--ink2);max-width:640px}
+  .price-row{display:flex;align-items:flex-end;gap:10px;margin-top:22px;flex-wrap:wrap}
+  .price-row .sale{font-size:34px;font-weight:800;letter-spacing:-.03em;color:var(--amber-d)}
+  .price-row .orig{font-size:15px;color:var(--muted);text-decoration:line-through;padding-bottom:6px}
+  .price-row .off{font-size:13px;font-weight:800;color:#fff;background:var(--amber);padding:3px 8px;border-radius:4px;margin-bottom:7px}
+  .hero-points{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+  .hero-points span{font-size:12px;color:var(--ink2);border:1px solid var(--line);background:#fff;padding:6px 11px;border-radius:999px}
+  .d-cta-row{display:flex;gap:10px;margin-top:22px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:15px 26px;border-radius:6px;font-weight:800;font-size:15.5px;border:1px solid transparent;transition:.18s;white-space:nowrap}
+  .btn-amber{background:var(--amber);color:#fff;flex:1}
+  .btn-amber:hover{background:var(--amber-d)}
+  .btn-line{background:#fff;border-color:#d3c8b8;color:var(--ink)}
+  .btn-line:hover{border-color:var(--ink)}
+
+  /* blocks */
+  .block{padding:54px 0 0}
+  .kicker{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.18em;color:var(--amber-d);margin-bottom:10px}
+  h2{font-size:30px;line-height:1.3;letter-spacing:-.03em;font-weight:800}
+  .center{text-align:center}
+  .center .lead{color:var(--muted);font-size:14.5px;margin-top:8px}
+  .divider{height:1px;background:var(--line);margin:44px 0 0}
+
+  .empathy{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:24px}
+  .empathy div{background:#fff;border:1px solid var(--line);padding:20px 18px;border-radius:10px;font-size:14px;color:var(--ink2)}
+  .empathy b{display:block;font-size:15px;color:var(--ink);margin-bottom:5px}
+  .empathy .e{font-size:20px;display:block;margin-bottom:8px}
+
+  .point{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center;margin-top:30px}
+  .point.rev .txt{order:2}
+  .point .ph{border-radius:8px;overflow:hidden;background:#efe8dd}
+  .point .ph img{width:100%;aspect-ratio:4/3.4;object-fit:cover}
+  .point .num{font-size:12px;font-weight:800;letter-spacing:.16em;color:var(--amber);margin-bottom:8px}
+  .point h3{font-size:24px;letter-spacing:-.025em;line-height:1.3;font-weight:800;margin-bottom:10px}
+  .point p{font-size:14.5px;color:var(--ink2)}
+  .point ul{margin-top:12px;display:grid;gap:6px;font-size:13.5px;color:var(--ink2);list-style:none}
+  .point li{padding-left:16px;position:relative}
+  .point li::before{content:"";position:absolute;left:0;top:9px;width:6px;height:6px;border-radius:50%;background:var(--amber)}
+
+  .bright{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:24px}
+  .bcard{background:#fff;border:1px solid var(--line);border-radius:10px;padding:22px 16px;text-align:center}
+  .bcard .orb{width:64px;height:64px;border-radius:50%;margin:0 auto 12px;background:radial-gradient(circle at 50% 45%,#ffe9bd,#d99a4d);display:block}
+  .bcard:nth-child(2) .orb{background:radial-gradient(circle at 50% 45%,#ffe3ae,#c9883f);opacity:.82}
+  .bcard:nth-child(3) .orb{background:radial-gradient(circle at 50% 45%,#ffdc9c,#b87834);opacity:.66}
+  .bcard b{font-size:15px}
+  .bcard span{display:block;font-size:12.5px;color:var(--muted);margin-top:4px}
+
+  /* before after */
+  .ba{margin-top:26px;position:relative;overflow:hidden;border-radius:10px;--pos:52;aspect-ratio:4/2.6;user-select:none;background:#ddd}
+  .ba img{width:100%;height:100%;object-fit:cover;pointer-events:none}
+  .ba .after-layer{position:absolute;inset:0;clip-path:inset(0 0 0 calc(var(--pos) * 1%))}
+  .ba .after-layer img{width:100%;height:100%;object-fit:cover}
+  .ba .handle{position:absolute;top:0;bottom:0;left:calc(var(--pos) * 1%);width:2px;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.1);pointer-events:none}
+  .ba .handle::after{content:"⇄";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:40px;height:40px;border-radius:50%;background:#fff;color:var(--ink);display:grid;place-items:center;font-size:16px;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+  .ba .lbl{position:absolute;top:14px;font-size:10.5px;font-weight:800;letter-spacing:.14em;padding:5px 10px;border-radius:4px;pointer-events:none}
+  .ba .lbl-b{left:14px;background:rgba(44,33,24,.6);color:#fff}
+  .ba .lbl-a{right:14px;background:rgba(184,122,59,.92);color:#fff}
+  .ba input[type=range]{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+  .ba-hint{font-size:12px;color:var(--muted);margin-top:8px;text-align:center}
+
+  /* package */
+  .pkg{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:center;margin-top:26px}
+  .pkg .ph{border-radius:8px;overflow:hidden}
+  .pkg .ph img{width:100%;aspect-ratio:4/3;object-fit:cover}
+  .pkg ul{list-style:none;display:grid;gap:10px;margin-top:12px}
+  .pkg li{display:flex;gap:12px;align-items:baseline;font-size:14.5px;padding-bottom:10px;border-bottom:1px dashed var(--line)}
+  .pkg li b{font-size:12px;color:var(--amber-d);min-width:24px}
+  .pkg li small{color:var(--muted);font-size:12.5px;margin-left:auto}
+
+  /* spec table */
+  table.spec{width:100%;border-collapse:collapse;margin-top:22px;font-size:14px}
+  table.spec th{width:160px;text-align:left;color:var(--muted);font-weight:600;padding:12px 10px;background:#f7f2ea;border-bottom:1px solid var(--line)}
+  table.spec td{padding:12px 14px;border-bottom:1px solid var(--line);color:var(--ink2)}
+
+  /* buy box */
+  .buybox{margin:44px 0 0;background:#faf5ec;border:1px solid #e6dccb;border-radius:12px;padding:28px 30px}
+  .buybox h3{font-size:19px;letter-spacing:-.02em;margin-bottom:16px}
+  .opt-label{font-size:12.5px;font-weight:700;color:var(--ink2);margin-bottom:8px;display:block}
+  .opts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:18px}
+  .opt{border:1.5px solid #d8cdbd;background:#fff;border-radius:8px;padding:13px 14px;text-align:left;display:flex;justify-content:space-between;align-items:center;gap:10px}
+  .opt b{font-size:14px;display:block}
+  .opt small{font-size:11.5px;color:var(--muted)}
+  .opt .sw{width:22px;height:22px;border-radius:50%;flex:0 0 auto}
+  .opt[aria-pressed=true]{border-color:var(--amber);box-shadow:0 0 0 2px rgba(184,122,59,.18)}
+  .opt[aria-pressed=true]::after{content:"✓";color:var(--amber-d);font-weight:800}
+  .qty-row{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+  .qty{display:inline-flex;align-items:center;border:1px solid #d8cdbd;border-radius:8px;background:#fff;overflow:hidden}
+  .qty button{width:40px;height:42px;border:0;background:#fff;font-size:18px;color:var(--ink)}
+  .qty button:hover{background:#f3ede2}
+  .qty output{width:40px;text-align:center;font-weight:800;font-size:15px}
+  .total{text-align:right}
+  .total small{display:block;font-size:12px;color:var(--muted)}
+  .total b{font-size:26px;letter-spacing:-.02em;color:var(--amber-d)}
+  .buybox .btn{width:100%;margin-top:18px;padding:17px}
+  .toast{display:none;margin-top:12px;font-size:13px;color:#7a4b2a;background:#f2e3cf;border-radius:8px;padding:12px 14px;text-align:center}
+  .toast.show{display:block}
+
+  /* ship */
+  .ship{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}
+  .ship div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 16px}
+  .ship b{font-size:14px;display:block;margin-bottom:4px}
+  .ship span{font-size:12.5px;color:var(--muted)}
+
+  .d-footer{background:var(--espresso);color:#b9a998;font-size:12px;padding:26px 44px;margin-top:52px;line-height:1.7}
+  .d-footer b{color:#f0c48d}
+
+  @media (max-width:720px){
+    .pad{padding:0 20px}
+    .d-footer{padding:22px 20px}
+    h1{font-size:32px}
+    h2{font-size:24px}
+    .empathy,.bright,.ship{grid-template-columns:1fr}
+    .point,.pkg{grid-template-columns:1fr;gap:20px}
+    .point.rev .txt{order:0}
+    .opts{grid-template-columns:1fr}
+    .buybox{padding:22px 18px}
+    .d-cta-row{flex-direction:column}
+    .showcase-meta{margin-top:14px}
+    .block{padding-top:42px}
+  }
+</style>
+</head>
+<body>
+
+<div class="showcase-bar">이 상세페이지는 <b>포트폴리오용 샘플 쇼케이스</b>입니다 · 가상 상품 <b>루멘 아크(LUMEN ARC)</b> · 실제 판매·주문이 아닙니다</div>
+
+<div class="showcase-meta">
+  <span><b>E-COMMERCE DETAIL PAGE SHOWCASE</b> · 860px 모바일 상세페이지</span>
+  <span class="pill">860px · 반응형</span>
+</div>
+
+<main class="canvas">
+
+  <!-- HERO -->
+  <section class="d-hero">
+    <img src="assets/hero-wide.jpg" alt="루멘 아크 아크릴 무드 램프 연출컷 — 책상 위에서 따뜻한 빛을 내는 아치형 조명" width="1344" height="756">
+    <span class="tag">LUMEN ARC · MOOD LAMP</span>
+  </section>
+
+  <div class="pad">
+    <div class="brand-line"><span>LUMEN ARC 루멘 아크</span><span>상세페이지 샘플 · 가상 상품</span></div>
+    <h1>달 하나만 켜는 대신,<br><em>작은 아치</em>를 켭니다</h1>
+    <p class="d-lead">투명 아크릴과 황동 베이스, 세 단계의 은은한 빛. 책상 위에 두는 것만으로 방의 저녁이 달라지는 무드 램프.</p>
+    <div class="price-row">
+      <span class="sale">39,000원</span>
+      <span class="orig">59,000원</span>
+      <span class="off">34% OFF</span>
+    </div>
+    <div class="hero-points">
+      <span>무료배송</span><span>오늘 주문 시 내일 발송</span><span>3단 터치 밝기</span><span>USB-C 충전</span>
+    </div>
+    <div class="d-cta-row">
+      <a href="#buy" class="btn btn-amber">구매하기</a>
+      <a href="#compare" class="btn btn-line">연출 전 · 후 비교</a>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- EMPATHY -->
+    <section class="block">
+      <span class="kicker">BEFORE YOU BUY</span>
+      <h2>이런 저녁, 있으세요?</h2>
+      <div class="empathy">
+        <div><span class="e" aria-hidden="true">💡</span><b>방 조명은 너무 밝고</b>일을 마친 저녁, 눈부신 천장등은 켜기 싫어집니다.</div>
+        <div><span class="e" aria-hidden="true">🔌</span><b>전선은 지저분하고</b>콘센트를 찾아 연결하는 무드등은 금세 자리를 떠납니다.</div>
+        <div><span class="e" aria-hidden="true">🎁</span><b>선물은 작고 예뻐야</b>포장을 열었을 때 ‘와’ 소리가 나는 물건이 좋습니다.</div>
+      </div>
+    </section>
+
+    <!-- POINT 01 -->
+    <section class="block">
+      <span class="kicker">POINT 01</span>
+      <div class="point">
+        <div class="ph"><img src="assets/detail-light.jpg" alt="아크릴 가장자리로 번지는 따뜻한 빛 디테일 연출컷" loading="lazy"></div>
+        <div class="txt">
+          <div class="num">POINT 01 · LIGHT</div>
+          <h3>아크릴 한 겹을 통과한<br>은은한 웜 앰버 빛</h3>
+          <p>빛이 아크릴 단면을 따라 퍼지며 부드럽게 번집니다. 정면을 비추지 않아 눈이 편하고, 벽과 책상에 따뜻한 그림자를 남깁니다.</p>
+          <ul>
+            <li>색온도 2,700K의 웜 앰버</li>
+            <li>눈부심 없는 간접 조명 방식</li>
+            <li>수면 전 사용에 어울리는 낮은 밝기</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- POINT 02 -->
+    <section class="block">
+      <div class="point rev">
+        <div class="ph"><img src="assets/product-front.jpg" alt="투명 아크릴 아치와 황동 베이스 제품 연출컷" loading="lazy"></div>
+        <div class="txt">
+          <div class="num">POINT 02 · MATERIAL</div>
+          <h3>투명 아크릴과<br>황동 베이스의 조합</h3>
+          <p>8mm 두께의 투명 아크릴 패널과 무광 황동 도금 베이스. 유리처럼 무겁지 않으면서도 오래 두어도 변색이 적습니다.</p>
+          <ul>
+            <li>8mm 두께 아크릴 패널</li>
+            <li>미끄럼 방지 실리콘 패드 부착</li>
+            <li>먼지가 덜 앉는 무광 마감 베이스</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- POINT 03 -->
+    <section class="block">
+      <span class="kicker">POINT 03</span>
+      <div class="point">
+        <div class="txt">
+          <div class="num">POINT 03 · BRIGHTNESS</div>
+          <h3>손끝 한 번,<br>세 단계 밝기 조절</h3>
+          <p>베이스 위쪽을 가볍게 터치할 때마다 밝기가 바뀝니다. 잠자리 무드등부터 늦은 밤 독서등까지, 기분에 맞게 고르세요.</p>
+          <ul>
+            <li>1단계 · 수면 무드 (최대 8시간)</li>
+            <li>2단계 · 영화 보기 좋은 밝기</li>
+            <li>3단계 · 독서용 밝기 (최대 3시간)</li>
+          </ul>
+        </div>
+        <div>
+          <div class="bright">
+            <div class="bcard"><span class="orb"></span><b>1단계 · 은은하게</b><span>수면 · 휴식</span></div>
+            <div class="bcard"><span class="orb"></span><b>2단계 · 적당하게</b><span>영화 · 대화</span></div>
+            <div class="bcard"><span class="orb"></span><b>3단계 · 환하게</b><span>독서 · 작업</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEFORE / AFTER -->
+    <section class="block" id="compare">
+      <div class="center">
+        <span class="kicker">BEFORE &amp; AFTER</span>
+        <h2>평범한 책상이 달라지는 순간</h2>
+        <p class="lead">이미지를 좌우로 드래그해 연출 전(왼쪽)과 후(오른쪽)를 비교해 보세요.</p>
+      </div>
+      <div class="ba" style="--pos:52">
+        <img src="assets/desk-before.jpg" alt="램프를 켜기 전 평범한 책상 연출 전 이미지" loading="lazy">
+        <div class="after-layer"><img src="assets/desk-after.jpg" alt="루멘 아크를 켠 후 따뜻해진 책상 연출 후 이미지" loading="lazy"></div>
+        <span class="lbl lbl-b">BEFORE</span><span class="lbl lbl-a">AFTER</span>
+        <div class="handle" aria-hidden="true"></div>
+        <input type="range" min="2" max="98" value="52" aria-label="연출 전후 비교 슬라이더">
+      </div>
+      <p class="ba-hint">← 드래그하여 전 · 후 비교 →</p>
+    </section>
+
+    <!-- PACKAGE -->
+    <section class="block">
+      <span class="kicker">WHAT'S IN THE BOX</span>
+      <h2>받아 보시면 이런 구성이에요</h2>
+      <div class="pkg">
+        <div class="ph"><img src="assets/package2.jpg" alt="루멘 아크 패키지 구성품 연출컷" loading="lazy"></div>
+        <div>
+          <p style="font-size:14.5px;color:#564c42">개봉과 동시에 선물처럼 보이는 화이트 하드 박스와 몰드 트레이에 담아 보내드립니다.</p>
+          <ul>
+            <li><b>01</b> 루멘 아크 램프 본체 <small>1개</small></li>
+            <li><b>02</b> 브레이드 USB-C 케이블 <small>1m · 1개</small></li>
+            <li><b>03</b> 미끄럼 방지 실리콘 패드 <small>4개</small></li>
+            <li><b>04</b> 한글 사용 설명서 · 보증 카드 <small>각 1매</small></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPEC -->
+    <section class="block">
+      <span class="kicker">SPECIFICATION</span>
+      <h2>제품 정보</h2>
+      <table class="spec">
+        <caption style="position:absolute;left:-9999px">제품 상세 사양 표</caption>
+        <tbody>
+          <tr><th scope="row">제품명</th><td>루멘 아크 무드 램프 (LUMEN ARC Mood Lamp)</td></tr>
+          <tr><th scope="row">크기</th><td>120 × 200 × 40mm (베이스 지름 110mm)</td></tr>
+          <tr><th scope="row">무게</th><td>280g</td></tr>
+          <tr><th scope="row">소재</th><td>투명 아크릴 8mm · 황동 도금 ABS 베이스</td></tr>
+          <tr><th scope="row">밝기</th><td>3단계 터치 조절 (2,700K 웜 앰버)</td></tr>
+          <tr><th scope="row">배터리</th><td>1,800mAh · 최대 8시간 사용 (1단계 기준)</td></tr>
+          <tr><th scope="row">충전</th><td>USB-C (약 2시간 30분 완충)</td></tr>
+          <tr><th scope="row">구성</th><td>본체 · USB-C 케이블 · 실리콘 패드 · 설명서 · 보증 카드</td></tr>
+        </tbody>
+      </table>
+      <p style="font-size:11.5px;color:#9a9084;margin-top:10px">* 위 사양은 가상 상품의 샘플 표기이며 실제 제품 정보가 아닙니다.</p>
+    </section>
+
+    <!-- BUY BOX -->
+    <section class="buybox" id="buy">
+      <h3>옵션 선택 · 수량</h3>
+      <span class="opt-label" id="colorLabel">베이스 색상</span>
+      <div class="opts" role="group" aria-labelledby="colorLabel" id="optGroup">
+        <button type="button" class="opt" data-name="골드 (웜 앰버)" data-price="39000" aria-pressed="true">
+          <span><b>골드 (웜 앰버)</b><small>따뜻한 노란빛 · 기본</small></span>
+          <span class="sw" style="background:linear-gradient(135deg,#e3bc7c,#a9742f)"></span>
+        </button>
+        <button type="button" class="opt" data-name="실버 (쿨 화이트)" data-price="41000" aria-pressed="false">
+          <span><b>실버 (쿨 화이트)</b><small>맑은 흰빛 · +2,000원</small></span>
+          <span class="sw" style="background:linear-gradient(135deg,#e8e8e8,#9da3a8)"></span>
+        </button>
+      </div>
+
+      <div class="qty-row">
+        <div>
+          <span class="opt-label">수량</span>
+          <div class="qty" role="group" aria-label="수량 선택">
+            <button type="button" id="minus" aria-label="수량 줄이기">−</button>
+            <output id="qtyOut" aria-live="polite">1</output>
+            <button type="button" id="plus" aria-label="수량 늘리기">+</button>
+          </div>
+        </div>
+        <div class="total">
+          <small>총 상품 금액 · <span id="optName">골드 (웜 앰버)</span> × <span id="qtyEcho">1</span></small>
+          <b id="totalOut">39,000원</b>
+        </div>
+      </div>
+
+      <button type="button" class="btn btn-amber" id="buyBtn">구매하기</button>
+      <div class="toast" id="toast" role="status"></div>
+    </section>
+
+    <!-- SHIPPING -->
+    <section class="block">
+      <span class="kicker">SHIPPING &amp; RETURNS</span>
+      <h2>배송 · 교환 안내</h2>
+      <div class="ship">
+        <div><b>🚚 무료배송</b><span>오늘 오후 2시 이전 주문 시 다음 날 발송됩니다.</span></div>
+        <div><b>↩️ 7일 이내 교환·환불</b><span>미개봉 상품에 한해 수령일로부터 7일 이내 신청 가능합니다.</span></div>
+        <div><b>🛠️ 1년 무상 보증</b><span>제품 하자에 한해 구매일로부터 1년간 무상으로 교환해 드립니다.</span></div>
+      </div>
+    </section>
+  </div>
+
+  <div class="d-footer">
+    <b>LUMEN ARC 루멘 아크</b> — 이커머스 상세페이지 쇼케이스 (860px)<br>
+    본 페이지는 특정 고객사·브랜드의 실제 의뢰가 아닌 <b>포트폴리오용 샘플</b>입니다. ‘루멘 아크’는 가상의 상품이며 이미지와 수치는 예시입니다.
+  </div>
+</main>
+
+<script>
+(function(){
+  // before / after compare
+  var ba = document.querySelector('.ba');
+  var range = ba.querySelector('input[type=range]');
+  var set = function(){ ba.style.setProperty('--pos', range.value); };
+  range.addEventListener('input', set);
+  set();
+
+  // options + quantity
+  var optGroup = document.getElementById('optGroup');
+  var price = 39000, name = '골드 (웜 앰버)', qty = 1;
+  function fmt(n){ return n.toLocaleString('ko-KR') + '원'; }
+  function update(){
+    document.getElementById('totalOut').textContent = fmt(price * qty);
+    document.getElementById('qtyOut').textContent = qty;
+    document.getElementById('qtyEcho').textContent = qty;
+    document.getElementById('optName').textContent = name;
+  }
+  optGroup.addEventListener('click', function(e){
+    var b = e.target.closest('.opt');
+    if(!b) return;
+    price = parseInt(b.getAttribute('data-price'), 10);
+    name = b.getAttribute('data-name');
+    optGroup.querySelectorAll('.opt').forEach(function(x){
+      x.setAttribute('aria-pressed', x === b ? 'true' : 'false');
+    });
+    update();
+  });
+  document.getElementById('minus').addEventListener('click', function(){
+    if(qty > 1){ qty -= 1; update(); }
+  });
+  document.getElementById('plus').addEventListener('click', function(){
+    if(qty < 5){ qty += 1; update(); }
+  });
+  document.getElementById('buyBtn').addEventListener('click', function(){
+    var t = document.getElementById('toast');
+    t.className = 'toast show';
+    t.textContent = '샘플 상세페이지입니다. 실제 결제·주문은 진행되지 않습니다. 선택 옵션: ' + name + ' × ' + qty + '개 (' + fmt(price * qty) + ')';
+  });
+  update();
+})();
+</script>
+</body>
+</html>
