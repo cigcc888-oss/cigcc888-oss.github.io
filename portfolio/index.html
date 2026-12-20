@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>PlanRoad Studio — B2B 반응형 웹 포트폴리오 샘플 4종</title>
-<meta name="description" content="PlanRoad Studio 포트폴리오 샘플 모음. 프랜차이즈 가맹문의, 인테리어 시공사례, 필라테스 예약 랜딩, 이커머스 모바일 상세페이지 — HTML·CSS·JavaScript로 제작한 반응형 웹 샘플 4종 (가상 브랜드).">
+<title>PlanRoad Studio — B2B 반응형 웹 포트폴리오 샘플 5종</title>
+<meta name="description" content="PlanRoad Studio 포트폴리오 샘플 모음. 프랜차이즈 가맹문의, 인테리어 시공사례, 필라테스 예약 랜딩, 이커머스 모바일 상세페이지, 2027 설 선물세트 AI 연출컷 상세페이지 — HTML·CSS·JavaScript로 제작한 반응형 웹 샘플 5종 (가상 브랜드).">
 <style>
   :root{
     --sage:#6f8f74; --sage-d:#3f5a46; --sage-dd:#22352a; --sage-l:#e6eee5; --sage-ll:#f1f5ef;
@@ -74,6 +74,11 @@
   .card .chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:18px}
   .card .chips span{font-size:12px;font-weight:600;color:#4d5d50;background:var(--sage-ll);border:1px solid #dbe5d8;border-radius:7px;padding:4px 9px}
   .card .foot{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:22px;padding-top:18px;border-top:1px solid var(--line)}
+  /* featured (5th) card spans both columns on desktop */
+  .card.feature{grid-column:1 / -1;flex-direction:row}
+  .card.feature .shot{flex:1.12;aspect-ratio:auto;min-height:340px;border-bottom:0;border-right:1px solid var(--line)}
+  .card.feature .body{flex:1;justify-content:center;padding:30px 32px}
+  .card.feature h3{font-size:24px}
   .card .foot .type{font-size:12.5px;color:var(--muted);font-weight:600}
   .card .go{display:inline-flex;align-items:center;gap:7px;font-weight:700;font-size:14.5px;color:var(--sage-d)}
   .card .go svg{transition:transform .2s}
@@ -97,6 +102,10 @@
 
   @media (max-width:900px){
     .grid{grid-template-columns:1fr}
+    .card.feature{flex-direction:column}
+    .card.feature .shot{min-height:0;aspect-ratio:16/10;border-right:0;border-bottom:1px solid var(--line)}
+    .card.feature .body{padding:24px 24px 22px}
+    .card.feature h3{font-size:21px}
     .notes .cols{grid-template-columns:repeat(2,minmax(0,1fr))}
     nav{display:none}
   }
@@ -123,7 +132,7 @@
       <span>PlanRoad Studio<small>PORTFOLIO SAMPLES</small></span>
     </a>
     <nav aria-label="주요 메뉴">
-      <a href="#samples">샘플 4종</a>
+      <a href="#samples">샘플 5종</a>
       <a href="#about">제작 안내</a>
     </nav>
     <a href="#samples" class="btn btn-primary">샘플 보기</a>
@@ -134,16 +143,16 @@
   <section class="hero">
     <div class="wrap">
       <span class="eyebrow">PORTFOLIO SAMPLES · 2026</span>
-      <h1>B2B 반응형 웹,<br>직접 작동하는 <em>샘플 4종</em></h1>
-      <p class="lead">프랜차이즈 가맹문의, 인테리어 시공사례, 필라테스 예약 랜딩, 이커머스 모바일 상세페이지까지. 기획·디자인·퍼블리싱을 HTML·CSS·JavaScript로 직접 구현한 정적 웹 샘플입니다. 버튼·탭·슬라이더·계산기·폼 검증이 실제로 동작합니다.</p>
+      <h1>B2B 반응형 웹,<br>직접 작동하는 <em>샘플 5종</em></h1>
+      <p class="lead">프랜차이즈 가맹문의, 인테리어 시공사례, 필라테스 예약 랜딩, 이커머스 모바일 상세페이지, 2027 설 선물세트 AI 연출컷 상세페이지까지. 기획·디자인·퍼블리싱을 HTML·CSS·JavaScript로 직접 구현한 정적 웹 샘플입니다. 버튼·탭·슬라이더·계산기·폼 검증이 실제로 동작합니다.</p>
       <div class="stats">
-        <span><b>4종</b> 샘플 사이트</span>
+        <span><b>5종</b> 샘플 사이트</span>
         <span><b>HTML · CSS · JS</b> 외부 라이브러리 0</span>
         <span><b>Desktop · Mobile</b> 반응형</span>
         <span><b>콘솔 에러 0</b> · 가로 넘침 0</span>
       </div>
       <div class="cta-row">
-        <a href="#samples" class="btn btn-primary">샘플 4종 둘러보기</a>
+        <a href="#samples" class="btn btn-primary">샘플 5종 둘러보기</a>
         <a href="#about" class="btn btn-ghost">제작·샘플 안내</a>
       </div>
     </div>
@@ -152,7 +161,7 @@
   <section class="samples" id="samples">
     <div class="wrap">
       <div class="sec-head">
-        <h2><small>SAMPLES</small>샘플 포트폴리오 4종</h2>
+        <h2><small>SAMPLES</small>샘플 포트폴리오 5종</h2>
         <p>각 카드를 누르면 실제로 동작하는 라이브 샘플 페이지로 이동합니다. 모든 브랜드는 포트폴리오용 가상 브랜드입니다.</p>
       </div>
 
@@ -222,6 +231,22 @@
           </span>
         </a>
 
+
+        <a class="card feature" href="./seollal-gift/" aria-label="05 2027 설 선물세트 AI 연출컷 상세페이지 쇼케이스 보기">
+          <span class="shot">
+            <img src="./assets/seollal-gift-hero.jpg" alt="담결 2027 설 한과·전통차 선물세트 AI 연출컷 860px 모바일 상세페이지 쇼케이스 화면" loading="lazy">
+            <span class="num">05</span>
+            <span class="live"><i></i>NEW</span>
+          </span>
+          <span class="body">
+            <span class="tag">Seasonal · 2027 설 선물세트 AI 연출컷</span>
+            <h3>2027 설 선물세트 AI 연출컷 · 860px 상세페이지</h3>
+            <span class="brand">한과·전통차 선물세트 ‘담결 DAMGYEOL’ (가상 브랜드)</span>
+            <span class="desc">보자기 포장부터 한과 클로즈업·다과상·기업 단체 무드까지 AI 연출컷 6컷. 단순 폰 촬영 BEFORE와 AI 스튜디오 AFTER 비교 슬라이더, 1호·2호·기업 30세트 옵션 선택과 실시간 합계 계산, 1:1·4:5·860px 멀티 규격 프리뷰, 크몽 AI 정책 준수 안내까지.</span>
+            <span class="chips"><span>AI 연출컷 6컷</span><span>BEFORE/AFTER 비교</span><span>옵션·수량 합계 계산</span><span>1:1·4:5·860px 규격</span><span>기업 단체 견적</span></span>
+            <span class="foot"><span class="type">기획 · AI 연출컷 · 퍼블리싱</span><span class="go">샘플 보기 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+          </span>
+        </a>
       </div>
     </div>
   </section>
@@ -235,7 +260,7 @@
         <div class="n"><b>폼은 접수되지 않습니다</b><p>각 샘플의 문의·예약 폼은 입력 검증과 샘플 안내 메시지만 보여 주며, 입력한 내용은 어디에도 전송·저장되지 않습니다.</p></div>
         <div class="n"><b>반응형 · QA 완료</b><p>Desktop 1440px·Mobile 390px에서 콘솔 에러 0, 가로 넘침 0을 확인했습니다. 상단 고정 CTA 등 모바일 전용 UI도 포함되어 있습니다.</p></div>
       </div>
-      <p class="disc">본 페이지와 연결된 4개 샘플 페이지는 포트폴리오 확인용으로만 공개되어 있으며, 검색엔진 색인 대상에서 제외(noindex)되어 있습니다. 외부 연락처 및 개인정보는 포함되어 있지 않습니다.</p>
+      <p class="disc">본 페이지와 연결된 5개 샘플 페이지는 포트폴리오 확인용으로만 공개되어 있으며, 검색엔진 색인 대상에서 제외(noindex)되어 있습니다. 외부 연락처 및 개인정보는 포함되어 있지 않습니다.</p>
     </div>
   </section>
 </main>
