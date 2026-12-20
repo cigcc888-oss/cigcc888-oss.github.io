@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>소상공인 정책자금·사업자 대출 금리별 사입 레버리지와 순마진 손익 계산법 (2026년 기준) | PlanRoad Tools</title>
+  <meta name="description" content="2026년 4분기 소상공인 정책자금(일반경영안정 4.72%·긴급경영안정 4.12%·재해 2.0%), 지역신보 보증료 0.5~2.0%, 시중은행·저축은행·카드론·선정산 금리를 비교하고, 재고회전 30/60/90일 기준으로 이자비용을 원가·마진에 녹이는 공식과 사입 레버리지 손익분기표, 실전 계산 사례 3선, 월 현금흐름 부담표, 이자비용 필요경비 처리, 정책자금 신청 체크리스트를 정리했습니다.">
+  <meta name="keywords" content="소상공인 정책자금, 사업자 대출 금리, 지역신용보증재단 보증료, 재고회전, 사입 레버리지, 순마진, 손익분기, 이자비용 필요경비, 카드론 금리, 선정산 수수료, 정책자금 신청 조건, 초과인출금, 2026년 기준">
+  <meta name="author" content="PlanRoad Tools">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#0f766e">
+  <link rel="canonical" href="https://cigcc888-oss.github.io/guides/business-loan-policy-fund-margin.html">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="PlanRoad Tools">
+  <meta property="og:title" content="소상공인 정책자금·사업자 대출 금리별 사입 레버리지와 순마진 손익 계산법 (2026년 기준)">
+  <meta property="og:description" content="정책자금 4.72%, 카드론 14~18%, 선정산 연 14.6~18.3%. 재고회전 30/60/90일 기준으로 이자비용을 원가에 넣어 세전 순이익과 역마진 구간을 계산하는 방법과 실전 사례 3선.">
+  <meta property="og:url" content="https://cigcc888-oss.github.io/guides/business-loan-policy-fund-margin.html">
+  <meta property="og:image" content="https://cigcc888-oss.github.io/assets/og-ko.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="PlanRoad Tools 소상공인 정책자금·사업자 대출 금리별 사입 레버리지와 순마진 손익 계산법 가이드">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="소상공인 정책자금·사업자 대출 금리별 사입 레버리지와 순마진 손익 계산법 — PlanRoad Tools">
+  <meta name="twitter:description" content="재고회전 30/60/90일, 순마진율 5~20%, 연금리 3.5~18% 조합의 세전 순이익·역마진 구간을 표로 정리. 정책자금·지역신보·시중은행·카드론·선정산 비교.">
+  <meta name="twitter:image" content="https://cigcc888-oss.github.io/assets/og-ko.png">
+  <meta name="twitter:image:alt" content="PlanRoad Tools 소상공인 정책자금·사업자 대출 사입 레버리지 가이드">
+
+  <meta name="google-adsense-account" content="ca-pub-6139395021940745">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6139395021940745" crossorigin="anonymous"></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://cigcc888-oss.github.io/guides/business-loan-policy-fund-margin.html#article",
+        "headline": "소상공인 정책자금·사업자 대출 금리별 사입 레버리지와 순마진 손익 계산법 (2026년 기준)",
+        "description": "2026년 4분기 소상공인 정책자금·지역신용보증재단 보증·시중은행·저축은행·카드론·선정산 금리를 비교하고, 재고회전 30/60/90일 기준 이자비용을 원가·마진에 반영하는 공식과 손익분기표, 실전 사례, 월 현금흐름 부담표, 이자비용 필요경비 처리와 신청 체크리스트를 정리한 가이드.",
+        "datePublished": "2026-12-20",
+        "dateModified": "2026-12-20",
+        "inLanguage": "ko-KR",
+        "author": { "@type": "Organization", "name": "PlanRoad Tools", "url": "https://cigcc888-oss.github.io/" },
+        "publisher": { "@id": "https://cigcc888-oss.github.io/#organization" },
+        "mainEntityOfPage": "https://cigcc888-oss.github.io/guides/business-loan-policy-fund-margin.html",
+        "articleSection": "사업자 금융·원가",
+        "keywords": "소상공인 정책자금, 사업자 대출 금리, 지역신용보증재단 보증료, 재고회전, 사입 레버리지, 순마진, 손익분기, 카드론, 선정산, 이자비용 필요경비, 초과인출금"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "홈", "item": "https://cigcc888-oss.github.io/" },
+          { "@type": "ListItem", "position": 2, "name": "수수료 가이드", "item": "https://cigcc888-oss.github.io/guide.html" },
+          { "@type": "ListItem", "position": 3, "name": "소상공인 정책자금·사업자 대출 금리별 사입 레버리지와 순마진 손익 계산법", "item": "https://cigcc888-oss.github.io/guides/business-loan-policy-fund-margin.html" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="../index.html" aria-label="PlanRoad Tools 홈">
+        <span class="logo-mark" aria-hidden="true">₩</span>
+        <span class="logo-text"><small>PlanRoad Tools</small><b>셀러 마진 계산기</b></span>
+      </a>
+      <nav class="site-nav" aria-label="주요 메뉴">
+        <a href="../index.html#calculator">계산기</a>
+        <a href="../index.html#compare">마켓 비교</a>
+        <a href="../guide.html" class="is-current" aria-current="page">수수료 가이드</a>
+        <a href="../index.html#faq">FAQ</a>
+        <a href="../about.html">소개</a>
+        <a href="../contact.html">문의</a>
+      </nav>
+      <span class="lang-switch" aria-label="언어">
+        <a href="business-loan-policy-fund-margin.html" class="is-current" aria-current="page" hreflang="ko" lang="ko">KO</a><a href="../en/index.html" hreflang="en" lang="en">EN</a>
+      </span>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="위치"><a href="../index.html">홈</a><span>›</span><a href="../guide.html">수수료 가이드</a><span>›</span>정책자금·사업자 대출 손익</nav>
+        <h1>소상공인 정책자금·사업자 대출 금리별 사입 레버리지와 순마진 손익 계산법</h1>
+        <p>연 4.72% 정책자금과 연 18% 카드론은 “이자율이 3.8배” 차이가 아니라, <strong>사입한 재고가 몇 일 만에 현금으로 돌아오느냐</strong>에 따라 손익분기점이 완전히 달라집니다. 2026년 4분기 공고·공시 숫자로 이자비용을 원가와 마진에 녹이고, 순마진율 5~20% 상품이 어떤 금리·회전일에서 세전 순이익을 남기고 어떤 구간에서 역마진으로 뒤집히는지 계산했습니다.</p>
+        <p class="page-meta">기준일 2026-12-20 · 소상공인시장진흥공단 2026년 4분기 금리(2026-10-06 적용) · 중소벤처기업부 공고 제2026-616호(2026-11-24) · 금융감독원·저축은행중앙회·여신금융협회 공시 확인 후 작성 · 2027년 공고·금리는 2027년 초 확인 필요</p>
+      </div>
+    </section>
+
+    <div class="container prose-layout">
+      <aside class="prose-aside">
+        <nav class="toc" aria-label="목차">
+          <h2>목차</h2>
+          <ol>
+            <li><a href="#numbers">한눈에 보기 — 2026년 4분기 핵심 숫자</a></li>
+            <li><a href="#formula">이자비용을 원가·마진에 녹이는 공식</a></li>
+            <li><a href="#breakeven">사입 레버리지 손익분기표</a></li>
+            <li><a href="#policy">정책자금·지역신보·시중은행 비교</a></li>
+            <li><a href="#cases">실전 계산 사례 3선</a></li>
+            <li><a href="#cashflow">월 현금흐름 부담표</a></li>
+            <li><a href="#tax">이자비용 종합소득세 필요경비 처리</a></li>
+            <li><a href="#checklist">정책자금 신청·유지 체크리스트</a></li>
+            <li><a href="#faq">자주 묻는 질문</a></li>
+            <li><a href="#sources">기준일과 출처</a></li>
+          </ol>
+        </nav>
+      </aside>
+
+      <article class="prose">
+        <div class="callout">
+          <strong>먼저 안내드릴 점</strong> — 이 글은 2026년 12월 20일까지 공개된 소상공인시장진흥공단(소진공) 금리 안내, 중소벤처기업부 소상공인 정책자금 융자사업 공고(제2026-616호, 2026-11-24), 금융감독원·저축은행중앙회·여신금융협회 공시와 언론 보도를 바탕으로 정리한 일반 정보이며 법적·세무적 조언이 아닙니다. 정책자금 기준금리와 은행 금리는 분기·월 단위로 바뀌고, <strong>2027년 1분기 기준금리와 2027년 자금별 공고는 아직 확정되지 않아 추정하지 않았습니다.</strong> 실제 신청·차입 전에는 소진공 누리집(ols.semas.or.kr)과 해당 금융기관의 당일 조건을 확인하세요. 마진·수수료 계산은 <a href="../index.html#calculator">셀러 마진 계산기</a>와 <a href="../guide.html">수수료 가이드</a>에서 이어서 볼 수 있습니다.
+        </div>
+
+        <!-- ============ 1. 한눈에 보기 ============ -->
+        <section class="prose-section" id="numbers">
+          <h2>1. 한눈에 보기 — 2026년 4분기 핵심 숫자</h2>
+          <p>사입 자금을 어디서 빌리느냐에 따라 같은 1,000만 원의 연간 비용이 연 40만 원대에서 180만 원대까지 벌어집니다. 2026년 4분기 기준으로 확인한 숫자만 모으면 아래와 같습니다. 아래 표의 금리는 모두 <strong>연 금리</strong>이고, 보증료·중도상환수수료는 따로 표시했습니다.</p>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>구분</th><th>상품·제도</th><th>금리 (2026년 4분기 기준)</th><th>한도</th><th>기간·상환</th><th>보증료·메모</th></tr>
+              </thead>
+              <tbody>
+                <tr><td rowspan="2"><strong>소상공인<br>정책자금</strong></td><td>일반경영안정자금 (대리대출)</td><td><strong>연 4.72%</strong> (기준금리 4.12% + 0.6%p, 변동)</td><td>연 7,000만 원</td><td>5년 이내(거치 2년 포함)</td><td>거치 후 70% 3개월 분할 + 30% 만기 일시 · 확인서 유효 60일</td></tr>
+                <tr><td>긴급경영안정자금 (일시적 경영애로)</td><td><strong>연 4.12%</strong> (기준금리, 변동)</td><td>7,000만 원</td><td>5년(거치 2년)</td><td>매출 15% 이상 감소 등 요건 · 재해는 2.0% 고정·1억 원</td></tr>
+                <tr><td><strong>정책자금<br>(직접·기타)</strong></td><td>신용취약소상공인 / 대환대출</td><td>5.72% (기준+1.6%p) / <strong>4.5% 고정</strong></td><td>3,000만 / 5,000만 원</td><td>5년(2년) / 10년(비거치 또는 2년 거치)</td><td>NCB 839점 이하·교육 이수 / 7% 이상 고금리 대출 전환</td></tr>
+                <tr><td><strong>지역신보<br>보증</strong></td><td>신용보증재단 보증서 대출</td><td>은행 금리 + <strong>보증료 연 0.5~2.0%</strong></td><td>기업당 <strong>8억 원</strong> 이내</td><td>운전자금 1년 연장·분할, 시설 최대 10년</td><td>보증비율 일반 85%·특례 95~100% · 운전한도 매출의 1/4~1/6</td></tr>
+                <tr><td><strong>인터넷전문<br>은행</strong></td><td>개인사업자 신용대출</td><td>평균 <strong>5.94~7.54%</strong> (범위 3.81~12.32%)</td><td>최대 1억 원</td><td>1~5년, 중도상환수수료 없는 상품 다수</td><td>카카오 5.94% · 토스 6.60% · KB 사업자든든 7.54% (2026-12-02, 최근 1년 실행 평균)</td></tr>
+                <tr><td><strong>시중은행</strong></td><td>가맹점·매출 기반 한도대출</td><td>3.22~5.63% (KB, 1등급 예시) / 5.13~12.32% (하나)</td><td>1,000만~1억 원</td><td>1년 만기(연장)·마이너스통장</td><td>카드·플랫폼 매출 입금계좌 지정 조건 · 2026-07 공시 기준</td></tr>
+                <tr><td><strong>저축은행</strong></td><td>개인사업자 신용대출</td><td><strong>연 14.82~16.89%</strong></td><td>상품별</td><td>원리금분할·만기일시</td><td>2026-09 저축은행중앙회 공시 5개 상품 평균 · 매출채권 담보형은 9.5%</td></tr>
+                <tr><td><strong>카드사</strong></td><td>개인사업자대출</td><td>평균 <strong>연 12~13%대</strong></td><td>최대 5,000만 원</td><td>상품별</td><td>2026-03 평균 13.19% · 가맹점 매출 데이터로 심사</td></tr>
+                <tr><td><strong>카드론</strong></td><td>무담보 신용대출</td><td>평균 <strong>연 14.20~14.47%</strong>, 700점 이하 17.64%</td><td>한도·상품별</td><td>12~36개월 할부</td><td>현금서비스 평균 18.49% (2026-10 공시)</td></tr>
+                <tr><td><strong>단기 운영자금</strong></td><td>스마트스토어 빠른정산</td><td><strong>무료</strong> (기존 Npay·판매수수료만)</td><td>일별 한도 없음</td><td>집화 다음 영업일 선지급</td><td>가입 3개월·월 20건 이상·반품률 20% 미만 등 조건</td></tr>
+                <tr><td><strong>선정산</strong></td><td>핀테크·플랫폼 선정산(팩토링)</td><td>일 0.04~0.05% = <strong>연 환산 14.6~18.3%</strong></td><td>정산예정액의 80~90%</td><td>정산일 상환</td><td>플랫폼 연계 6~12%, 매출채권 담보형 12~24% 수준</td></tr>
+                <tr><td><strong>부대비용</strong></td><td>중도상환수수료</td><td>정책자금 직접대출 0원 / 대리대출은 은행별 0.5~1.5% 가능</td><td>—</td><td>—</td><td>인지세·보증료 별도 · 약정서에서 반드시 확인</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>표에서 먼저 눈에 띄는 것은 <strong>같은 “사업자 대출”이라도 조달 비용이 4층으로 갈린다</strong>는 점입니다. ① 정책자금(4%대) → ② 지역신보 보증을 붙인 은행 대출(은행 금리 + 보증료 0.5~2.0%p) → ③ 인터넷은행·시중은행 신용대출(5~8%대, 신용 낮으면 10%대) → ④ 카드사·저축은행(12~17%) → ⑤ 카드론·현금서비스(14~18%대) 순입니다. 선정산은 “연 환산”하면 4~5층에 해당하지만, <strong>필요한 기간이 짧으면 총비용은 오히려 싸질 수</strong> 있습니다(5장 사례 ③).</p>
+          <div class="callout warn">
+            <strong>2026년 기준과 2027년을 갈라 두세요</strong> — 소진공 정책자금 기준금리는 분기마다 바뀝니다. 2026년에는 1분기 2.96%에서 2분기 3.44%, 4분기 4.12%(2026-10-06 적용)로 올랐습니다. 2026년 공고는 2025-12-29 최초 공고 이후 <strong>2026-11-24 공고 제2026-616호까지 6차례 변경</strong>되었고, 2026년 접수는 대리대출 1월 5일·직접대출 1월 12일에 시작해 <strong>예산 소진 시 마감</strong>되었습니다. <strong>2027년 1분기 기준금리, 자금별 한도·우대금리, 접수 개시일은 2027년 초 새 공고에서 확인해야 합니다.</strong> 또한 정부는 2026년 6월 「지속가능한 보증지원체계 구축방안」에서 보증비율 100% 전액보증을 원칙적으로 금지하고 성장형 소상공인을 8억 원 한도 제한에서 빼는 방향을 밝혔므로, 지역신보 보증 조건도 2027년에 달라질 수 있습니다.
+          </div>
+        </section>
+
+        <div class="ad-slot" role="complementary" aria-label="광고 영역">
+          <span>광고 영역 · Google AdSense (가이드 본문 중단)</span>
+        </div>
+
+        <!-- ============ 2. 공식 ============ -->
+        <section class="prose-section" id="formula">
+          <h2>2. 이자비용을 원가·마진에 녹이는 공식</h2>
+          <p>대출 이자를 “연 4.72%니까 싸다” 또는 “연 18%니까 비싸다”로만 보면 사입 판단을 틀립니다. 이자는 <strong>연 단위</strong>로 붙지만, 사입으로 번 마진은 <strong>재고가 한 바퀴 도는 동안</strong>에만 새로 생기기 때문입니다. 그래서 이자비용을 상품 원가에 넣을 때는 <strong>재고회전일(사입 → 판매 → 대금 회수까지)</strong>로 나눠 계산해야 합니다.</p>
+          <div class="callout">
+            <strong>핵심 공식 5개</strong>
+            <ul>
+              <li>① <strong>1회전 금융비용</strong> = 원금 × (연금리 + 보증료율) × 회전일 ÷ 365</li>
+              <li>② <strong>매출 대비 금융비용률(%)</strong> = (대출 원금 ÷ 매출) × (연금리 + 보증료율) × 회전일 ÷ 365 × 100</li>
+              <li>③ <strong>세전 순이익률(%)</strong> = 순마진율(%) − ②</li>
+              <li>④ <strong>손익분기 회전일</strong> = 365 × 순마진율 ÷ [(대출 원금 ÷ 매출) × (연금리 + 보증료율)] &nbsp;→ 이 일수를 넘기면 역마진</li>
+              <li>⑤ <strong>손익분기 순마진율</strong> = (대출 원금 ÷ 매출) × (연금리 + 보증료율) × 회전일 ÷ 365 × 100 &nbsp;→ 이 마진보다 얇은 상품은 역마진</li>
+            </ul>
+          </div>
+          <p>여기서 <strong>순마진율</strong>은 판매가(매출)에서 사입원가·플랫폼 수수료·결제수수료·배송비·포장비·광고비·인건비 등 <strong>이자를 뺀 모든 비용을 뺀 뒤의 세전 영업이익률</strong>입니다. 흔히 말하는 “마진 5%”가 사입가 대비 마크업인지 매출 대비 순이익률인지에 따라 숫자가 크게 달라지므로, 이 글은 모두 <strong>매출 대비</strong> 기준으로 통일했습니다. 내 상품의 순마진율부터 모르겠다면 <a href="../index.html#calculator">셀러 마진 계산기</a>에 판매가·사입가·수수료를 넣어 먼저 확인하세요.</p>
+
+          <h3>회전일 15·30·60·90일별 1회전 이자비용 (원금 1,000만 원 기준)</h3>
+          <p>아래 표는 <strong>이자만</strong> 계산한 값입니다(보증료·중도상환수수료 제외). 같은 금리라도 회전일이 두 배가 되면 1회전에 붙는 이자도 두 배가 됩니다.</p>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>연금리</th><th>15일</th><th>30일</th><th>60일</th><th>90일</th><th>1년(365일)</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>3.5%</strong></td><td>14,384원</td><td>28,767원</td><td>57,534원</td><td>86,301원</td><td>350,000원</td></tr>
+                <tr><td><strong>5%</strong></td><td>20,548원</td><td>41,096원</td><td>82,192원</td><td>123,288원</td><td>500,000원</td></tr>
+                <tr><td><strong>7%</strong></td><td>28,767원</td><td>57,534원</td><td>115,068원</td><td>172,603원</td><td>700,000원</td></tr>
+                <tr><td><strong>12%</strong></td><td>49,315원</td><td>98,630원</td><td>197,260원</td><td>295,890원</td><td>1,200,000원</td></tr>
+                <tr><td><strong>18%</strong></td><td>73,973원</td><td>147,945원</td><td>295,890원</td><td>443,836원</td><td>1,800,000원</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>예를 들어 <strong>정책자금 3,000만 원(연 4.72%)</strong>으로 사입해 재고가 60일 만에 팔리면 1회전 이자는 3,000만 × 4.72% × 60 ÷ 365 = <strong>약 23.3만 원</strong>입니다. 같은 3,000만 원을 <strong>카드론 18%</strong>로 조달해 90일 묶으면 3,000만 × 18% × 90 ÷ 365 = <strong>약 133.2만 원</strong>으로 1회전 비용이 5.7배가 됩니다.</p>
+
+          <h3>회전일에는 “정산 입금까지의 공백”을 반드시 넣습니다</h3>
+          <p>재고회전일은 “사입해서 팔린 날”까지가 아니라 <strong>판매대금이 통장에 들어온 날</strong>까지입니다. 스마트스토어 일반정산은 구매확정·반품완료 다음 영업일 기준으로 주문부터 입금까지 약 8일이 걸리고, 무료인 <strong>빠른정산</strong>을 신청하면 택배 집화 다음 영업일(결제 후 약 3일)에 선지급됩니다. 즉 일반정산 기준으로는 판매 기간에 8일, 빠른정산이면 3일을 더해 회전일을 잡아야 합니다. 이 글의 표는 반올림을 피하려고 <strong>30/60/90일</strong>로만 계산했으니, 실제 내 상품은 여기에 정산일(3~8일, 반품·교환 여유를 더해 15일 정도)을 더해 보수적으로 판단하세요.</p>
+          <div class="callout warn">
+            <strong>가장 흔한 착각 — “연 18% 대출로 마진 5% 상품 사입? 무조건 역마진”</strong>
+            <p>틀렸습니다. 연금리 18%와 순마진율 5%를 그대로 비교하면 안 되고, <strong>그 안에 회전 횟수(365 ÷ 회전일)가 곱해져 있습니다.</strong> 순마진 5% 상품이 90일마다 한 번 돈다면 대출 원금 대비 연간 마진은 약 20%(5% × 4회전)로 연 18%보다 조금 큽니다. 같은 상품이 30일마다 돈다면 연 60%가 넘어 18~19% 대출이자를 내고도 크게 남습니다. 반대로 회전일이 <strong>101일을 넘으면</strong>(원금=매출 가정, 보증료 제외) 연 18% 대출은 그 시점부터 역마진으로 뒤집힙니다. 즉 승부는 금리 숫자 하나가 아니라 <strong>금리 × 회전일</strong>에서 갈립니다.</p>
+          </div>
+        </section>
+
+        <!-- ============ 3. 손익분기표 ============ -->
+        <section class="prose-section" id="breakeven">
+          <h2>3. 사입 레버리지 손익분기표 — 순마진율 × 연금리 × 재고회전</h2>
+          <p>이제 공식 ②·③을 표로 펼칩니다. 아래 표의 값은 <strong>이자(연금리 + 보증료 1.3%)를 뺀 세전 순이익률(매출 대비 %)</strong>입니다. 값이 클수록 여유가 있고, 0보다 작으면 <strong>그 조합은 역마진</strong>입니다. 보증료 1.3%는 지역신용보증재단 보증료 범위(0.5~2.0%)의 중간값입니다.</p>
+          <div class="callout">
+            <strong>표를 읽는 전제 (반드시 확인)</strong>
+            <ul>
+              <li><strong>순마진율</strong> = 판매가에서 사입원가·수수료·배송·광고·인건비 등 이자 외 모든 비용을 뺀 매출 대비 세전 이익률(5 / 8 / 12 / 15 / 20%).</li>
+              <li><strong>대출 원금 = 매출의 100%</strong>로 보수적으로 가정했습니다. 실제로는 사입(매출의 약 70%)에 더해 광고·포장·배송 선지출과 재고 여유분까지 빌리는 경우가 많아 이 가정이 실전에 가깝습니다. <strong>사입원가만 대출로 조달(원금 = 매출의 70%)하면 표의 금융비용을 0.7배로 보면 됩니다</strong> — 예를 들어 5%·18%·90일 셀의 금융비용률 4.76%는 3.33%로 줄어 세전 순이익률이 +1.67%가 됩니다.</li>
+              <li><strong>연금리 + 보증료 1.3%</strong>, 단리, 연체·중도상환수수료·복리 없음. 회전일은 사입부터 판매·회수까지(정산 공백 제외).</li>
+            </ul>
+          </div>
+
+          <h3>① 기준표 — 재고회전 30일 / 60일 / 90일</h3>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>연금리<br>(+보증료 1.3%)</th>
+                  <th>순마진 5%</th>
+                  <th>순마진 8%</th>
+                  <th>순마진 12%</th>
+                  <th>순마진 15%</th>
+                  <th>순마진 20%</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>3.5%</strong></td>
+                  <td>4.61 / 4.21 / 3.82</td>
+                  <td>7.61 / 7.21 / 6.82</td>
+                  <td>11.61 / 11.21 / 10.82</td>
+                  <td>14.61 / 14.21 / 13.82</td>
+                  <td>19.61 / 19.21 / 18.82</td>
+                </tr>
+                <tr>
+                  <td><strong>5%</strong></td>
+                  <td>4.48 / 3.96 / 3.45</td>
+                  <td>7.48 / 6.96 / 6.45</td>
+                  <td>11.48 / 10.96 / 10.45</td>
+                  <td>14.48 / 13.96 / 13.45</td>
+                  <td>19.48 / 18.96 / 18.45</td>
+                </tr>
+                <tr>
+                  <td><strong>7%</strong></td>
+                  <td>4.32 / 3.64 / 2.95</td>
+                  <td>7.32 / 6.64 / 5.95</td>
+                  <td>11.32 / 10.64 / 9.95</td>
+                  <td>14.32 / 13.64 / 12.95</td>
+                  <td>19.32 / 18.64 / 17.95</td>
+                </tr>
+                <tr>
+                  <td><strong>12%</strong></td>
+                  <td>3.91 / 2.81 / 1.72</td>
+                  <td>6.91 / 5.81 / 4.72</td>
+                  <td>10.91 / 9.81 / 8.72</td>
+                  <td>13.91 / 12.81 / 11.72</td>
+                  <td>18.91 / 17.81 / 16.72</td>
+                </tr>
+                <tr>
+                  <td><strong>18%</strong></td>
+                  <td>3.41 / 1.83 / <strong style="color:var(--amber)">0.24</strong></td>
+                  <td>6.41 / 4.83 / 3.24</td>
+                  <td>10.41 / 8.83 / 7.24</td>
+                  <td>13.41 / 11.83 / 10.24</td>
+                  <td>18.41 / 16.83 / 15.24</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p style="font-size:12.5px;color:var(--muted);margin-top:-4px">각 칸은 <strong>30일 / 60일 / 90일</strong> 순서의 세전 순이익률(매출 대비 %)입니다. 주황색(1%p 미만)은 사실상 본전인 경계 구간입니다. 이 기준표(30~90일)에서는 5%·18%·90일 한 칸이 +0.24%로 경계에 들어가고, 나머지는 모두 플러스입니다.</p>
+          <p>표를 보면 <strong>“90일 안에 도는 상품은 연 18%로 빌려도 본전 이상은 남는다”</strong>는 결론이 나옵니다. 하지만 그 5%·18%·90일 칸은 <strong>1,000만 원을 3개월 굴려 세전으로 2.4만 원</strong>을 남기는 수준입니다. 정산 지연 15일이 붙거나(실효 105일) 금리가 조금만 올라가도 곧바로 마이너스로 넘어갑니다. 다음 표가 그 <strong>역마진 구간</strong>입니다.</p>
+
+          <h3>② 회전이 길어졌을 때 — 120일 / 150일(지연·계절 적체)</h3>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>연금리<br>(+보증료 1.3%)</th>
+                  <th>순마진 5%</th>
+                  <th>순마진 8%</th>
+                  <th>순마진 12%</th>
+                  <th>순마진 15%</th>
+                  <th>순마진 20%</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>3.5%</strong></td><td>3.42 / 3.03</td><td>6.42 / 6.03</td><td>10.42 / 10.03</td><td>13.42 / 13.03</td><td>18.42 / 18.03</td></tr>
+                <tr><td><strong>5%</strong></td><td>2.93 / 2.41</td><td>5.93 / 5.41</td><td>9.93 / 9.41</td><td>12.93 / 12.41</td><td>17.93 / 17.41</td></tr>
+                <tr><td><strong>7%</strong></td><td>2.27 / 1.59</td><td>5.27 / 4.59</td><td>9.27 / 8.59</td><td>12.27 / 11.59</td><td>17.27 / 16.59</td></tr>
+                <tr><td><strong>12%</strong></td><td>0.63 / <strong style="color:var(--danger)">−0.47</strong></td><td>3.63 / 2.53</td><td>7.63 / 6.53</td><td>10.63 / 9.53</td><td>15.63 / 14.53</td></tr>
+                <tr><td><strong>18%</strong></td><td><strong style="color:var(--danger)">−1.35 / −2.93</strong></td><td>1.65 / <strong style="color:var(--amber)">0.07</strong></td><td>5.65 / 4.07</td><td>8.65 / 7.07</td><td>13.65 / 12.07</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p style="font-size:12.5px;color:var(--muted);margin-top:-4px">각 칸은 <strong>120일 / 150일</strong> 순서입니다. 빨간색은 세전 순이익률 0% 미만(역마진), 주황색은 1%p 미만 경계입니다.</p>
+          <p>회전이 <strong>120일</strong>만 늘어도 5%·18% 조합은 −1.35%, 150일에는 −2.93%로 <strong>역마진 구간</strong>에 들어갑니다. 150일 기준으로는 5%·12%도 −0.47%, 8%·18%는 +0.07%로 간신히 본전입니다. 즉 저마진 상품 + 고금리 대출은 “회전이 조금만 밀려도” 적자로 바뀝니다.</p>
+
+          <h3>③ 손익분기 회전일 — 내 금리에서 며칠 넘기면 역마진인가</h3>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>순마진율</th><th>연 3.5%</th><th>연 5%</th><th>연 7%</th><th>연 12%</th><th>연 18%</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>5%</strong></td><td>380일</td><td>290일</td><td>220일</td><td>137일</td><td><strong>95일</strong></td></tr>
+                <tr><td><strong>8%</strong></td><td>608일</td><td>463일</td><td>352일</td><td>220일</td><td>151일</td></tr>
+                <tr><td><strong>12%</strong></td><td>912일</td><td>695일</td><td>528일</td><td>329일</td><td>227일</td></tr>
+                <tr><td><strong>15%</strong></td><td>1,141일</td><td>869일</td><td>660일</td><td>412일</td><td>284일</td></tr>
+                <tr><td><strong>20%</strong></td><td>1,521일</td><td>1,159일</td><td>880일</td><td>549일</td><td>378일</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p style="font-size:12.5px;color:var(--muted);margin-top:-4px">공식 ④로 계산(대출 원금 = 매출 100%, 보증료 1.3% 포함). 이 일수보다 회전이 길어지면 그 대출은 역마진입니다.</p>
+
+          <h3>역마진으로 뒤집히는 5가지 스위치</h3>
+          <ul>
+            <li><strong>정산 공백을 빼먹었을 때</strong> — 순수 회전 90일이어도 정산 15일이 붙으면 실효 105일이 됩니다. 5%·18% 셀은 +0.24%에서 <strong>−0.55%</strong>로 뒤집힙니다.</li>
+            <li><strong>연체 가산금리가 붙었을 때</strong> — 연체 시 가산금리 +3%p를 가정하면 5%·18%·90일은 5 − (21+1.3) × 90 ÷ 365 = <strong>−0.50%</strong>입니다. 한 번 연체가 이자 부담을 5%p 가까이 키웁니다.</li>
+            <li><strong>시즌 종료 후 할인 처분이 붙었을 때</strong> — 정가보다 3%p만 더 할인해 팔아도 5%·12%·90일은 1.72 − 3 = <strong>−1.28%</strong>, 8%·18%·90일은 3.24 − 3 = +0.24%(경계)가 됩니다.</li>
+            <li><strong>거치 2년 동안 재투자 없이 원금을 방치했을 때</strong> — 정책자금 3,000만 원(4.72% + 보증료 1.0% = 5.72%)의 2년 거치 기간 이자는 3,000만 × 5.72% × 2 = <strong>약 343만 원</strong>. 원가율 70%로 3,000만 원을 한 바퀴 돌린 매출 4,286만 원의 순마진 8%(343만 원)를 <strong>딱 한 바퀴만 돌고 이자로 다 내는</strong> 셈입니다. 거치기간은 “원금을 안 갚아도 되는 기간”이 아니라 “원금을 더 오래 굴려야 하는 기간”입니다.</li>
+            <li><strong>사입이 매출의 100%를 넘었을 때</strong> — 재고를 2배로 확보하려고 대출 원금이 매출의 1.2배가 되면 금융비용률도 1.2배가 됩니다. 5%·18%·90일은 4.76% × 1.2 = 5.71%로 <strong>−0.71%</strong> 역마진입니다.</li>
+          </ul>
+        </section>
+
+        <div class="ad-slot" role="complementary" aria-label="광고 영역">
+          <span>광고 영역 · Google AdSense (가이드 본문 중단)</span>
+        </div>
+
+        <!-- ============ 4. 정책자금·보증·은행 비교 ============ -->
+        <section class="prose-section" id="policy">
+          <h2>4. 2026년 소상공인 정책자금·지역신보·시중은행 비교</h2>
+          <h3>4-1. 소상공인 정책자금 — 자금별 한도·금리·기간</h3>
+          <p>2026년 소상공인 정책자금 전체 규모는 3조 6,820억 원(일반경영안정 12,200억 · 특별경영안정 17,200억 · 성장기반 7,420억) 규모로 공고되었습니다. 4분기 기준금리 4.12%에 자금별 가산금리를 더하며, 상환은 대체로 <strong>거치기간 후 70%를 3개월마다 균등 분할, 30%를 만기 일시상환</strong>하는 구조입니다.</p>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>자금</th><th>방식</th><th>대상 (요약)</th><th>한도</th><th>금리 (2026년 4분기)</th><th>기간(거치)</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>일반경영안정자금</strong></td><td>대리대출</td><td>업력 무관 소상공인</td><td>연 7,000만 원</td><td>4.72% (기준 4.12% + 0.6%p)</td><td>5년(2년)</td></tr>
+                <tr><td>긴급경영안정자금 (일시적 경영애로)</td><td>대리·일부 직접</td><td>매출 15% 이상 감소 등</td><td>7,000만 원</td><td>4.12% (기준금리)</td><td>5년(2년)</td></tr>
+                <tr><td>긴급경영안정자금 (재해)</td><td>대리·일부 직접</td><td>재해확인증 발급 소상공인</td><td>1억 원</td><td>2.0% 고정</td><td>5년(2년)</td></tr>
+                <tr><td>청년고용연계자금</td><td>대리대출</td><td>만 39세 이하 대표 등</td><td>7,000만 원</td><td>4.12%</td><td>5년(2년)</td></tr>
+                <tr><td>신용취약소상공인자금</td><td>직접대출</td><td>NCB 839점 이하·신용관리교육 이수</td><td>3,000만 원</td><td>5.72% (기준 + 1.6%p)</td><td>5년(2년)</td></tr>
+                <tr><td>대환대출</td><td>대리대출</td><td>7% 이상 고금리 대출 보유 중·저신용</td><td>5,000만 원</td><td>4.5% 고정</td><td>10년(비거치 또는 2년 거치)</td></tr>
+                <tr><td>소공인특화자금</td><td>대리대출</td><td>제조업 소공인</td><td>운전 1억·시설 5억 원</td><td>4.72%</td><td>운전 5년(2년)·시설 8년(3년)</td></tr>
+                <tr><td>혁신성장촉진자금 / 상생성장지원자금</td><td>직접대출</td><td>수출·매출 신장·스마트기술·선정 소상공인 등</td><td>운전 1~2억·시설 5~10억 원</td><td>4.52% (기준 + 0.4%p)</td><td>운전 5년(2년)·시설 8년(3년)</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p><strong>공통 한도·우대</strong> — 소진공 정책자금 대출잔액과 신규 대출예정액을 합산해 기업당 <strong>운전자금 5억 원 이내(시설자금 포함 10억 원 이내)</strong>이고, 긴급경영안정자금은 이 한도와 별도로 운용됩니다. 2026년 신청분에는 유형별 0.1~0.3%p, 최대 <strong>0.8%p</strong>의 우대금리가 있습니다: 정책우대 △0.1%p(컨설팅 이수, 제로페이, 디지털 온누리상품권 가맹), 정책배려 △0.1%p(여성기업·장애인기업·일회용품 규제 적응 우수), 사회안전망 △0.1%p(자영업자 고용보험·전통시장 화재공제·풍수해보험·<strong>노란우산공제</strong>), 성실상환 △0.3%p, 지역격차해소 △0.2%p(비수도권). 같은 유형 안에서는 하나만 적용되고 고정금리 상품은 제외입니다.</p>
+
+          <h3>4-2. 지역신용보증재단 보증 — 보증료 0.5~2.0%, 보증비율 85%</h3>
+          <p>정책자금 대리대출은 대부분 <strong>사업장 소재지 지역신용보증재단(지역신보)의 보증서</strong>를 붙여 은행에서 실행됩니다. 2026년 12월 확인 기준 일반보증 조건은 아래와 같습니다.</p>
+          <ul>
+            <li><strong>보증한도</strong>: 기업당 8억 원 이내(운전·시설 모두). 운전자금은 업종별로 <strong>매출액의 1/4~1/6 이내 또는 최근 2~3개월 매출액</strong> 범위에서 정해집니다(제조업·제조 관련 서비스업은 1/3~1/4).</li>
+            <li><strong>보증료율</strong>: 보증금액의 <strong>연 0.5~2.0%</strong>(신용도·보증금액·보증기간에 따라 차등). 창업·특례보증은 0.5~1.0%대 상품이 많고, 지자체 협약보증은 0.6~0.9% 고정(예: 부산시 창업 특례 0.6%, 소상공인 지원 협약 0.8%) 사례가 확인됩니다. 1억 원 보증에 1.0%면 연 100만 원입니다.</li>
+            <li><strong>보증비율</strong>: 일반보증 85%, 특례보증 95~100%. 보증비율이 85%라면 은행은 나머지 15%를 자체 신용으로 봅니다.</li>
+            <li><strong>대상·제한</strong>: 사업자등록 후 영업 중인 관할 지역 소상공인·소기업. 유흥·도박·부동산·금융·보험 등 보증제한업종은 제외. 대표자 신용평점 요건은 상품별로 다릅니다(예: NICE 710점 이상 또는 KCB 620점 이상).</li>
+            <li><strong>2027년 변동 가능</strong>: 2026년 6월 정부 방안에서 전액보증 원칙 금지, 성장형 소상공인은 8억 원 한도 제한에서 제외 추진이 발표되었습니다(관련 법 개정안 2026년 말 마련 예정).</li>
+          </ul>
+
+          <h3>4-3. 시중은행·저축은행·카드론·선정산 — 비용 순서와 실제 금리</h3>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>순위</th><th>조달 수단</th><th>2026년 말 확인 금리</th><th>한도·조건</th><th>이런 때 쓴다</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>1</td><td>정책자금 (일반경영안정 대리대출)</td><td>4.72% + 보증료 0.5~2.0%</td><td>연 7,000만 원, 확인서 60일</td><td>사입·운전자금 전반. 시간이 2~3개월 있어도 되는 경우</td></tr>
+                <tr><td>2</td><td>인터넷전문은행 사업자 신용대출</td><td>카카오 5.94% · 토스 6.60% · KB 사업자든든 7.54% (최근 1년 평균)</td><td>최대 1억 원, 중도상환수수료 없는 상품 다수</td><td>빠른 운영자금. 앱으로 서류 없이 신청</td></tr>
+                <tr><td>3</td><td>시중은행 가맹점·매출 기반</td><td>KB 사장님+ 3.22~5.63%(1등급 예시) · 하나더소호 5.13~12.32%</td><td>1,000만~1억 원. 매출 입금계좌 지정 조건</td><td>카드·플랫폼 매출이 꾸준히 찍히는 스토어</td></tr>
+                <tr><td>4</td><td>카드사 개인사업자대출</td><td>평균 12~13%대 (2026-03 13.19%)</td><td>최대 5,000만 원 안팎(예: 삼성카드 4.9~19.4%)</td><td>은행 한도가 부족할 때. 사업자대출은 가계 DSR 규제 밖</td></tr>
+                <tr><td>5</td><td>저축은행 개인사업자 신용대출</td><td>14.82~16.89% (2026-09 공시)</td><td>상품별</td><td>은행 거절 후. 단, 보증서대출·정책자금을 먼저 확인</td></tr>
+                <tr><td>6</td><td>카드론 · 현금서비스</td><td>카드론 14.20~14.47% · 700점 이하 17.64% · 현금서비스 18.49%</td><td>한도·상품별, 12~36개월 할부</td><td>단기 브리지. 회전 90일 넘기면 역마진 위험</td></tr>
+                <tr><td>보조</td><td>스마트스토어 빠른정산 (무료)</td><td>0원 (기존 Npay·판매수수료만)</td><td>정산예정액 100%, 집화 다음 영업일</td><td>선정산·대출을 쓰기 전에 가장 먼저 신청</td></tr>
+                <tr><td>보조</td><td>핀테크·플랫폼 선정산</td><td>일 0.04~0.05% (연 14.6~18.3%) · 플랫폼 연계 6~12%</td><td>정산예정액의 80~90%</td><td>필요 기간이 3주 미만인 짧은 공백(사례 ③)</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>금융감독원 금융상품통합비교공시(2026년 11월 제출분)에서 개인사업자대출 전월 취급 평균금리의 중앙값은 5.43%였고, 은행권 공시 상품의 최저금리 중앙값은 4.38%였습니다. 금리 범위는 신용점수·매출·업력에 따라 크게 갈리므로 <strong>“평균 금리”가 내 금리가 아니라는 점</strong>을 전제로, 실제 적용 금리는 각 기관의 당일 조회로 확인해야 합니다.</p>
+        </section>
+
+        <!-- ============ 5. 실전 사례 3선 ============ -->
+        <section class="prose-section" id="cases">
+          <h2>5. 실전 계산 사례 3선</h2>
+
+          <h3>사례 ① 월 매출 1,500만 원 소형 셀러 — 정책자금 3,000만 원 사입</h3>
+          <p><strong>가정</strong>: 연 매출 1억 8,000만 원(월 1,500만 원), 사입원가율 70%(연 사입 1억 2,600만 원), 재고회전 60일, 이자 차감 전 순마진율 8%. 정책자금 일반경영안정자금 3,000만 원(연 4.72%, 5년·거치 2년, 보증료 1.0% 가정)을 사입에 투입합니다.</p>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>항목</th><th>계산</th><th>금액</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>연 매출 / 연 사입원가</td><td>1,500만 × 12 / 70%</td><td>1억 8,000만 / 1억 2,600만 원</td></tr>
+                <tr><td>평균 재고(60일 회전)</td><td>1억 2,600만 × 60 ÷ 365</td><td>약 2,071만 원</td></tr>
+                <tr><td>이자 차감 전 연간 순이익</td><td>1억 8,000만 × 8%</td><td>1,440만 원</td></tr>
+                <tr><td>연 이자</td><td>3,000만 × 4.72%</td><td>141.6만 원</td></tr>
+                <tr><td>연 보증료</td><td>3,000만 × 1.0%</td><td>30만 원</td></tr>
+                <tr><td><strong>세전 순이익</strong></td><td>1,440만 − 171.6만</td><td><strong>1,268.4만 원 (매출 대비 7.05%)</strong></td></tr>
+                <tr><td>1회전(3,000만·60일) 기준</td><td>매출 4,286만 · 순마진 343만 − 금융비용 28.2만</td><td>세전 314.7만 원</td></tr>
+                <tr><td>대출 원금 대비 연간 세전이익</td><td>1,268.4만 ÷ 3,000만</td><td>42.3%</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>같은 사입을 18% 카드론으로 조달했다면 연 이자만 540만 원(3,000만 × 18%)이라 세전 순이익은 1,440만 − 540만 = 900만 원으로 줄고, 보증료가 없어도 30%가까이 깎입니다. 정책자금 4.72%로는 <strong>순마진의 11.9%(171.6만 ÷ 1,440만)</strong>만 금융비용으로 나갑니다. 다만 거치 2년이 끝나는 <strong>3년차부터는 월 평균 66.1만 원</strong>(원리금, 초기 70.1만 원·만기 962만 원 별도)을 상환해야 하므로, 월 순이익 약 105.7만 원의 <strong>63%</strong>가 상환에 들어갑니다. 2년 거치 동안 “이자를 내는 기간”이 아니라 “상환 재원을 쌓는 기간”으로 써야 합니다.</p>
+
+          <h3>사례 ② 계절 상품 60일 재고 묶임 — 카드론 1,000만 원·연 18%의 역마진</h3>
+          <p><strong>가정</strong>: 겨울 시즌 상품을 11월에 카드론 1,000만 원(연 18%)으로 사입(원가율 66.7%, 정상 판매가 1,500만 원), 수수료·배송·포장 등 변동비 20%, 광고비 80만 원. 정상적으로 다 팔면 순마진율 8%(120만 원)입니다.</p>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>시나리오</th><th>매출</th><th>원가·변동비·광고</th><th>영업이익</th><th>카드론 이자</th><th>세전 순이익</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>정상 100% 판매 (60일)</td><td>1,500만</td><td>1,380만</td><td>120만</td><td>29.6만</td><td><strong>+90.4만</strong></td></tr>
+                <tr><td>60일 내 70% 판매 + 잔여 30%를 시즌 후 반값 할인</td><td>1,275만</td><td>1,335만</td><td>−60만</td><td>29.6만</td><td><strong style="color:var(--danger)">−89.6만</strong></td></tr>
+                <tr><td>위 상황 + 카드론 12개월 할부 유지(조기상환 안 함)</td><td>1,275만</td><td>1,335만</td><td>−60만</td><td>100.2만</td><td><strong style="color:var(--danger)">−160.2만</strong></td></tr>
+                <tr><td>위 상황 + 정책자금 4.72%로 조달</td><td>1,275만</td><td>1,335만</td><td>−60만</td><td>7.8만</td><td><strong style="color:var(--danger)">−67.8만</strong></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>이 사례에서 <strong>진짜 적자 원인은 이자(29.6만)보다 할인 처분(정가 450만 → 225만)과 그에 따른 변동비·원가 미회수</strong>입니다. 다만 고금리 대출은 그 손실을 30만~100만 원 더 키웁니다. 카드론 12개월 할부는 월 91.7만 원씩 12개월(총 이자 100.2만 원)이라 시즌이 끝난 1월에도 부담이 남습니다. 반면 정책자금 3,000만 원의 거치기간 월 이자는 11.8만 원에 불과합니다. <strong>계절 상품은 “다 팔릴 때의 마진”이 아니라 “못 팔린 30%를 반값에 넘길 때의 손익”으로 사입 여부를 결정해야</strong> 합니다.</p>
+
+          <h3>사례 ③ 월 매출 5,000만 원 셀러 — 저리 대출 + 현금 유보 vs 선정산</h3>
+          <p><strong>가정</strong>: 월 매출 5,000만 원(연 6억 원), 월 사입 3,500만 원(원가율 70%), 순마진율 6%(월 300만 원). 정산 공백은 일반정산 8일(주문~입금), 빠른정산 3일. 3,000만 원을 30일 먼저 당긴다고 가정합니다.</p>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>조달 방법</th><th>연 환산 비용</th><th>계산</th><th>특징</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>정책자금 5,000만 원</strong> (4.72% + 보증료 1.0%)</td><td><strong>286만 원</strong></td><td>이자 236만 + 보증료 50만</td><td>거치 2년 월 23.9만 · 3년차 월 평균 110.2만 · 기간 제한 없이 운전자본으로 사용</td></tr>
+                <tr><td>민간 선정산 — 3,000만 원을 30일</td><td><strong>486만 원</strong></td><td>3,000만 × 0.045% × 30일 × 12개월 = 월 40.5만</td><td>선지급 80~90%, 업체·신용도별 요율, 계약서 확인 필수</td></tr>
+                <tr><td>민간 선정산 — 3,000만 원을 15일</td><td><strong>243만 원</strong></td><td>일 0.045% × 15일 × 12개월</td><td>정책자금보다 싸짐</td></tr>
+                <tr><td>민간 선정산 — 3,000만 원을 8일</td><td><strong>129.6만 원</strong></td><td>일 0.045% × 8일 × 12개월</td><td>스마트스토어 빠른정산(무료)과 비교 필요</td></tr>
+                <tr><td>스마트스토어 빠른정산</td><td><strong>0원</strong></td><td>기존 Npay·판매수수료만</td><td>집화 다음 영업일 선지급 — 선정산보다 먼저 신청</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p><strong>비교 기준</strong>: 정책자금 5,000만 원의 연 비용 286만 원을 일 0.045% 선정산(3,000만 원 기준 하루 13,500원)과 견주면 <strong>약 21일</strong>입니다. 자금이 필요한 기간이 21일을 넘으면 정책자금이 싸고, 그보다 짧으면 선정산이 쌉니다. “선정산은 연 14~18%라 무조건 비싸다”가 아니라 <strong>쓰는 일수로 환산</strong>해서 비교해야 합니다. 그리고 스마트스토어 빠른정산은 무료로 결제 후 약 3일 만에 100%를 지급하므로, 선정산이 필요한 공백 자체를 5일가량 줄여 줍니다.</p>
+          <p><strong>현금 유보의 가치</strong>: 정책자금 5,000만 원 중 1,000만 원을 부가세(1월)·종합소득세(5월)·반품 대비 <strong>현금 버퍼</strong>로 두면, 세금 납부 시점에 카드론(18%)이나 현금서비스(18.5%)로 급전을 쓰는 일을 막을 수 있습니다. 1,000만 원을 18% 카드론으로 60일 쓰면 29.6만 원, 버퍼를 5.72% all-in으로 1년 두는 비용은 57.2만 원입니다. 버퍼가 고금리 단기 조달을 한 번이라도 대신하면 비용을 건집니다. 버퍼는 <strong>사입 회전자금과 분리된 사업용 계좌</strong>에 두는 것이 원칙입니다.</p>
+        </section>
+
+        <!-- ============ 6. 월 현금흐름 부담표 ============ -->
+        <section class="prose-section" id="cashflow">
+          <h2>6. 월 현금흐름 부담표 — 3,000만·5,000만·1억 원 × 3년·5년</h2>
+          <p>이자율만큼이나 중요한 것이 <strong>매달 나가는 현금</strong>입니다. 아래 ①은 원리금균등분할상환 기준 월 상환액, ②는 정책자금 대리대출의 표준 상환 구조(2년 거치 후 3년간 70% 분할 + 30% 만기 일시) 기준입니다. 정책자금은 원래 분기 납부이므로 ②는 월평균으로 환산한 값입니다.</p>
+          <h3>① 원리금균등분할 — 월 상환액과 5년 총이자</h3>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>대출금</th><th>3년 · 4.72%</th><th>3년 · 7%</th><th>3년 · 12%</th><th>5년 · 4.72%</th><th>5년 · 7%</th><th>5년 · 12%</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>3,000만 원</strong></td><td>89.5만 원</td><td>92.6만 원</td><td>99.6만 원</td><td>56.2만 원</td><td>59.4만 원</td><td>66.7만 원</td></tr>
+                <tr><td><strong>5,000만 원</strong></td><td>149.2만 원</td><td>154.4만 원</td><td>166.1만 원</td><td>93.7만 원</td><td>99.0만 원</td><td>111.2만 원</td></tr>
+                <tr><td><strong>1억 원</strong></td><td>298.5만 원</td><td>308.8만 원</td><td>332.1만 원</td><td>187.4만 원</td><td>198.0만 원</td><td>222.4만 원</td></tr>
+                <tr><td><em>3,000만 원 총이자</em></td><td><em>223만 원</em></td><td><em>335만 원</em></td><td><em>587만 원</em></td><td><em>374만 원</em></td><td><em>564만 원</em></td><td><em>1,004만 원</em></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p style="font-size:12.5px;color:var(--muted);margin-top:-4px">원리금균등분할 월 상환액(원 단위 반올림). 5년·12%의 3,000만 원 총이자는 1,004만 원으로, 3년·4.72%(223만 원)의 4.5배입니다.</p>
+
+          <h3>② 정책자금 표준 상환 (2년 거치 + 3년 분할 70% + 만기 30% 일시) · 연 4.72%</h3>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>대출금</th><th>거치 1~2년차<br>월 이자</th><th>3~5년차<br>월 평균 원리금</th><th>분할 첫 달</th><th>만기 월(30% 일시)</th><th>5년 총이자</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>3,000만 원</strong></td><td>11.8만 원</td><td>66.1만 원</td><td>70.1만 원</td><td>962.1만 원</td><td>563.5만 원</td></tr>
+                <tr><td><strong>5,000만 원</strong></td><td>19.7만 원</td><td>110.2만 원</td><td>116.9만 원</td><td>1,603.5만 원</td><td>939.1만 원</td></tr>
+                <tr><td><strong>1억 원</strong></td><td>39.3만 원</td><td>220.4만 원</td><td>233.8만 원</td><td>3,207.0만 원</td><td>1,878.2만 원</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p style="font-size:12.5px;color:var(--muted);margin-top:-4px">보증료 별도. 정책자금 대리대출은 거치기간 후 70%를 3개월마다 균등 분할하고 30%를 만기에 일시상환하므로, 월평균 원리금은 3개월분을 12로 나눈 값입니다.</p>
+          <p><strong>두 표를 견주면 중요한 사실이 보입니다.</strong> 같은 3,000만 원·4.72%라도 ② 정책자금 표준 구조의 5년 총이자(563.5만 원)가 ① 원리금균등 5년(374만 원)보다 189만 원 더 많습니다. 원금을 2년간 갚지 않고 그대로 두기 때문입니다. 거치기간은 “이자도 안 나가는 기간”이 아니라 <strong>이자만 내고 원금은 나중에 갚는 기간</strong>입니다. 매출 1,500만 원 셀러가 3,000만 원을 원리금균등 3년으로 갚으면 월 89.5만 원(월 매출의 6.0%), 5년이면 56.2만 원(3.7%)입니다. 반대로 카드론 1,000만 원을 18%·12개월로 갚으면 월 91.7만 원으로, <strong>1,000만 원인데도 3,000만 원 정책자금 3년 상환과 비슷한 월 부담</strong>이 나옵니다.</p>
+        </section>
+
+        <!-- ============ 7. 세무 ============ -->
+        <section class="prose-section" id="tax">
+          <h2>7. 이자비용, 종합소득세 필요경비로 인정받는 조건</h2>
+          <p>사업용 대출 이자는 종합소득세 <strong>필요경비</strong>로 인정됩니다. 근거는 소득세법 제27조 제1항과 시행령 제55조 제1항 제13호의 “총수입금액을 얻기 위하여 직접 사용된 부채에 대한 지급이자”입니다. 하지만 <strong>대출 상품명이 ‘사업자대출’인지가 아니라 돈이 실제로 어디에 쓰였는지</strong>가 기준입니다. 생활비·개인 빚 정리·업무 무관 자산 취득에 쓴 부분의 이자는 필요경비가 아닙니다.</p>
+          <h3>필요경비에서 빠지는 이자 4가지</h3>
+          <ul>
+            <li><strong>채권자가 불분명한 차입금의 이자</strong> (시행령 제76조) — 개인에게 차용하고 차용증·이체 내역이 없는 경우.</li>
+            <li><strong>건설자금에 충당한 차입금의 이자</strong> (시행령 제75조 제1항) — 사업용 자산을 사거나 짓는 동안의 이자는 취득원가에 더합니다.</li>
+            <li><strong>초과인출금에 대한 지급이자</strong> (시행령 제61조 제1항 제2호, 소득세법 제33조 제1항 제5호) — <strong>부채 합계액이 사업용 자산 합계액을 넘는 금액</strong>에 상당하는 이자. 부인액 = 지급이자 × 초과인출금 적수 ÷ 차입금 적수(소득세법 시행규칙 제27조). 적수는 매월 말 잔액 × 경과일수로 계산할 수 있습니다.</li>
+            <li><strong>업무와 무관한 자산을 사기 위해 빌린 이자</strong> (시행령 제78조 제3호) — 예: 개인 주식·가족용 차량.</li>
+          </ul>
+          <div class="callout">
+            <strong>초과인출금 — 사업 돈을 생활비로 꺼내 쓰면 이자 경비가 잘립니다</strong>
+            <p>사업용 계좌에서 생활비를 인출해 자본이 마이너스가 되면, 부채가 사업용 자산보다 커진 부분(초과인출금)의 이자는 가사 관련 경비로 추정되어 필요경비에서 빠집니다. 다만 대법원은 2025년 1월 9일 선고한 2022두32382 판결에서 <strong>초과인출금도 사업 관련성을 납세자가 증명하면 필요경비로 인정</strong>된다고 보았습니다(이전 판례도 같은 취지). 따라서 장부·증빙으로 “이 돈은 사업에 썼다”를 이어 붙이는 것이 핵심입니다.</p>
+          </div>
+          <h3>입증은 “입금 → 이체 → 지출” 3고리로 합니다</h3>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>지출 유형</th><th>자금 흐름 증거</th><th>보조 증빙</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>상품 사입</td><td>거래처 계좌 이체 내역(사업용 계좌)</td><td>세금계산서·거래명세서·카드 매출전표</td></tr>
+                <tr><td>광고·포장·배송 선지출</td><td>사업용 카드 승인 내역</td><td>세금계산서·플랫폼 정산서</td></tr>
+                <tr><td>임차료·보증금</td><td>임대인 계좌 이체 내역</td><td>임대차계약서</td></tr>
+                <tr><td>기존 사업 채무 상환</td><td>상환 이체 내역</td><td>이전 대출약정서·외상 거래 서류</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <ul>
+            <li><strong>대출금이 입금된 계좌부터 사업용 계좌로 옮긴 이체 기록</strong>, 그 뒤의 사업 지출 증빙이 날짜·금액으로 이어져야 합니다. 개인 계좌에서 생활비와 섞이면 “용도 불분명”으로 보고 그 비율만큼 이자가 부인될 수 있습니다.</li>
+            <li><strong>보증료(지역신보)·중도상환수수료·인지세</strong>도 사업 관련 금융비용으로 필요경비 대상입니다. 보증료 납입영수증, 은행 이자계산서, 대출약정서를 보관하세요.</li>
+            <li><strong>부가가치세는 별개</strong>입니다. 은행 이자·보증료는 금융·보험 용역으로 부가세 면세라 <strong>매입세액공제 대상이 아닙니다</strong>. 사업용 신용카드 등록으로 매입세액을 받을 수 있는 일반 지출과 혼동하지 마세요.</li>
+            <li><strong>경비율 신고자</strong>: 단순경비율에는 이런 비용이 경비율에 포함되어 따로 빼지 않습니다. 기준경비율을 쓰면 대출이자는 매출·매입·임차료·인건비 같은 주요경비에 들어가므로 <strong>증빙이 있어야</strong> 인정됩니다. 장부·증빙은 신고기한 종료일부터 5년간 보관합니다.</li>
+            <li><strong>세무 예시</strong>: 대출 1억 원·연 5%·연 이자 500만 원 중 사업 사용이 입증된 6,500만 원(65%)이면 325만 원을 필요경비로 인정하고 175만 원은 부인합니다. 과세표준이 15% 구간이면 325만 원 × 16.5%(지방세 포함) ≈ 54만 원의 절세 효과입니다. 이자비용 외 절세 항목은 <a href="ecommerce-income-tax-saving-2027.html">2026년 귀속 1인 온라인 사업자 종합소득세·절세 가이드</a>에서 이어서 확인하세요.</li>
+          </ul>
+        </section>
+
+        <!-- ============ 8. 체크리스트 ============ -->
+        <section class="prose-section" id="checklist">
+          <h2>8. 정책자금 신청·유지 체크리스트</h2>
+          <h3>신청 전 — 자격과 결격 사유 8가지</h3>
+          <ul>
+            <li>☐ <strong>소상공인 해당 여부</strong>: 상시근로자 5인 미만(제조·건설·운수·광업은 10인 미만)인 개인사업자. 금융·보험업, 부동산업(일부 제외), 유흥·사행업종 등 <strong>융자제외업종</strong>은 신청 불가.</li>
+            <li>☐ <strong>세금 체납 없음</strong>: 국세와 지방세를 모두 확인합니다. 체납이 있으면 원칙적으로 제한되고, 압류·매각 유예, 조세특례제한법상 징수특례, 지방세 체납처분 유예를 받은 경우에만 <strong>직접대출에 한해</strong> 대상이 됩니다. 대리대출에는 이 예외가 없습니다.</li>
+            <li>☐ <strong>신용도판단정보·공공정보 등록 없음</strong>: 연체, 대위변제, 부도, 회생·파산 등 한국신용정보원 등록 여부를 먼저 조회하세요.</li>
+            <li>☐ <strong>휴·폐업 아님</strong>, <strong>최근 5년 내 정책자금 3회 이상 지원 아님</strong>(특별경영안정자금은 횟수 제외), 같은 해 같은 자금 부결·전액 포기 후 6개월 미경과 아님(직접대출).</li>
+            <li>☐ <strong>납세증명서</strong>: 국세·지방세 각각 발급, 유효기간 30일. 체납 정리는 신청 2주 전 확인 → 7~10일 전 납부(반영 3~4일) → 2~3일 전 증명서 발급 순으로 역산합니다.</li>
+            <li>☐ <strong>사업자등록증명</strong>(최근 1개월), <strong>상시근로자 확인 서류</strong>(직원 없으면 보험자격득실확인서, 있으면 건강보험 사업장가입자별 부과현황·원천징수이행상황신고서), <strong>매출 증빙</strong>(최근 3년 표준재무제표증명 또는 부가가치세과세표준증명; 창업 초기엔 전자세금계산서 합계표·카드매출내역), 임대차계약서, 실명확인증표.</li>
+            <li>☐ <strong>공공 마이데이터 동의</strong>로 소진공이 사업자등록·과세표준·납세증명 등을 직접 확인하므로 별도 발급 부담이 줄었습니다(추가 요청 시 제출).</li>
+          </ul>
+          <h3>신청·실행 — 순서와 기한</h3>
+          <ul>
+            <li>☐ <strong>대리대출</strong>: 소상공인정책자금 누리집(ols.semas.or.kr)에서 확인서 신청 → <strong>지원대상 확인서 발급(유효 60일)</strong> → 지역신보 보증심사(또는 은행 신용·담보 평가) → 취급 은행 18곳 중 한 곳에서 대출 실행. 확인서는 자격 확인일 뿐 승인이 아니며, 60일 안에 실행까지 끝내야 합니다.</li>
+            <li>☐ <strong>직접대출</strong>: 소진공 신청·접수 → 현장실사 포함 기업평가(사업성·경영능력·신용도) → 전자약정·대출 실행. 평균 1~2개월, 대리대출은 2~3개월가량 걸립니다.</li>
+            <li>☐ <strong>접수 시기</strong>: 2026년은 대리 1월 5일·직접 1월 12일 개시, 예산 소진 시 마감이었습니다. <strong>2027년 접수 개시일·한도·금리는 2027년 초 공고에서 확인</strong>하세요.</li>
+            <li>☐ <strong>약정 전 비용 확인</strong>: 보증료율(0.5~2.0%), 중도상환수수료(직접대출 0원, 대리대출은 은행별 0.5~1.5% 가능), 인지세, 우대금리 적용 여부(최대 0.8%p). 약정서에 적힌 상환 스케줄(거치기간·분할 비율·만기 일시상환 30%)을 반드시 확인합니다.</li>
+            <li>☐ <strong>사용처 증빙 보관</strong>: 대출금은 사입·운전자금 등 <strong>약정한 용도</strong>로만 씁니다. 용도 외 사용이 확인되면 자금 조기회수·신규 대출 제한 제재가 있습니다.</li>
+            <li>☐ <strong>운영 표</strong>: 회전일과 순마진율을 매월 갱신해 손익분기 회전일(공식 ④)을 넘지 않는지 점검. 회전이 90일을 넘기 시작하면 재고 처분·광고 조정을 먼저 하고, 금리가 높은 대출부터 갚습니다.</li>
+          </ul>
+          <div class="callout warn">
+            <strong>2027년에 다시 확인할 것</strong> — ① 2027년 1분기 정책자금 기준금리와 자금별 접수 일정, ② 2027년 소상공인 정책자금 융자사업 공고(자금별 한도·우대금리·제한 사유), ③ 지역신보 보증비율·한도 제도 개편(전액보증 금지·성장형 소상공인 8억 원 제한 제외 추진), ④ 은행·저축은행·카드사 금리(월 단위 공시). 이 글의 숫자는 모두 2026년 12월 20일까지 확인한 2026년 기준 값입니다.
+          </div>
+        </section>
+
+        <!-- ============ 9. FAQ ============ -->
+        <section class="prose-section" id="faq">
+          <h2>9. 자주 묻는 질문 (FAQ)</h2>
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>정책자금 4.72%와 카드론 18%는 실제로 얼마나 차이 나나요?</summary>
+              <div class="faq-answer">
+                <p>3,000만 원을 60일 쓴다고 가정하면 이자만 정책자금은 23.3만 원, 카드론은 88.8만 원으로 65.5만 원 차이입니다. 90일이면 정책자금 34.9만 원, 카드론 133.2만 원으로 차이가 98.3만 원으로 벌어집니다. 여기에 정책자금은 지역신보 보증료(연 0.5~2.0%, 3,000만 원·1%면 연 30만 원)가 붙지만, 12%·18% 대출은 회전일이 길수록 순마진을 훨씬 빠르게 잠식합니다(3장 손익분기표).</p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary>연 18% 대출로 순마진 5% 상품을 사입하면 무조건 역마진인가요?</summary>
+              <div class="faq-answer">
+                <p>아니요. <strong>금리와 마진율을 같은 기간으로 맞추지 않고 비교한 것</strong>이 착각입니다. 순마진 5% 상품이 30일마다 돌면 연 60%가 넘는 수익률이라 18% 대출을 쓰고도 남고, 90일마다 돌면 연 20% 수준이라 18~19% 대출과 간신히 맞먹습니다. 보수적 가정(대출 원금=매출 100%, 보증료 1.3% 포함)에서 5%·18% 조합의 손익분기 회전일은 <strong>95일</strong>입니다. 즉 회전이 95일을 넘거나 정산 지연 15일이 붙어 실효 105일이 되면 역마진으로 뒤집힙니다.</p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary>정책자금은 거치기간 2년 동안 이자를 안 내나요?</summary>
+              <div class="faq-answer">
+                <p>아니요. 거치기간에도 <strong>이자는 계속 냅니다.</strong> 3,000만 원·4.72%면 거치기간 월 이자 11.8만 원이고, 거치 후 3년 동안 70%를 3개월마다 분할 상환하고 30%(900만 원)를 만기에 일시상환합니다. 이 구조의 5년 총이자는 약 563.5만 원으로, 같은 금리로 5년 원리금균등(약 374만 원)보다 많습니다. 거치기간은 “원금 상환 없이 이자만 내는 기간”이므로, 그동안 사입을 회전시켜 상환 재원을 쌓아야 합니다.</p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary>보증료와 중도상환수수료도 계산에 넣어야 하나요?</summary>
+              <div class="faq-answer">
+                <p>넣어야 합니다. 지역신보 보증료는 연 0.5~2.0%로, 3,000만 원·1.0%면 연 30만 원입니다. 이 글의 손익분기표는 보증료 1.3%(범위의 중간값)를 금리에 더해 계산했습니다. 중도상환수수료는 정책자금 직접대출은 0원이지만, 대리대출은 은행 내부 규정에 따라 0.5~1.5%가 붙을 수 있으니 약정서에서 확인하세요. 보증료·중도상환수수료 모두 사업 관련 금융비용으로 종합소득세 필요경비에 넣을 수 있습니다.</p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary>정책자금 심사에서 가장 먼저 걸리는 것은 무엇인가요?</summary>
+              <div class="faq-answer">
+                <p>세금 체납과 신용정보 등록입니다. 공고는 세금(국세·지방세) 체납 소상공인, 한국신용정보원의 신용도판단정보·공공정보(연체·대위변제·부도·회생·파산 등) 등록 소상공인을 융자 제한 대상으로 정하고 있습니다. 세금은 공식 유예(압류·매각 유예 등)를 받은 경우 직접대출에 한해 예외가 있습니다. 국세·지방세 납세증명서는 유효기간이 30일이므로 신청 2~3일 전에 발급하고, 체납이 있었다면 납부 후 전산 반영(3~4일)까지 기다리세요.</p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary>대출 이자비용은 종합소득세에서 얼마나 절세되나요?</summary>
+              <div class="faq-answer">
+                <p>사업용 차입금의 이자는 필요경비가 되어 과세표준을 줄입니다. 한계세율 구간이 15%면 지방소득세를 포함해 이자 100만 원당 약 16.5만 원(100만 × 16.5%), 24% 구간이면 26.4만 원의 절세 효과입니다. 다만 ① 채권자 불분명 차입금, ② 건설자금 이자, ③ <strong>초과인출금(부채 합계 − 사업용 자산 합계)</strong> 상당 이자, ④ 업무무관자산 이자는 빠집니다. 대출금 입금 → 사업용 계좌 이체 → 사업 지출의 흐름을 증빙으로 남기고, 생활비와 섞지 마세요. 은행 이자·보증료는 부가세 면세라 매입세액공제는 되지 않습니다.</p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary>선정산과 정책자금 중 무엇을 써야 하나요? 2027년 금리도 알려진 게 있나요?</summary>
+              <div class="faq-answer">
+                <p>필요한 기간으로 가릅니다. 정책자금 5,000만 원(4.72% + 보증료 1.0% = 연 286만 원)과 일 0.045% 선정산(3,000만 원을 30일 사용 시 월 40.5만 원)을 견주면 <strong>약 21일</strong>이 손익분기입니다. 21일을 넘기면 정책자금이 싸고, 그보다 짧으면 선정산이 쌉니다. 다만 스마트스토어 빠른정산은 무료(집화 다음 영업일, 결제 후 약 3일)이므로 선정산보다 먼저 신청하고, 부족분만 저리 대출로 메우는 순서가 맞습니다. 2027년 1분기 정책자금 기준금리와 2027년 공고는 아직 확정되지 않아 이 글에서 추정하지 않았습니다. 2027년 초 소진공 누리집 공고에서 확인하세요.</p>
+              </div>
+            </details>
+          </div>
+        </section>
+
+        <!-- ============ 10. 출처 ============ -->
+        <section class="prose-section" id="sources">
+          <h2>10. 기준일과 출처</h2>
+          <p>이 문서의 금리·한도·보증료·세무 기준은 <strong>2026년 12월 20일</strong>까지 확인한 아래 자료를 바탕으로 정리했습니다. 정책자금 기준금리와 은행 금리는 분기·월 단위로 변하고, 2027년 공고·기준금리는 아직 확정되지 않았으므로 신청·차입 전에 원문을 다시 확인하세요.</p>
+          <ul class="source-list">
+            <li>소상공인시장진흥공단 — 소상공인정책자금 안내 및 2026년 4/4분기 자금별 금리(기준금리 4.12%, 2026-10-06 적용): <a href="https://semas.or.kr/web/SUP01/SUP0103/SUP010301.kmdc" rel="nofollow noopener" target="_blank">semas.or.kr</a>, 신청·접수 <a href="https://ols.semas.or.kr" rel="nofollow noopener" target="_blank">ols.semas.or.kr</a></li>
+            <li>중소벤처기업부 — 「2026년 소상공인 정책자금 융자사업」 변경 공고(공고 제2026-616호, 2026-11-24): <a href="https://bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128098" rel="nofollow noopener" target="_blank">기업마당</a></li>
+            <li>중소벤처기업부 — 「2026년 소상공인 정책자금 융자사업」 수정 공고(공고 제2026-140호, 2026-02-27 — 융자제한 소상공인·접수 시기): <a href="https://www.mss.go.kr/common/board/Download.do?bcIdx=1065916&amp;cbIdx=310&amp;streFileNm=149d5cc1-b3bf-44d0-8d0f-59848a912d04.pdf" rel="nofollow noopener" target="_blank">mss.go.kr PDF</a></li>
+            <li>KB국민은행 — 소상공인 정책자금대출 상품 안내(한도 7,000만 원, 중도상환수수료 면제, 보증료 0.5~2.0%, 2026년 1분기 기준금리 2.96%): <a href="https://obiz1.kbstar.com/quics?page=C112610" rel="nofollow noopener" target="_blank">kbstar.com</a></li>
+            <li>정부24 — 소기업·소상공인 신용보증 지원(보증비율 85%, 보증료 0.5~2.0%, 한도 8억 원, 운전자금 매출액 1/4~1/6): <a href="https://www.gov.kr/portal/rcvfvrSvc/dtlEx/SD0000018904" rel="nofollow noopener" target="_blank">gov.kr</a></li>
+            <li>신용보증재단중앙회 — 지역신용보증재단 보증 상품(보증료·한도, 2026-12 확인): <a href="https://www.koreg.or.kr" rel="nofollow noopener" target="_blank">koreg.or.kr</a>, 부산신용보증재단 2026년 상품 공고(보증료 0.6~0.9% 사례): <a href="https://busansinbo.or.kr/portal/board/post/list.do?bcIdx=623&amp;mid=0103010000" rel="nofollow noopener" target="_blank">busansinbo.or.kr</a></li>
+            <li>금융감독원 — 금융상품통합비교공시 개인사업자대출(2026년 11월 제출분): <a href="https://finlife.fss.or.kr/finlife/ldng/indvlBusi/list.do?menuNo=700072" rel="nofollow noopener" target="_blank">finlife.fss.or.kr</a></li>
+            <li>뱅크샐러드 — 개인사업자 대출 금리 비교(2026-12-02 기준, 최근 1년 실행 평균: 카카오뱅크 5.94%·토스뱅크 6.60%·KB 사업자든든 7.54%): <a href="https://www.banksalad.com/articles/%EC%82%AC%EC%97%85%EC%9E%90%EB%8C%80%EC%B6%9C%EC%9D%84-%EB%B0%9B%EA%B8%B0-%EC%A0%84-%EA%B3%A0%EB%AF%BC%ED%95%B4%EC%95%BC-%ED%95%A0-STEP-3" rel="nofollow noopener" target="_blank">banksalad.com</a></li>
+            <li>저축은행중앙회 — 개인사업자대출 상품공시(2026-09 조회, SBI 15.19%·다올 14.82%·웰컴 16.63~16.89% 등): <a href="https://www.fsb.or.kr/fsb.or.kr/ratloanindv_0100.act" rel="nofollow noopener" target="_blank">fsb.or.kr</a></li>
+            <li>더밸류뉴스 — 전업 카드사 7곳 카드론 평균 14.20%·현금서비스 18.49%(2026-10 공시, 2026-12-04): <a href="https://www.thevaluenews.co.kr/news/view.php?idx=203928" rel="nofollow noopener" target="_blank">thevaluenews.co.kr</a></li>
+            <li>머니투데이방송 — 전업 카드사 카드론 평균 14.47%, 캐피탈 6.97%·저축은행 8.29%(2026-10-23): <a href="https://news.mtn.co.kr/article/2026102316434121994" rel="nofollow noopener" target="_blank">news.mtn.co.kr</a></li>
+            <li>여신금융협회·카드업계 보도 — 카드사 개인사업자대출 평균 12~13%대(2026-03 평균 13.19%): <a href="https://www.kukinews.com/article/view/kuk202603060210" rel="nofollow noopener" target="_blank">kukinews.com</a>, <a href="https://www.mt.co.kr/finance/2026/06/10/2026061011440615790" rel="nofollow noopener" target="_blank">머니투데이</a></li>
+            <li>네이버 스마트스토어 고객센터 — 빠른정산 안내(무료, 집화 다음 영업일, 가입 3개월·월 20건 등): <a href="https://help.sell.smartstore.naver.com/faq/content.help?faqId=6103" rel="nofollow noopener" target="_blank">help.sell.smartstore.naver.com</a></li>
+            <li>선정산 수수료 비교 정리(2026-12) — 핀테크 선정산 일 0.04~0.05%(연 14.6~18.3%), 플랫폼 연계 6~12%, 매출채권 담보형 12~24%, 정산예정액 80~90% 선지급: <a href="https://seller-ops.tistory.com/60" rel="nofollow noopener" target="_blank">seller-ops</a>, <a href="https://seller-ops.tistory.com/23" rel="nofollow noopener" target="_blank">스마트스토어 정산수수료 정리</a></li>
+            <li>국가법령정보센터 — 소득세법 제27조(필요경비)·제33조(불산입), 같은 법 시행령 제55조(필요경비)·제61조(가사 관련 경비)·제75조·제76조·제78조, 시행규칙 제27조(초과인출금 적수): <a href="https://www.law.go.kr/" rel="nofollow noopener" target="_blank">law.go.kr</a></li>
+            <li>세무 실무 자료 — 개인사업자 지급이자 세무처리(초과인출금 산식·판례): <a href="https://webzine.kacta.or.kr/news/articleView.html?idxno=3062" rel="nofollow noopener" target="_blank">세무사신문</a>, 사업자대출 이자 필요경비 입증(2026-10): <a href="https://ahntaxinsight.com/columns/sole-proprietor-loan-interest-business-use-proof-2026/" rel="nofollow noopener" target="_blank">ahntaxinsight.com</a>, 초과인출금·대법원 2025.1.9. 2022두32382: <a href="https://hoantax.co.kr/insights/gaein-saeopja-gajigeupgeum-chogwa-inchulgeum/" rel="nofollow noopener" target="_blank">hoantax.co.kr</a></li>
+          </ul>
+          <p>참고로 이 글의 모든 계산 예시는 1인 개인사업자(전자상거래 소매업)를 가정하고, 부가가치세·건강보험료·연체이자·복리·법인 전환은 별도로 다루지 않았습니다. 금리와 한도는 심사 결과와 시점에 따라 달라질 수 있으므로 실제 차입·신고 전에는 소진공·보증재단·거래 금융기관과 세무사에게 확인하세요. 관련 글로 <a href="simple-vs-general-taxpayer-vat.html">간이과세자 vs 일반과세자 부가가치세 손익 분기점</a>, <a href="ecommerce-income-tax-saving-2027.html">1인 온라인 사업자 종합소득세·절세 체크리스트</a>, <a href="../guide.html">마켓별 수수료 가이드</a>가 있습니다.</p>
+          <p style="margin-top:16px"><a class="btn btn-primary" href="../index.html#calculator">계산기로 돌아가 내 마진 계산하기 →</a></p>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="logo" href="../index.html">
+            <span class="logo-mark" aria-hidden="true">₩</span>
+            <span class="logo-text"><small>PlanRoad Tools</small><b>셀러 마진 계산기</b></span>
+          </a>
+          <p>리셀러·스마트스토어·디지털 셀러가 수수료와 세금을 빼고 실제 남는 돈을 바로 확인할 수 있도록 만든 무료 계산 도구입니다.</p>
+          <p class="footer-disclaimer">이 사이트는 쿠팡, 네이버, 오늘의집, 크림(KREAM), 번개장터, Gumroad, Etsy, eBay, Adobe Stock, Payoneer와 제휴하거나 후원받지 않은 독립 도구입니다. 모든 상표는 각 권리자에게 있습니다. 계산 결과와 가이드 내용은 참고용 정보이며 법적·세무적 조언이 아닙니다.</p>
+        </div>
+        <div>
+          <h3>메뉴</h3>
+          <ul class="footer-links">
+            <li><a href="../index.html#calculator">마진 계산기</a></li>
+            <li><a href="../index.html#compare">마켓별 비교</a></li>
+            <li><a href="../guide.html">수수료 가이드</a></li>
+            <li><a href="../index.html#faq">자주 묻는 질문</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>사이트 정보</h3>
+          <ul class="footer-links">
+            <li><a href="../about.html">서비스 소개</a></li>
+            <li><a href="../contact.html">문의하기</a></li>
+            <li><a href="../privacy.html">개인정보처리방침</a></li>
+            <li><a href="../terms.html">이용약관</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-info" style="margin-top:22px">
+        <strong>운영</strong> 씨탑 · 대표 최민준 · 사업자등록번호 619-05-11117 · 통신판매업 신고 2024-고양일산서-1197<br>
+        <strong>사업장</strong> 경기도 고양시 일산서구 산현로15, 5층 502호-B05호 · <strong>이메일</strong> <a href="mailto:contact@byulun.com">contact@byulun.com</a>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 PlanRoad Tools. All rights reserved.</span>
+        <span>세무·금융 기준일: 2026-12-20 · 소진공 2026년 4분기 금리·중기부 공고 제2026-616호·금융권 공시 확인 기준</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
