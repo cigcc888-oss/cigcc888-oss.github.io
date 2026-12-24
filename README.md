@@ -142,6 +142,6 @@ grep -rl "planroad-tools.example" . | xargs sed -i 's#https://planroad-tools.exa
 
 ### ⑥ 자체 상품 추천 밴드 (2026-12-18 추가)
 - 계산기 결과 영역 바로 아래 `#recommended` 섹션(`.rec-band`)에 자체 유료 상품 추천 카드 2개를 넣었습니다. 광고가 아닌 운영자 자체 상품이며, 계산기 기능·본문은 그대로 무료입니다.
-  - KO `/`: `2027 온라인 셀러 AI 업무 자동화 실전 플레이북`(크몽 #946392 심사 승인 후 `https://kmong.com/gig/946392` 링크 활성화 예정, 현재는 `.rec-card.is-soon` 안내 카드) + `2027 Seller Profit OS ($19)` → https://cigcc.gumroad.com/l/seller-profit-os-2027
+  - KO `/`: `2027 온라인 셀러 AI 업무 자동화 실전 플레이북`(크몽 #946392, 2026-12-23 승인·판매중 → `https://kmong.com/gig/946392` 로 링크 활성화 완료) + `2027 Seller Profit OS ($19)` → https://cigcc.gumroad.com/l/seller-profit-os-2027
   - EN `/en/`: `Freelancer Invoice & Client CRM Kit ($19 · Etsy)` → https://www.etsy.com/listing/4643205600 + `2027 Seller Profit OS ($19 · Gumroad)` → https://cigcc.gumroad.com/l/seller-profit-os-2027
 - 스타일: `assets/css/styles.css`의 `.rec-band` / `.rec-cards` / `.rec-card` (인쇄 시 숨김). Playwright 검증(2026-12-18): 데스크톱 1280·모바일 390 모두 카드 2개·링크 정상·가로 오버플로 0·콘솔 오류 0. 스크린샷: `downloads/margin-calc-banner-live-2026-12-18.png`
