@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>네이버 빠른정산·선정산 금융비용 vs 일반정산 자금회전율 — 스마트스토어 정산 리드타임·연 환산 금리·운전자금 계산 (2026~2027년 기준) | PlanRoad Tools</title>
+  <meta name="description" content="스마트스토어 일반정산(구매확정+1영업일, 자동확정 배송완료 8일째)과 빠른정산(집화+1영업일, 정산예정금액 100%·무료, 가입 3개월·월 20건·반품률 20% 미만)의 리드타임을 비교하고, 쿠팡 주·월정산·11번가·G마켓 정산 주기, 셀러월렛 빠른정산(연 3.698%)·KB셀러론(4.35%)·핀테크 선정산(일 0.04~0.05%=연 14.6~18.3%)의 연 환산 금리, 현금전환주기(CCC)와 월 매출별 운전자금 소요액, 선정산이 순마진을 잠식하는 구간, 실전 사례 3선과 세무 처리를 정리했습니다.">
+  <meta name="keywords" content="스마트스토어 빠른정산, 빠른정산 조건, 빠른정산 수수료, 스마트스토어 정산 주기, 자동 구매확정, 선정산 수수료, 선정산 연 환산 금리, 쿠팡 셀러월렛 빠른정산, KB셀러론, 올라 선정산, 자금회전율, 현금전환주기, CCC, 운전자금, 정산 리드타임, 부가세 신고 기준일, 선정산 수수료 세무, 매출채권처분손실">
+  <meta name="author" content="PlanRoad Tools">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#0f766e">
+  <link rel="canonical" href="https://cigcc888-oss.github.io/guides/smartstore-quick-settlement-cashflow.html">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="PlanRoad Tools">
+  <meta property="og:title" content="네이버 빠른정산·선정산 금융비용 vs 일반정산 자금회전율 — 스마트스토어 정산 리드타임·연 환산 금리·운전자금 계산 (2026~2027년 기준)">
+  <meta property="og:description" content="스마트스토어 빠른정산은 무료로 정산을 9일 앞당깁니다(집화 다음 영업일 100%). 자격이 안 되면 핀테크 선정산 일 0.045%가 연 16.4%짜리로 바뀝니다. 마켓별 정산 리드타임, 셀러월렛·KB셀러론·정책자금 비교, CCC와 운전자금 표, 순마진 잠식 구간, 실전 사례 3선으로 정리했습니다.">
+  <meta property="og:url" content="https://cigcc888-oss.github.io/guides/smartstore-quick-settlement-cashflow.html">
+  <meta property="og:image" content="https://cigcc888-oss.github.io/assets/og-ko.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="PlanRoad Tools 네이버 스마트스토어 빠른정산·선정산 금융비용 vs 일반정산 자금회전율 가이드">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="네이버 빠른정산·선정산 금융비용 vs 일반정산 자금회전율 (2026~2027년 기준) — PlanRoad Tools">
+  <meta name="twitter:description" content="빠른정산 무료(집화+1영업일 100%) vs 일반정산(구매확정+1영업일), 셀러월렛 3.7%·KB셀러론 4.35%·핀테크 선정산 연 14.6~18.3%, CCC와 월 매출별 운전자금 표, 잠식 구간, 사례 3선.">
+  <meta name="twitter:image" content="https://cigcc888-oss.github.io/assets/og-ko.png">
+  <meta name="twitter:image:alt" content="PlanRoad Tools 빠른정산·선정산 vs 일반정산 자금회전율 가이드">
+
+  <meta name="google-adsense-account" content="ca-pub-6139395021940745">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6139395021940745" crossorigin="anonymous"></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://cigcc888-oss.github.io/guides/smartstore-quick-settlement-cashflow.html#article",
+        "headline": "네이버 빠른정산·선정산 금융비용 vs 일반정산 자금회전율 — 스마트스토어 정산 리드타임·연 환산 금리·운전자금 계산 (2026~2027년 기준)",
+        "description": "2026~2027년 기준으로 스마트스토어 일반정산(구매확정+1영업일, 자동 구매확정 배송완료 8일째)과 빠른정산(집화+1영업일, 정산예정금액 100%, 무료, 가입 3개월·월 20건·반품률 20% 미만)의 리드타임을 비교하고, 쿠팡 주·월정산(70% 15영업일·30% 익익월)·11번가·G마켓 정산 주기, 쿠팡 셀러월렛 빠른정산(30일 0.3%, 연 환산 최저 3.698%)·KB셀러론(연 4.35%, 자동 3.85%)·핀테크 선정산(일 0.04~0.05%=연 단리 14.6~18.3%)의 금융비용, 현금전환주기(CCC)·자금회전율 공식과 월 매출별 운전자금 소요액, 선정산 비용이 순마진을 잠식하는 구간, 실전 사례 3선, 대출·카드 유예와의 조달 순서, 부가세·소득세 세무 처리와 FAQ를 담은 가이드.",
+        "datePublished": "2026-12-25",
+        "dateModified": "2026-12-25",
+        "inLanguage": "ko-KR",
+        "author": { "@type": "Organization", "name": "PlanRoad Tools", "url": "https://cigcc888-oss.github.io/" },
+        "publisher": { "@id": "https://cigcc888-oss.github.io/#organization" },
+        "mainEntityOfPage": "https://cigcc888-oss.github.io/guides/smartstore-quick-settlement-cashflow.html",
+        "articleSection": "정산·현금흐름",
+        "keywords": "스마트스토어 빠른정산, 빠른정산 조건, 스마트스토어 정산 주기, 자동 구매확정, 선정산 수수료, 선정산 연 환산 금리, 쿠팡 셀러월렛 빠른정산, KB셀러론, 올라 선정산, 자금회전율, 현금전환주기, CCC, 운전자금, 정산 리드타임, 선정산 수수료 세무, 매출채권처분손실"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "홈", "item": "https://cigcc888-oss.github.io/" },
+          { "@type": "ListItem", "position": 2, "name": "수수료 가이드", "item": "https://cigcc888-oss.github.io/guide.html" },
+          { "@type": "ListItem", "position": 3, "name": "스마트스토어 빠른정산·선정산 vs 일반정산 자금회전율", "item": "https://cigcc888-oss.github.io/guides/smartstore-quick-settlement-cashflow.html" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="../index.html" aria-label="PlanRoad Tools 홈">
+        <span class="logo-mark" aria-hidden="true">₩</span>
+        <span class="logo-text"><small>PlanRoad Tools</small><b>셀러 마진 계산기</b></span>
+      </a>
+      <nav class="site-nav" aria-label="주요 메뉴">
+        <a href="../index.html#calculator">계산기</a>
+        <a href="../index.html#compare">마켓 비교</a>
+        <a href="../guide.html" class="is-current" aria-current="page">수수료 가이드</a>
+        <a href="../index.html#faq">FAQ</a>
+        <a href="../about.html">소개</a>
+        <a href="../contact.html">문의</a>
+      </nav>
+      <span class="lang-switch" aria-label="언어">
+        <a href="smartstore-quick-settlement-cashflow.html" class="is-current" aria-current="page" hreflang="ko" lang="ko">KO</a><a href="../en/index.html" hreflang="en" lang="en">EN</a>
+      </span>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="위치"><a href="../index.html">홈</a><span>›</span><a href="../guide.html">수수료 가이드</a><span>›</span>스마트스토어 빠른정산·선정산 vs 일반정산 자금회전율</nav>
+        <h1>네이버 스마트스토어 빠른정산·선정산 금융비용 vs 일반정산 자금회전율 비교</h1>
+        <p>스마트스토어에서 3만 원짜리 상품을 팔아도 돈은 <strong>결제일</strong>이 아니라 <strong>구매확정 다음 영업일</strong>에 들어옵니다. 고객이 구매확정을 누르지 않으면 <strong>배송완료일부터 8일째</strong>에 자동으로 확정되고, 그 다음 영업일에 정산됩니다. 결제부터 입금까지 열흘 남짓입니다. <strong>빠른정산</strong>을 쓰면 리드타임이 <strong>집화 다음 영업일</strong>로 줄고, 수수료는 <strong>0원</strong>입니다. 그런데 신청 조건(가입 3개월·최근 3개월 연속 월 20건 이상·반품률 20% 미만·내부 심사)을 못 채우거나, 쿠팡 로켓그로스처럼 빠른정산 대상이 아닌 채널이 섞이면 빈자리를 <strong>선정산</strong>으로 메우게 되고, 그 순간 <strong>일 0.04~0.05%</strong>가 <strong>연 단리 14.6~18.3%</strong>의 비용으로 바뀝니다. 이 글은 마켓별 정산 리드타임을 같은 기준으로 맞춰 <strong>연 환산 금리·현금전환주기(CCC)·월 매출별 운전자금</strong>을 숫자로 비교하고, 선정산이 순마진을 잠식하는 구간과 실전 사례 3선, 세무 처리를 정리했습니다.</p>
+        <p class="page-meta">기준일 2026-12-25 · 스마트스토어 고객센터 빠른정산·자동 구매확정·정산 도움말, 네이버페이 빠른정산 안내, 쿠팡 마켓플레이스 셀러월렛·정산 안내, 쿠팡 판매자 도움말, G마켓 ESM PLUS 판매자 가이드, 11번가 판매이용약관(2026-04-14 시행), KB국민은행 KB셀러론 상품 안내(2026-04-07 기준), 올라·바이나우·데일리페이 공개 요금, 공정위 대규모유통업법 개정 보도자료(2026-09-17), 금융위 우대수수료율·금감원 대출금리 공시, 부가가치세법·소득세법 조문 확인 후 작성 · 모든 금액은 부가세 별도 표시가 없으면 부가세 포함으로 구분 · 2026년 2기 부가세 확정신고 2027-01-25(월) · 2026년 귀속 종합소득세 2027-05-01~05-31</p>
+      </div>
+    </section>
+
+    <div class="container prose-layout">
+      <aside class="prose-aside">
+        <nav class="toc" aria-label="목차">
+          <h2>목차</h2>
+          <ol>
+            <li><a href="#numbers">한눈에 보기 — 2026~2027년 핵심 숫자</a></li>
+            <li><a href="#timeline">정산 리드타임 5단계 — 결제부터 입금까지</a></li>
+            <li><a href="#naver">네이버 스마트스토어 정산 해부 — 일반정산·빠른정산</a></li>
+            <li><a href="#markets">다른 마켓 정산 주기 비교 — 쿠팡·11번가·G마켓</a></li>
+            <li><a href="#fees">빠른정산·선정산 금융비용 비교 — 연 환산 금리</a></li>
+            <li><a href="#ccc">현금전환주기(CCC)와 자금회전율 공식</a></li>
+            <li><a href="#simulation">월 매출별 추가 운전자금과 9일 단축의 가치</a></li>
+            <li><a href="#margin">선정산 비용이 순마진을 잠식하는 구간</a></li>
+            <li><a href="#cases">실전 시뮬레이션 사례 3선</a></li>
+            <li><a href="#funding">대출·카드 유예와 조달 순서</a></li>
+            <li><a href="#tax">세무·증빙 처리 — 부가세와 종합소득세</a></li>
+            <li><a href="#checklist">실행 체크리스트</a></li>
+            <li><a href="#faq">자주 묻는 질문 (FAQ)</a></li>
+            <li><a href="#sources">기준일과 출처</a></li>
+          </ol>
+        </nav>
+      </aside>
+
+      <article class="prose">
+        <div class="callout">
+          <strong>먼저 안내드릴 점</strong> — 이 글은 2026년 12월 25일까지 공개된 스마트스토어 고객센터 도움말, 네이버페이 안내, 쿠팡 마켓플레이스·판매자 도움말, G마켓·11번가 판매자 안내, KB국민은행 상품 안내, 핀테크 공개 요금, 공정위 보도자료, 세법 조문을 대조해 정리한 일반 정보이며 법적·세무·회계 자문이 아닙니다. <strong>빠른정산 자격과 선정산 요율·한도는 계정·계약마다 다르고, 2027년에 바뀔 수 있습니다.</strong> 실제 신청 전에는 판매자센터의 최신 안내와 계약서 원문을 확인하세요. 모든 계산 예시는 결제일·배송·구매확정·영업일을 단순화한 <strong>시뮬레이션 가정</strong>이며, 표마다 가정을 따로 적었습니다. 마진 계산은 <a href="../index.html#calculator">셀러 마진 계산기</a>와 <a href="../guide.html">수수료 가이드</a>에서 이어서 볼 수 있습니다.
+        </div>
+
+        <!-- ============ 1. 한눈에 보기 ============ -->
+        <section class="prose-section" id="numbers">
+          <h2>1. 한눈에 보기 — 2026~2027년 핵심 숫자</h2>
+          <p>정산·자금 계산이 자꾸 틀어지는 이유는 <strong>세 가지 기준을 섞기 때문</strong>입니다. ① 기산점(주문일·발송일·구매확정일), ② 지급 비율(100%인지 70%+30%인지), ③ 수수료의 부가세 별도 여부. 아래 표에서 세 기준을 분리해 두었으니, 각 장의 계산은 이 숫자만 바꿔 넣으면 됩니다.</p>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>구분</th><th>2026~2027년 기준값</th><th>근거·메모</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>스마트스토어 일반정산</strong></td><td>주문 종료(구매확정·반품완료·교환완료) <strong>+1영업일</strong>, 정산예정금액 100%</td><td>주말·공휴일 제외. 결제수단과 무관하게 동일. 장바구니 묶음 주문은 전체 주문이 종료돼야 배송비 정산</td></tr>
+                <tr><td><strong>스마트스토어 자동 구매확정</strong></td><td>배송추적 택배 <strong>배송완료일부터 8일째</strong></td><td>추적 불가(퀵·방문수령·직접전달·화물) 발송처리일 28일째, 해외 출고 45일째. 고객 연장 10일씩 최대 3회, 판매자 요청 후 5일째</td></tr>
+                <tr><td><strong>스마트스토어 빠른정산</strong></td><td>집화(또는 배송시작) <strong>+1영업일</strong>, 정산예정금액 100%, <strong>무료</strong></td><td>수수료·혜택을 반영한 정산예정금액을 먼저 지급. 리뷰적립·기타비용·공제·환급은 구매확정+1영업일 일반정산. 일별 한도 없음, 신용도 영향 없음</td></tr>
+                <tr><td><strong>빠른정산 신청 조건</strong></td><td>가입 <strong>3개월 이상</strong> 국내사업자 · 최근 3개월 <strong>연속 월 20건 이상</strong> · <strong>반품률 20% 미만</strong> · 정상 판매자 · 내부 기준(FDS)</td><td>[정산관리 &gt; 빠른정산] <strong>매월 2일~말일</strong>, PC만, 계정 단위, 대표자 개인 명의 휴대폰 인증(법인폰 불가). 양도양수 3개월 내 불가. 신청 완료일 다음 날 집화분부터</td></tr>
+                <tr><td><strong>빠른정산 유지 조건</strong></td><td>직전 3개월 거래건수 <strong>합계 10건 이상</strong> · 반품률 20% 미만 · 내부 기준</td><td>거래건수·반품률은 매월 1일, 내부 기준은 매일 산정. 미달 시 자동 중단 → 매월 1일 자동 재심사·재적용. 상태 변경은 월 2회까지</td></tr>
+                <tr><td><strong>쿠팡 판매자배송 주정산</strong></td><td>월~일 구매확정분의 <strong>70%</strong> = 주 마감(일) <strong>+15영업일</strong> / <strong>30%</strong> = 그 달 말일 기준 <strong>익익월 첫 영업일</strong></td><td>자동 구매확정은 배송완료 후 7일. 정산 기준은 주문일이 아니라 <strong>구매확정일</strong>(매출인식월도 구매확정월)</td></tr>
+                <tr><td><strong>쿠팡 월정산</strong></td><td>월 구매확정분 100% = 말일 <strong>+15영업일</strong></td><td>로켓그로스는 주정산 70%·20영업일 + 30% 익익월 첫 영업일 / 월정산 100%·20영업일</td></tr>
+                <tr><td><strong>11번가 · G마켓/옥션</strong></td><td>11번가: 구매확정 <strong>+2영업일 이내</strong> (토요일·법정공휴일 제외)<br>G마켓/옥션: 구매결정 <strong>+1영업일</strong> (옥션 판매예치금은 즉시)</td><td>G마켓·옥션 자동 구매결정은 배송완료 후 8일. 11번가 판매이용약관 제9조(2026-04-14 시행)</td></tr>
+                <tr><td><strong>쿠팡 셀러월렛 빠른정산</strong></td><td>전날 구매확정 매출의 <strong>90%</strong> 다음 날, 10%는 기존 정산일. <strong>30일 0.3%</strong>(일 0.01% 상당), 연 환산 최저 <strong>3.698%</strong></td><td>하나은행 연계 팩토링(채권 매입). 기준금리 FTP 3.08%+가산 0.618%(2025-08-20 기준)로 매일 변동. <strong>체크카드 사용 시 수수료 0원</strong>, 계좌 인출 시 부과. 개인사업자 일부, 로켓그로스·여행·티켓 제외</td></tr>
+                <tr><td><strong>KB셀러론(은행 선정산 대출)</strong></td><td>연 <strong>4.35%</strong> (자동선정산 약정 시 <strong>3.85%</strong>), 쿠팡 구매확정금액의 <strong>90%</strong></td><td>2026-04-07 기준. 제휴 마켓(쿠팡 판매자배송·G마켓/옥션·SSG닷컴·무신사·W컨셉·KG이니시스) 거래 3개월 이상. 개인 한도 5억·법인 20억(최근 1년 정산금 이내). 중도상환수수료 0원. 로켓그로스·로켓배송 제외</td></tr>
+                <tr><td><strong>핀테크 선정산</strong></td><td>일 <strong>0.04~0.05%</strong> = 연 단리 <strong>14.6~18.25%</strong>. 선지급 80~90%</td><td>올라 쇼핑몰별 0.4~2.0%(부가세 별도), 바이나우 매일정산 연 13%·베이직 건당 2.9%, 데일리페이 2~2.4%(부가세 면세). 올라 빠른납부 리워드 일 0.05%</td></tr>
+                <tr><td><strong>쿠팡 판매자 성장대출</strong></td><td>연 <strong>8.9~18.9%</strong> (보도 기준 평균 약 14%)</td><td>최근 6개월 월평균 매출 50만 원 이상, 신용등급 미반영(쿠팡 안내)·약 3분 심사. 보도 기준 수치</td></tr>
+                <tr><td><strong>정책자금·은행 대출</strong></td><td>일반경영안정 <strong>4.72%</strong>(+보증료 0.5~2.0%), 인터넷은행 사업자 신용대출 평균 <strong>5.94~7.54%</strong>, 개인사업자대출 전월 평균 <strong>5.43%</strong></td><td>2026-12 기준. 3일차 가이드와 동일 수치. 저축은행 14.82~16.89%, 카드론 14.20~14.47%</td></tr>
+                <tr><td><strong>카드 결제 유예</strong></td><td>신한(법인) 결제일 15일 = 전월 1일~말일 <strong>최대 45일</strong> / 하나(개인사업자) 23일 = <strong>최대 53일</strong></td><td>무이자. 4일차 가이드 참고. 매입처가 카드 결제를 받아야 적용</td></tr>
+                <tr><td><strong>대규모유통업법 개정(2026-09-17 통과)</strong></td><td>직매입 60일→<strong>35일</strong>, 특약매입·위수탁 40일→<strong>20일</strong>, 공포 후 1년 시행</td><td><strong>네이버쇼핑·11번가·지마켓 등 중개거래 오픈마켓은 적용 대상 아님</strong>(공정위·국세신문). 온라인 중개 플랫폼 20일 정산 방안은 입법 논의 중</td></tr>
+                <tr><td><strong>세무 처리</strong></td><td>빠른정산 <strong>무료 → 비용 없음</strong> · 세금신고기준일은 <strong>구매확정일 그대로</strong> · 선정산 수수료는 <strong>필요경비</strong>, 부가세는 금융 용역 <strong>면세</strong>(업체별 세금계산서 여부 확인)</td><td>부가가치세법 §26①11호·시행령 §40(팩토링·금전대부). 매출은 결제금액 그대로. 서면-2021-부가-2302</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>이 표에서 가장 많이 틀리는 두 줄은 <strong>“정산은 결제 후 며칠이면 들어온다”</strong>와 <strong>“선정산 수수료는 0.04%라 싸다”</strong>입니다. 스마트스토어 일반정산은 결제일이 아니라 <strong>주문 종료일(구매확정 등)</strong>에서 1영업일이 걸리고, 자동 구매확정까지 배송완료 후 7일이 붙습니다. 선정산의 일 0.045%는 365일로 환산하면 <strong>16.4%</strong>로, 정책자금 4.72%의 <strong>약 2.9배</strong>입니다. 그래서 순서는 항상 <strong>무료인 빠른정산 → 카드 결제 유예 → 저리 대출(정책자금·은행) → 플랫폼 팩토링(셀러월렛·KB셀러론) → 핀테크 선정산</strong>입니다.</p>
+          <div class="callout warn">
+            <strong>빠른정산은 “신청”해야 켜집니다</strong> — 스마트스토어 빠른정산은 자동으로 적용되지 않습니다. [정산관리 &gt; 빠른정산] ‘신청관리’에서 <strong>매월 2일~말일</strong>에 PC로 신청해야 하고, 신청 완료일 <strong>다음 날 집화분</strong>부터 적용됩니다. 2027년 1월 1일은 신청할 수 없으니(매월 1일 제외), 12월 안에 신청해 두지 못했다면 1월 2일 이후에 신청하세요. 신청 한 번으로 끝이 아니라 매월 1일 유지 조건(3개월 합계 10건 이상·반품률 20% 미만)을 다시 심사합니다.
+          </div>
+        </section>
+
+        <div class="ad-slot" role="complementary" aria-label="광고 영역">
+          <span>광고 영역 · Google AdSense (가이드 본문 중단)</span>
+        </div>
+
+        <!-- ============ 2. 정산 리드타임 ============ -->
+        <section class="prose-section" id="timeline">
+          <h2>2. 정산 리드타임 5단계 — 결제부터 입금까지</h2>
+          <p>정산 리드타임은 <strong>결제 → 발송·집화 → 배송완료 → 구매확정 → 정산 입금</strong> 다섯 단계로 나눠야 계산이 맞습니다. 플랫폼마다 다른 것은 이 다섯 단계 중 <strong>어디를 기산점으로 삼는지</strong>와 <strong>자동 구매확정까지 며칠을 주는지</strong>입니다. 스마트스토어·쿠팡·G마켓 모두 기산점은 <strong>구매확정(구매결정)</strong>이고, 빠른정산만 예외적으로 <strong>집화 시점</strong>을 기산점으로 씁니다.</p>
+
+          <h3>2-1. 같은 주문의 날짜를 따라가 보면</h3>
+          <p>아래 표는 <strong>결제일 D0, 다음 날 발송·집화(D+1), 배송 2일(D+3 배송완료), 주말·공휴일이 없다는 가정</strong>으로 한 주문의 입금일을 비교한 것입니다. 실제 날짜는 주말·공휴일·택배사 집화 인식 시점에 따라 1~3일 밀릴 수 있습니다.</p>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>단계</th><th>일반정산</th><th>빠른정산</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>① 결제</strong></td><td>D0 — 고객 결제, 네이버페이 예치</td><td>D0 — 동일</td></tr>
+                <tr><td><strong>② 발송·집화</strong></td><td>D+1 — 송장 등록·집화</td><td>D+1 — 스마트스토어가 인식한 집화일(또는 CJ 직배송은 배송시작일)</td></tr>
+                <tr><td><strong>③ 배송완료</strong></td><td>D+3 (가정)</td><td>D+3 (가정)</td></tr>
+                <tr><td><strong>④ 구매확정</strong></td><td>고객 확정 또는 <strong>자동 확정 D+10</strong>(배송완료일부터 8일째)</td><td>대상 아님 — 집화 기준으로 먼저 지급</td></tr>
+                <tr><td><strong>⑤ 정산 입금</strong></td><td>구매확정 <strong>+1영업일 → D+11</strong></td><td>집화 <strong>+1영업일 → D+2</strong></td></tr>
+                <tr><td><strong>결제→입금</strong></td><td><strong>약 11일</strong> (모델)</td><td><strong>약 2일</strong> (모델) · 네이버페이 안내 “약 3일”</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>같은 주문이 <strong>빠른정산이면 9일 먼저</strong> 입금됩니다. 이 9일이 이 글의 기준값입니다. 9일을 얼마짜리로 보느냐(조달금리)에 따라 빠른정산의 가치가 282만 원(n월 매출 1,000만)에서 2,820만 원(월 매출 1억)까지 달라지는데, 7장에서 계산합니다.</p>
+
+          <h3>2-2. 자동 구매확정 기준 (스마트스토어)</h3>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>상황</th><th>자동 구매확정일</th><th>메모</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>배송추적이 되는 택배·등기·소포</strong></td><td><strong>배송완료일부터 8일째</strong></td><td>주말·공휴일 포함해 셈. 배송완료 후 7일 경과와 같음</td></tr>
+                <tr><td>퀵서비스·방문수령·직접전달·화물 등 추적 불가</td><td>발송처리일부터 <strong>28일째</strong> (출고지가 해외 주소면 45일째)</td><td>예약구매도 45일째 기준. 배송추적이 안 되면 리드타임이 크게 늘어남</td></tr>
+                <tr><td>고객이 구매확정 연장</td><td>예정일부터 <strong>10일 뒤</strong></td><td>1회 10일, 최대 3회(총 30일, 재교환 중 4회). 연장 사유는 [판매관리 &gt; 배송현황 관리]에서 확인</td></tr>
+                <tr><td>판매자가 구매확정 요청</td><td>요청 후 <strong>5일째</strong></td><td>발송처리일부터 8일 지난 배송중·배송완료 주문에만 가능. 보류 사유 없을 때</td></tr>
+                <tr><td>허위 송장 의심·배송추적 문제·구매자 신고</td><td><strong>무기한 연장 가능</strong></td><td>정산이 멈출 수 있으므로 송장·배송추적을 청결하게 유지</td></tr>
+                <tr><td>쿠팡 (참고)</td><td>배송완료 후 <strong>7일</strong></td><td>스마트스토어보다 하루 짧음. 교환 진행 시 지연 가능</td></tr>
+                <tr><td>G마켓·옥션 (참고)</td><td>배송완료 후 <strong>8일</strong></td><td>취소·반품 진행 중인 건은 자동 구매결정되지 않음</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="callout">
+            <strong>정산 시계는 “구매확정일”에서 출발합니다</strong> — 쿠팡·스마트스토어·G마켓 모두 그렇습니다. 12월 28일에 팔고 1월 3일에 배송이 끝난 주문은 <strong>12월 매출이 아니라 1월 매출</strong>(구매확정월 기준)입니다. 월별 부가세·매출 집계를 맞출 때는 결제일·정산 입금일이 아니라 <strong>구매확정일</strong>을 기준으로 봐야 합니다. 스마트스토어는 항목별 정산 내역에 ‘세금신고기준일(구매확정·반품완료·교환완료일)’이 따로 표시됩니다.
+          </div>
+        </section>
+
+        <!-- ============ 3. 네이버 스마트스토어 정산 ============ -->
+        <section class="prose-section" id="naver">
+          <h2>3. 네이버 스마트스토어 정산 해부 — 일반정산·빠른정산</h2>
+
+          <h3>3-1. 일반정산 — 구매확정 다음 영업일, 100%</h3>
+          <p>일반정산은 <strong>주문이 종료된 날(구매확정·반품완료·교환완료)로부터 1영업일째</strong>에 정산됩니다. 목요일에 구매확정되면 금요일, 금요일에 확정되면 다음 주 월요일에 들어옵니다. 고객의 결제수단(카드·네이버페이·계좌이체 등)과 상관없이 같은 기준입니다. 판매자 계좌로 입금될 때 통장 입금자명은 ‘스마트스토어정산’, Npay 비즈월렛으로 받으면 ‘스마트스토어비즈월렛’으로 찍힙니다.</p>
+          <ul>
+            <li><strong>정산 단위</strong>: 상품주문번호 단위. 장바구니에 여러 상품을 담은 주문은 <strong>전체 주문이 종료돼야</strong> 배송비가 정산됩니다.</li>
+            <li><strong>조회</strong>: [정산관리 &gt; 정산 내역(일별/건별)]에서 상품값은 ‘상품주문’, 배송비는 ‘배송비’로 나뉘어 보입니다. 아직 확정되지 않은 금액은 ‘정산 미확정건’에서 봅니다.</li>
+            <li><strong>보류</strong>: 지급보류·정산중지 사유(AML 미이행, 분쟁 등)가 있으면 예정일보다 늦어질 수 있습니다.</li>
+          </ul>
+
+          <h3>3-2. 빠른정산 — 집화 다음 영업일, 정산예정금액 100%, 무료</h3>
+          <p>빠른정산은 <strong>집화처리(또는 CJ 직배송은 배송시작) 다음 영업일</strong>에 <strong>정산예정금액의 100%</strong>를 먼저 지급하는 서비스입니다. 정산예정금액은 상품 결제금액과 배송비에서 Npay 수수료·네이버쇼핑 판매수수료·혜택 등을 반영한 금액입니다. 서비스 자체는 <strong>무료</strong>이고, 빠른정산을 써도 Npay 수수료와 네이버쇼핑 판매수수료는 기존과 똑같이 부과됩니다.</p>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>구분</th><th>일반정산</th><th>빠른정산</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>기산점</strong></td><td>구매확정·반품완료·교환완료</td><td>집화처리(없으면 배송시작일)</td></tr>
+                <tr><td><strong>지급 시점</strong></td><td>기산일 +1영업일</td><td>기산일 +1영업일</td></tr>
+                <tr><td><strong>먼저 오는 돈</strong></td><td>정산 대상 금액 전액</td><td>상품 결제금액과 배송비의 <strong>정산예정금액 100%</strong></td></tr>
+                <tr><td><strong>나중에 오는 돈</strong></td><td>없음</td><td>리뷰적립·기타비용·공제·환급 등 → 구매확정 +1영업일 일반정산</td></tr>
+                <tr><td><strong>비용</strong></td><td>없음</td><td><strong>없음(무료)</strong>, 별도 수수료 없음</td></tr>
+                <tr><td><strong>신용도·한도</strong></td><td>—</td><td>신용도 영향 없음, 일별 정산 한도 없음</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p><strong>네이버 공식 예시</strong>로 보면 이렇습니다. 상품 10,000원 + 배송비 100원, Npay 수수료 303원인 주문이 <strong>목요일에 집화</strong>되면 <strong>금요일에 9,797원</strong>이 빠른정산으로 들어오고, <strong>일요일에 구매확정</strong>되면 <strong>월요일</strong>에 리뷰적립 같은 나머지 금액이 일반정산으로 정리됩니다. 즉 “100%”는 수수료를 떼지 않는다는 뜻이 아니라 <strong>수수료를 반영한 정산예정금액을 미리 전부 준다</strong>는 뜻입니다.</p>
+          <p>“집화일”은 택배사 조회 화면의 집화일이 아니라 <strong>굿스플로·스윗트래커 같은 택배사 연동업체가 최초로 전송한 집화 정보를 스마트스토어가 인식한 날</strong>입니다. 택배사 화면에는 집화가 찍혔는데 스마트스토어에 정보가 들어오지 않으면 그 주문은 일반정산으로 넘어갑니다. 배송비는 같은 주문번호 안에 빠른정산 대상 상품주문이 하나라도 있으면 그중 <strong>가장 먼저 집화된 상품주문</strong> 기준으로 정산됩니다. 정산금을 Npay 비즈월렛으로 받는 계정도 빠른정산을 그대로 쓸 수 있습니다.</p>
+
+          <h3>3-3. 신청·유지 조건 — 숫자와 계산법</h3>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>구분</th><th>신청 조건</th><th>유지 조건</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>사업자</strong></td><td>스마트스토어센터 가입 <strong>3개월 이상</strong>(가입 승인일 기준) 국내사업자</td><td>동일</td></tr>
+                <tr><td><strong>판매자 상태</strong></td><td>정상 판매자, 판매 페널티 점수 일정 수준 이하</td><td>동일</td></tr>
+                <tr><td><strong>거래건수</strong></td><td>최근 3개월 <strong>연속</strong> 월 거래건수 <strong>20건 이상</strong></td><td>직전 3개월 거래건수 <strong>합계 10건 이상</strong></td></tr>
+                <tr><td><strong>반품률</strong></td><td><strong>20% 미만</strong></td><td><strong>20% 미만</strong></td></tr>
+                <tr><td><strong>내부 기준</strong></td><td>FDS 기반 내부 심사, 승인불가 사유 없음</td><td>매일 산정, 승인불가 사유 없음</td></tr>
+                <tr><td><strong>신청 방법</strong></td><td colspan="2">[정산관리 &gt; 빠른정산] ‘신청관리’에서 <strong>매월 2일~말일</strong>, PC(또는 PC 버전)만. <strong>계정 단위</strong>(스토어마다 별도), 대표자 개인 명의 휴대폰 본인 인증(공동 대표 1인, 법인 명의 휴대폰 불가). 양도양수·대표자 변경 승인 이력이 최근 3개월 내면 신청 불가</td></tr>
+                <tr><td><strong>적용 시점</strong></td><td colspan="2">신청 완료일 <strong>다음 날</strong> 집화·배송시작된 주문부터. 일부 주문만 빼거나 넣을 수 없음. 신청 상태 변경은 한 달 최대 2회</td></tr>
+                <tr><td><strong>중단·재개</strong></td><td colspan="2">거래건수·반품률은 매월 1일, 내부 기준은 매일 산정 → 미달 시 자동 중단. 중단 후 별도 신청 없이 <strong>매월 1일 자동 재심사</strong>에서 조건을 채우면 자동 재적용(담당자 메일 안내)</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p><strong>거래건수</strong>는 주문번호 기준으로 “최근 3개월 이내 주문발생건 가운데 당월에 구매확정된 건수(교환완료 제외)에서 구매확정 후 취소 건을 뺀 값”입니다. <strong>반품률</strong>은 상품주문번호 기준으로 “당월 구매확정 건수 대비 당월 반품완료건 + 구매확정 후 취소 건”의 비율이고, <strong>귀책사유를 묻지 않습니다</strong>. 하자 반품도, 단순 변심 반품도 똑같이 잡힙니다. 그래서 의류·신발처럼 교환·반품이 잦은 카테고리는 반품률 관리가 빠른정산 자격 유지의 핵심입니다.</p>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>월 구매확정 건수</th><th>반품률 20%가 되는 반품 건수</th><th>20% 미만을 지키려면</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>50건</td><td>10건</td><td><strong>9건 이하</strong></td></tr>
+                <tr><td>100건</td><td>20건</td><td><strong>19건 이하</strong></td></tr>
+                <tr><td>150건</td><td>30건</td><td><strong>29건 이하</strong></td></tr>
+                <tr><td>300건</td><td>60건</td><td><strong>59건 이하</strong></td></tr>
+                <tr><td>600건</td><td>120건</td><td><strong>119건 이하</strong></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>스마트스토어 고객센터는 반품률 산정 방식에 대해 “상세 안내가 어려운 점 양해 부탁드린다”고 밝히고 있으므로, 위 표는 공개된 정의에 따른 참고 수치입니다. 단순 반품률만 낮추려고 반품을 거부·지연하면 페널티 점수와 정상 판매자 요건이 흔들리므로, 애초에 사이즈·상품 정보를 정확히 적고 상세페이지에 실측을 넣는 편이 낫습니다.</p>
+
+          <h3>3-4. 빠른정산이 적용되지 않는 주문</h3>
+          <ul>
+            <li><strong>예약구매</strong> 상품, 그리고 예약구매가 아니어도 상품명·옵션명·상세설명에 ‘예약발송’이라고 적은 주문</li>
+            <li><strong>해외배송·e쿠폰</strong> 주문</li>
+            <li><strong>배송추적이 되지 않는 주문</strong>(퀵·방문수령·직접전달·화물 등) — 일반정산(발송처리일 28일째 자동확정)으로 갑니다</li>
+            <li><strong>집화 정보가 스마트스토어에 인식되지 않은 주문</strong> — 택배사 화면과 달라도 스마트스토어 기준 집화값이 없으면 일반정산</li>
+            <li>부정거래·비정상 거래로 판단된 일부 주문 — ‘빠른정산 회수’로 공제되고 일반정산으로 넘어감</li>
+          </ul>
+          <p>빠른정산으로 먼저 받은 뒤에도 클레임(교환·반품)이 생기면 ‘빠른정산 회수’로 나중에 공제됩니다. 빠른정산을 쓴다고 반품·취소 위험이 없어지는 것은 아니므로, 반품률이 높은 상품은 빠른정산으로 받은 돈을 그대로 사입에 다시 넣기보다 <strong>환불·회수 몫을 따로 남겨 두는 것</strong>이 안전합니다.</p>
+        </section>
+
+        <!-- ============ 4. 마켓별 정산 주기 ============ -->
+        <section class="prose-section" id="markets">
+          <h2>4. 다른 마켓 정산 주기 비교 — 쿠팡·11번가·G마켓</h2>
+          <p>스마트스토어만 팔면 이 글의 앞 절만으로 충분합니다. 그런데 쿠팡·11번가·G마켓을 같이 쓰면 <strong>정산 리드타임이 2일에서 50일까지 벌어지고</strong> 운전자금은 가장 느린 채널을 기준으로 잡아야 합니다. 아래 표는 각 마켓의 공식 안내를 <strong>결제→입금 리드타임(모델)</strong>으로 환산해 같은 줄에 세운 것입니다. 모델은 2장과 같이 결제 D0, 발송 D+1, 배송완료 D+3, 자동 구매확정은 배송완료 후 7일(쿠팡)·8일(스마트스토어·G마켓)을 가정했습니다.</p>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>마켓·정산 방식</th><th>기산점</th><th>공식 지급 시점</th><th>자동 구매확정</th><th>결제→입금 (모델)</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>스마트스토어 빠른정산</strong></td><td>집화·배송시작</td><td>+1영업일, 정산예정금액 100%</td><td>—</td><td><strong>약 2일</strong></td></tr>
+                <tr><td><strong>스마트스토어 일반정산</strong></td><td>구매확정·반품·교환완료</td><td>+1영업일, 100%</td><td>배송완료 8일째</td><td><strong>약 11일</strong></td></tr>
+                <tr><td><strong>G마켓·옥션</strong></td><td>구매결정</td><td>+1영업일, 100% (옥션 판매예치금은 즉시)</td><td>배송완료 8일</td><td><strong>약 11일</strong></td></tr>
+                <tr><td><strong>11번가</strong></td><td>구매확정</td><td>+2영업일 이내, 100% (토요일·법정공휴일 제외)</td><td>자동확정 규정 별도</td><td><strong>약 13일</strong></td></tr>
+                <tr><td><strong>쿠팡 주정산</strong>(판매자배송)</td><td>구매확정</td><td>월~일 확정분 <strong>70%</strong> = 주 마감 +15영업일<br><strong>30%</strong> = 그 달 말일 기준 익익월 첫 영업일</td><td>배송완료 7일</td><td>70% 약 35일 · 30% 약 57일<br><strong>가중 약 41일</strong></td></tr>
+                <tr><td><strong>쿠팡 월정산</strong>(판매자배송)</td><td>구매확정</td><td>말일 +15영업일, 100%</td><td>배송완료 7일</td><td><strong>약 46일</strong></td></tr>
+                <tr><td><strong>쿠팡 로켓그로스 월정산</strong></td><td>구매확정</td><td>말일 +20영업일, 100% (주정산은 70%·20영업일 + 30% 익익월 첫 영업일)</td><td>배송완료 7일</td><td><strong>약 53일</strong></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>표의 가중 평균은 이렇게 나옵니다. 쿠팡 주정산 70%는 구매확정일에서 주 마감(일요일)까지 평균 3.5일 + 영업일 15일(달력 약 21일) = 약 24.5일 뒤, 30%는 그 달 말일(평균 15일)까지 + 30일 + 익익월 첫 영업일 = 약 47일 뒤입니다. <strong>0.7×24.5 + 0.3×47 = 약 31.3일</strong>에 결제→구매확정 10일을 더하면 약 41일입니다. 월정산 100%는 평균 15일 + 21일 + 10일 = 46일, 로켓그로스는 20영업일(약 28일)이라 53일입니다.</p>
+          <div class="callout">
+            <strong>쿠팡 주정산 30%의 ‘익익월 첫 영업일’이 운전자금을 먹습니다</strong> — 예를 들어 2026년 12월 1일~6일에 구매확정된 주문은 70%가 <strong>2026-12-28(월)</strong>(12월 25일 크리스마스 제외, 15영업일째)에, 나머지 30%는 12월 말일 기준 익익월 첫 영업일인 <strong>2027-02-01(월)</strong>에 들어옵니다. 12월 초에 팔린 상품의 30%가 결제일로부터 두 달 가까이 묶이는 구조입니다. 쿠팡 주정산은 “70%를 빨리 받는 대신 30%를 오래 묶는” 방식이라, 매출이 커질수록 묶이는 30%의 절대액이 커집니다.
+          </div>
+
+          <h3>4-1. 2026년에 달라진 점과 달라지지 않은 점</h3>
+          <p>2026년 9월 17일 국회 본회의를 통과한 <strong>대규모유통업법 개정안</strong>은 대금 지급기한을 절반 수준으로 줄였습니다. 직매입 60일→35일, 특약매입·위수탁·임대을 40일→20일이고, 공포 후 1년이 지난 날부터 시행됩니다. 다만 공정위 보도자료와 국세신문 보도에 따르면 <strong>네이버쇼핑·11번가·지마켓 같은 중개거래 방식 온라인 쇼핑몰은 이 법의 적용 대상이 아닙니다</strong>. 오픈마켓에 입점해 직접 판매하는 셀러의 정산 기한은 이번 개정으로 바뀌지 않았습니다. 공정위가 2024년 10월에 내놓은 “온라인 중개 플랫폼 구매확정 후 20일 이내 정산·판매대금 50% 이상 별도관리” 방안은 2026년 11월 기준으로 아직 입법 논의 중입니다. PG 정산자금 외부관리를 의무화한 전자금융거래법 개정안은 2025년 11월 27일 국회를 통과했습니다.</p>
+          <p>정리하면, <strong>2027년에도 오픈마켓 정산 주기는 지금 구조(스마트스토어 구매확정+1영업일, 쿠팡 주·월정산, 11번가 +2영업일, G마켓 +1영업일)가 기준</strong>입니다. 플랫폼이 정산 주기를 바꾸면 사전 공지가 나오므로, 각 판매자센터 공지와 정산 캘린더를 분기마다 한 번씩 확인하세요.</p>
+        </section>
+
+        <!-- ============ 5. 금융비용 비교 ============ -->
+        <section class="prose-section" id="fees">
+          <h2>5. 빠른정산·선정산 금융비용 비교 — 연 환산 금리</h2>
+          <p>정산을 앞당기는 수단은 크게 다섯 갈래입니다. ① 플랫폼이 공짜로 해 주는 <strong>빠른정산</strong>(스마트스토어), ② 은행 팩토링 기반 <strong>플랫폼 빠른정산</strong>(쿠팡 셀러월렛), ③ <strong>은행 셀러론</strong>(KB셀러론), ④ <strong>핀테크 선정산</strong>(올라·바이나우·데일리페이 등), ⑤ <strong>일반 대출</strong>(정책자금·신용대출·마이너스통장). 같은 “정산 먼저 받기”라도 비용은 <strong>0%에서 연 18%대</strong>까지 벌어집니다. 비교의 기준은 <strong>연 환산 금리(단리)</strong>로 통일합니다.</p>
+
+          <h3>5-1. 수단별 조건 비교</h3>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>수단</th><th>성격</th><th>선지급 비율</th><th>요율</th><th>연 환산(단리)</th><th>신용 영향</th><th>비고</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>스마트스토어 빠른정산</strong></td><td>플랫폼 무료 서비스</td><td>정산예정금액 100%</td><td><strong>0원</strong></td><td><strong>0%</strong></td><td>없음</td><td>가입 3개월·월 20건·반품률 20% 미만·내부 심사. 로켓그로스 아님</td></tr>
+                <tr><td><strong>쿠팡 셀러월렛 빠른정산</strong></td><td>하나은행 팩토링(채권 매입)</td><td>90% (10%는 기존 정산일)</td><td>30일 약 <strong>0.3%</strong> (일 0.01%)</td><td>단리 <strong>3.65%</strong> · 공시 최저 <strong>3.698%</strong></td><td>없음(안내)</td><td>FTP 변동(2025-08-20 기준). 체크카드 사용 시 수수료 0원. 개인사업자 일부, 로켓그로스·여행·티켓 제외</td></tr>
+                <tr><td><strong>KB셀러론</strong></td><td>은행 대출(정산금 자동 상환)</td><td>마켓별 70~95% (쿠팡 90%)</td><td>연 <strong>4.35%</strong> · 자동선정산 <strong>3.85%</strong></td><td>4.35% / 3.85%</td><td>대출 → 신용·한도 영향 가능</td><td>2026-04-07 기준. 개인 5억·법인 20억 한도, 중도상환 0원, 로켓그로스·로켓배송 제외. 거래 3개월 이상·반품률 10~30%</td></tr>
+                <tr><td><strong>쿠팡 판매자 성장대출</strong></td><td>대출</td><td>한도 내</td><td>연 <strong>8.9~18.9%</strong></td><td>8.9~18.9%</td><td>신용등급 미반영(쿠팡 안내)</td><td>보도 기준·평균 약 14%. 최근 6개월 월평균 매출 50만 원 이상</td></tr>
+                <tr><td><strong>올라</strong></td><td>핀테크(정산채권 매입)</td><td>상품별</td><td>쇼핑몰별 <strong>0.4~2.0%</strong>(부가세 별도)</td><td>대략 연 10~15%대(기간 반영 요율)</td><td>없음(대출 아님)</td><td>빠른납부 리워드 일 0.05%. 설립 24개월 내·온라인 쇼핑몰은 월 100만 원까지 수수료 0원(초기성장지원제도)</td></tr>
+                <tr><td><strong>바이나우</strong></td><td>핀테크</td><td>매일정산 90% / 베이직 100%+α</td><td>매일정산 연 <strong>13%</strong>(일 0.0356%) · 베이직 건당 2.9% (부가세 별도)</td><td>13%</td><td>신용조회 없음</td><td>패션 플랫폼 11곳 중심. 2026-12 기준 공개</td></tr>
+                <tr><td><strong>데일리페이</strong></td><td>핀테크</td><td>상품별</td><td>에이블리 2.4% · 지그재그·W컨셉·무신사·29CM 2% (부가세 면세)</td><td>정산주기에 따라 상이</td><td>상품별</td><td>첫 지급까지 2~4영업일(2026-05-20 요율 공개 기준)</td></tr>
+                <tr><td><strong>일반 핀테크 선정산</strong></td><td>팩토링</td><td>80~90%</td><td>일 <strong>0.04~0.05%</strong></td><td>단리 <strong>14.6~18.25%</strong></td><td>계약별</td><td>부가세 별도 여부·채권매입/대출 구조 확인 필요</td></tr>
+                <tr><td><strong>정책자금</strong>(일반경영안정)</td><td>정책금융 대리대출</td><td>—</td><td>연 <strong>4.72%</strong> + 보증료 0.5~2.0%</td><td>5.22~6.72%</td><td>보증·대출</td><td>3일차 가이드. 연 7,000만 원, 심사 2~3개월</td></tr>
+                <tr><td><strong>인터넷은행 사업자 신용대출</strong></td><td>대출</td><td>—</td><td>평균 <strong>5.94~7.54%</strong> (2026-12-02)</td><td>동일</td><td>대출</td><td>카카오 5.94%·토스 6.60%·KB 사업자든든 7.54%. 최대 1억 원</td></tr>
+                <tr><td><strong>개인사업자대출 평균</strong></td><td>대출</td><td>—</td><td><strong>5.43%</strong> (2026-11 공시 중앙값)</td><td>동일</td><td>대출</td><td>금감원 전월 취급 평균금리 공시</td></tr>
+                <tr><td><strong>저축은행 신용대출</strong></td><td>대출</td><td>—</td><td><strong>14.82~16.89%</strong> (2026-09 공시)</td><td>동일</td><td>대출</td><td>3일차 가이드</td></tr>
+                <tr><td><strong>카드론</strong></td><td>대출</td><td>—</td><td>평균 <strong>14.20~14.47%</strong> (2026-10)</td><td>동일</td><td>대출</td><td>현금서비스 평균 18.49%</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>5-2. 일 수수료율을 연 환산 금리로 바꾸는 법</h3>
+          <p>선정산 수수료는 “일 0.04%”처럼 작게 보이지만, <strong>단리 환산</strong>은 ‘일 수수료율 × 365’입니다. 여기에 실제로 손에 쥔 돈(선지급액 − 수수료)을 기준으로 나누면 <strong>실수령 기준 환산 금리</strong>가 조금 더 높아집니다. 예를 들어 수수료율 0.8%로 30일을 앞당기면 단리로는 9.73%지만, 실수령액 99.2%를 기준으로 하면 9.81%입니다. 기간이 짧을수록 수수료율이 낮아도 환산 금리는 높아집니다(0.3%·7일 → 15.69%).</p>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>일 수수료율</th><th>연 환산(단리, ×365)</th><th>30일 사용 비용률</th><th>실수령 기준 연 환산(30일)</th><th>1,000만 원 30일 비용</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>일 0.03%</td><td><strong>10.95%</strong></td><td>0.90%</td><td>11.05%</td><td>90,000원</td></tr>
+                <tr><td>일 0.04%</td><td><strong>14.60%</strong></td><td>1.20%</td><td>14.78%</td><td>120,000원</td></tr>
+                <tr><td>일 0.045%</td><td><strong>16.425%</strong></td><td>1.35%</td><td>16.65%</td><td>135,000원</td></tr>
+                <tr><td>일 0.05%</td><td><strong>18.25%</strong></td><td>1.50%</td><td>18.53%</td><td>150,000원</td></tr>
+                <tr><td>일 0.06%</td><td><strong>21.90%</strong></td><td>1.80%</td><td>22.30%</td><td>180,000원</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>쿠팡 셀러월렛의 “30일 0.3%”는 일 0.01%이므로 단순 단리로는 <strong>3.65%/년</strong>입니다. 쿠팡은 “연 환산 시 최저 3.698%”(기준금리 FTP 3.08% + 가산 0.618%, 2025-08-20 기준)라고 안내하는데, 이는 실제 일수 기준과 변동 기준금리를 반영한 값이라 단순 단리보다 조금 높습니다. 어느 쪽이든 <strong>KB셀러론 4.35%보다 낮고, 핀테크 선정산 14.6~18.25%의 4분의 1</strong> 수준입니다.</p>
+
+          <h3>5-3. 1,000만 원을 며칠 쓰느냐로 본 비용 차이</h3>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>사용일수</th><th>스마트스토어 빠른정산</th><th>셀러월렛 (일 0.01%)</th><th>KB셀러론 4.35% (자동 3.85%)</th><th>정책자금 5.72% (보증 1% 포함)</th><th>인터넷은행 6.60%</th><th>핀테크 선정산 (일 0.045%)</th><th>카드론 14.2%</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>5일</strong></td><td>0원</td><td>5,000원</td><td>5,959원 (5,274원)</td><td>7,836원</td><td>9,041원</td><td>22,500원</td><td>19,452원</td></tr>
+                <tr><td><strong>9일</strong></td><td>0원</td><td>9,000원</td><td>10,726원 (9,493원)</td><td>14,104원</td><td>16,274원</td><td>40,500원</td><td>35,014원</td></tr>
+                <tr><td><strong>15일</strong></td><td>0원</td><td>15,000원</td><td>17,877원 (15,822원)</td><td>23,507원</td><td>27,123원</td><td>67,500원</td><td>58,356원</td></tr>
+                <tr><td><strong>30일</strong></td><td>0원</td><td>30,000원</td><td>35,753원 (31,644원)</td><td>47,014원</td><td>54,247원</td><td>135,000원</td><td>116,712원</td></tr>
+                <tr><td><strong>45일</strong></td><td>0원</td><td>45,000원</td><td>53,630원 (47,466원)</td><td>70,521원</td><td>81,370원</td><td>202,500원</td><td>175,068원</td></tr>
+                <tr><td><strong>53일</strong></td><td>0원</td><td>53,000원</td><td>63,164원 (55,904원)</td><td>83,058원</td><td>95,836원</td><td>238,500원</td><td>206,192원</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>같은 1,000만 원·9일을 쓰는데 <strong>빠른정산은 0원, 셀러월렛 9,000원, KB셀러론 10,726원, 핀테크 선정산 40,500원</strong>입니다. 선정산 비용은 KB셀러론의 <strong>3.8배</strong>, 셀러월렛의 <strong>4.5배</strong>입니다. 다만 이 표는 “대출이 이미 있다”는 전제이고, 대출은 한도·심사·신용 영향, 인지세(약정 5,000만 원 초과~1억 원 35,000원, 1억~10억 원 75,000원)가 따릅니다. 반대로 선정산은 <strong>이미 발생한 매출채권을 담보</strong>로 하므로 신용 심사·인지세 없이 5분 안에 신청되는 경우가 많습니다. “비싸지만 자격과 절차가 없다”는 점이 선정산의 존재 이유입니다.</p>
+          <div class="callout warn">
+            <strong>선정산 요율은 “부가세 별도”를 확인하세요</strong> — 올라의 공개 계산식은 ‘신청금액 × 쇼핑몰 수수료율 × 1.1(VAT)’이고 바이나우도 부가세 별도로 안내합니다. 반면 데일리페이는 부가세 면세로 안내합니다. 계약 구조가 금융(면세)이면 계산서·거래내역만 오고, 서비스 이용료(과세)로 세금계산서를 받으면 일반과세자는 매입세액 공제가 됩니다. 같은 “1%”라도 부가세 포함 여부에서 10% 차이가 나니 견적·약관에서 확인해야 합니다(11장).
+          </div>
+        </section>
+
+        <!-- ============ 6. CCC ============ -->
+        <section class="prose-section" id="ccc">
+          <h2>6. 현금전환주기(CCC)와 자금회전율 공식</h2>
+          <p>정산 리드타임은 현금전환주기(CCC, Cash Conversion Cycle)의 한 조각입니다. CCC는 <strong>사입한 돈이 상품이 되고, 팔리고, 배송되고, 정산되어 돌아오기까지</strong> 며칠이 걸리는지를 나타냅니다. 이 숫자가 작을수록 같은 자본으로 더 많이 회전합니다.</p>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>지표</th><th>계산식</th><th>이 글에서의 처리</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>재고회전일수</strong></td><td>평균 재고자산 ÷ 일평균 매입원가</td><td>6장 표와 9장 사례의 가정으로 30일·45일</td></tr>
+                <tr><td><strong>정산채권 회수일수</strong></td><td>평균 정산채권 ÷ 일평균 매출(정산예정액)</td><td>결제→입금 리드타임(2일·11일·41일·53일)</td></tr>
+                <tr><td><strong>매입채무 회전일수</strong></td><td>평균 매입채무 ÷ 일평균 매입원가</td><td>매입 유예일(현금 0일·카드 30일·카드 45일)</td></tr>
+                <tr><td><strong>현금전환주기(CCC)</strong></td><td colspan="2"><strong>CCC = 재고회전일수 + 정산 리드타임 − 매입 유예일</strong></td></tr>
+                <tr><td><strong>자금회전율(회/년)</strong></td><td colspan="2"><strong>365 ÷ CCC</strong> (CCC가 0 이하면 운전자금이 아니라 여유자금이 생김)</td></tr>
+                <tr><td><strong>필요 운전자금</strong></td><td colspan="2"><strong>재고자산 + 정산채권 − 매입채무</strong><br>간이식: 일평균 매입원가 × CCC</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>6-1. 재고 30일·45일 × 정산 리드타임 × 매입 유예 조합</h3>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>재고일수</th><th>정산 방식(리드타임)</th><th>매입 유예</th><th>CCC</th><th>자금회전율(회/년)</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>30일</td><td>스마트스토어 일반정산 (11일)</td><td>현금 0일</td><td><strong>41일</strong></td><td>8.9회</td></tr>
+                <tr><td>30일</td><td>스마트스토어 일반정산 (11일)</td><td>카드 30일</td><td><strong>11일</strong></td><td>33.2회</td></tr>
+                <tr><td>30일</td><td>스마트스토어 일반정산 (11일)</td><td>카드 45일</td><td><strong>−4일</strong></td><td>여유자금</td></tr>
+                <tr><td>30일</td><td>스마트스토어 빠른정산 (2일)</td><td>현금 0일</td><td><strong>32일</strong></td><td>11.4회</td></tr>
+                <tr><td>30일</td><td>스마트스토어 빠른정산 (2일)</td><td>카드 30일</td><td><strong>2일</strong></td><td>182.5회</td></tr>
+                <tr><td>30일</td><td>스마트스토어 빠른정산 (2일)</td><td>카드 45일</td><td><strong>−13일</strong></td><td>여유자금</td></tr>
+                <tr><td>30일</td><td>쿠팡 주정산 (가중 41일)</td><td>카드 30일</td><td><strong>41일</strong></td><td>8.9회</td></tr>
+                <tr><td>30일</td><td>로켓그로스 월정산 (53일)</td><td>카드 45일</td><td><strong>38일</strong></td><td>9.6회</td></tr>
+                <tr><td>45일</td><td>스마트스토어 일반정산 (11일)</td><td>현금 0일</td><td><strong>56일</strong></td><td>6.5회</td></tr>
+                <tr><td>45일</td><td>쿠팡 주정산 (가중 41일)</td><td>현금 0일</td><td><strong>86일</strong></td><td>4.2회</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>이 표에서 가장 중요한 줄은 <strong>“재고 30일 + 빠른정산 + 카드 30일 = CCC 2일”</strong>과 <strong>“재고 30일 + 일반정산 + 현금 사입 = CCC 41일”</strong>의 차이입니다. 같은 사업이라도 정산 방식과 매입 결제 수단만 바꿔서 자금회전율이 <strong>8.9회에서 182.5회</strong>로 달라집니다. 물론 카드 결제는 매입처가 받아야 하고, 카드 결제 시 할인·현금가 협상력이 달라질 수 있으므로 4일차 가이드(<a href="business-card-vs-cash-sourcing-tax.html">사업자 신용카드 사입 vs 현금결제</a>)의 현금 할인 손익분기와 함께 봐야 합니다.</p>
+
+          <h3>6-2. 월 매출 3,000만 원 기준 운전자금 계산 예시</h3>
+          <p>월 매출 3,000만 원(일 매출 100만 원), 매입원가율 60%(일 매입원가 60만 원), 재고 30일, 마켓 수수료 6%(정산예정 94%)를 가정합니다.</p>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>구성</th><th>현금 사입 + 일반정산</th><th>카드 30일 + 일반정산</th><th>카드 30일 + 빠른정산</th><th>카드 45일 + 빠른정산</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>재고자산 (60만 원 × 30일)</td><td>1,800만 원</td><td>1,800만 원</td><td>1,800만 원</td><td>1,800만 원</td></tr>
+                <tr><td>정산채권 (100만 원 × 94% × 리드타임)</td><td>1,034만 원 (11일)</td><td>1,034만 원 (11일)</td><td>188만 원 (2일)</td><td>188만 원 (2일)</td></tr>
+                <tr><td>매입채무 (60만 원 × 유예일)</td><td>0원</td><td>−1,800만 원</td><td>−1,800만 원</td><td>−2,700만 원</td></tr>
+                <tr><td><strong>필요 운전자금</strong></td><td><strong>2,834만 원</strong></td><td><strong>1,034만 원</strong></td><td><strong>188만 원</strong></td><td><strong>−712만 원(여유자금)</strong></td></tr>
+                <tr><td>CCC</td><td>41일</td><td>11일</td><td>2일</td><td>−13일</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>현금 사입으로 일반정산만 받으면 월 매출의 <strong>약 0.94개월분(2,834만 원)</strong>을 운전자금으로 깔아야 합니다. 카드 30일 유예만으로도 1,800만 원이 빠지고, 여기에 빠른정산을 켜면 <strong>188만 원</strong>까지 줄어듭니다. 빠른정산이 “수수료 0원 서비스”가 아니라 <strong>월 매출 3,000만 원 셀러에게 1,800만 원~2,600만 원의 운전자금을 공짜로 만들어 주는 장치</strong>라는 뜻입니다.</p>
+        </section>
+
+        <!-- ============ 7. 시뮬레이션 ============ -->
+        <section class="prose-section" id="simulation">
+          <h2>7. 월 매출별 추가 운전자금과 9일 단축의 가치</h2>
+
+          <h3>7-1. 정산 리드타임별 묶이는 정산채권 (월 매출별)</h3>
+          <p>정산예정금액을 매출의 94%(수수료 6%)로 가정하고, 일 매출(=월 매출÷30) × 94% × 리드타임으로 계산했습니다. 단위는 만 원입니다.</p>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>정산 리드타임</th><th>월 매출 1,000만 원</th><th>월 매출 3,000만 원</th><th>월 매출 5,000만 원</th><th>월 매출 10,000만 원</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>스마트스토어 빠른정산 (2일)</strong></td><td>63만</td><td>188만</td><td>313만</td><td>627만</td></tr>
+                <tr><td><strong>스마트스토어 일반정산 (11일)</strong></td><td>345만</td><td>1,034만</td><td>1,723만</td><td>3,447만</td></tr>
+                <tr><td><strong>11번가 (13일)</strong></td><td>407만</td><td>1,222만</td><td>2,037만</td><td>4,073만</td></tr>
+                <tr><td><strong>쿠팡 주정산 (가중 41일)</strong></td><td>1,285만</td><td>3,854만</td><td>6,423만</td><td>12,847만</td></tr>
+                <tr><td><strong>쿠팡 월정산 (46일)</strong></td><td>1,441만</td><td>4,324만</td><td>7,207만</td><td>14,413만</td></tr>
+                <tr><td><strong>로켓그로스 월정산 (53일)</strong></td><td>1,661만</td><td>4,982만</td><td>8,303만</td><td>16,607만</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>월 매출 3,000만 원 셀러가 스마트스토어에서 일반정산을 받으면 평균 <strong>1,034만 원</strong>이 정산 대기로 묶입니다. 같은 매출을 쿠팡 로켓그로스에서 냈다면 <strong>4,982만 원</strong>이 묶입니다. 매출이 같아도 채널 구성에 따라 필요한 운전자금이 <strong>4.8배</strong> 차이 납니다.</p>
+
+          <h3>7-2. 빠른정산으로 9일 단축했을 때의 가치</h3>
+          <p>빠른정산(2일)과 일반정산(11일)의 차이 9일이 만들어내는 여유자금과, 그 돈을 다른 조달 수단으로 메웠을 때의 연간 비용입니다. 조달금리는 ① 개인사업자대출 전월 평균 5.43%, ② 핀테크 선정산 일 0.045%(연 16.425%), ③ 일 0.05%(연 18.25%)를 적용했습니다.</p>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>월 매출</th><th>9일 단축으로 줄어드는 정산채권</th><th>연 5.43% 기준 절감액</th><th>연 16.425% 기준 절감액</th><th>연 18.25% 기준 절감액</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>1,000만 원</td><td><strong>282만 원</strong></td><td>15.3만 원</td><td>46.3만 원</td><td>51.5만 원</td></tr>
+                <tr><td>3,000만 원</td><td><strong>846만 원</strong></td><td>45.9만 원</td><td>139.0만 원</td><td>154.4만 원</td></tr>
+                <tr><td>5,000만 원</td><td><strong>1,410만 원</strong></td><td>76.6만 원</td><td>231.6만 원</td><td>257.3만 원</td></tr>
+                <tr><td>10,000만 원</td><td><strong>2,820만 원</strong></td><td>153.1만 원</td><td>463.2만 원</td><td>514.7만 원</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>빠른정산을 한 번 신청해서 자격을 유지하면, 월 매출 3,000만 원 셀러는 <strong>매달 846만 원을 이자 0원으로</strong> 당기는 효과가 있습니다. 이 돈을 핀테크 선정산으로 대체했다면 연 <strong>139만~154만 원</strong>을 수수료로 냈을 금액입니다. “빠른정산 신청이 귀찮아서 미뤘다”는 결정의 가격이 연 150만 원 안팎이라는 뜻입니다.</p>
+        </section>
+
+        <div class="ad-slot" role="complementary" aria-label="광고 영역">
+          <span>광고 영역 · Google AdSense (가이드 본문 중단)</span>
+        </div>
+
+        <!-- ============ 8. 순마진 잠식 ============ -->
+        <section class="prose-section" id="margin">
+          <h2>8. 선정산 비용이 순마진을 잠식하는 구간</h2>
+          <p>선정산 비용은 <strong>사용일수 × 일 수수료율</strong>로 커집니다. 매출 대비 비용률은 정산예정금액(매출의 94% 가정) 기준이므로 ×0.94를 곱해 환산했습니다. 아래 표는 일 수수료율 <strong>0.045%</strong>(연 16.425%) 기준으로, 순마진(세전, 매출 대비) 5%·8%·12%·20% 셀러의 <strong>순이익 잠식률</strong>입니다.</p>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>사용일수</th><th>정산대금 대비 비용률</th><th>매출 대비 비용률</th><th>순마진 5% 잠식</th><th>순마진 8% 잠식</th><th>순마진 12% 잠식</th><th>순마진 20% 잠식</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>5일</td><td>0.225%</td><td>0.21%</td><td>4.2%</td><td>2.6%</td><td>1.8%</td><td>1.1%</td></tr>
+                <tr><td>10일</td><td>0.45%</td><td>0.42%</td><td>8.5%</td><td>5.3%</td><td>3.5%</td><td>2.1%</td></tr>
+                <tr><td>15일</td><td>0.675%</td><td>0.63%</td><td>12.7%</td><td>7.9%</td><td>5.3%</td><td>3.2%</td></tr>
+                <tr><td>20일</td><td>0.90%</td><td>0.85%</td><td><strong>16.9%</strong></td><td>10.6%</td><td>7.0%</td><td>4.2%</td></tr>
+                <tr><td>30일</td><td>1.35%</td><td>1.27%</td><td><strong>25.4%</strong></td><td>15.9%</td><td>10.6%</td><td>6.3%</td></tr>
+                <tr><td>45일</td><td>2.025%</td><td>1.90%</td><td><strong>38.1%</strong></td><td>23.8%</td><td>15.9%</td><td>9.5%</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>읽는 법은 세 가지입니다.</p>
+          <ul>
+            <li><strong>10일 안팎의 짧은 갭</strong>이면 비용률이 매출의 0.4% 안팎이라, 순마진 5% 셀러도 잠식률이 8.5% 수준입니다. “빠른정산 자격이 없을 때 며칠만 메우는 용도”로는 감당할 만한 범위입니다.</li>
+            <li><strong>20~30일</strong>을 상시로 굴리면 순마진 5% 셀러는 이익의 <strong>17~25%</strong>가 사라집니다. 순마진 8% 셀러도 10~16%가 빠집니다. 이 구간부터는 “선정산으로 매출을 키운다”가 아니라 “선정산이 이익을 먹는다”가 됩니다.</li>
+            <li><strong>45일 이상</strong>(로켓그로스 53일 같은 채널)은 순마진 5% 셀러의 <strong>38%</strong>가 잠식됩니다. 비용률만 보면 1.9%지만, 순마진이 얇은 셀러에게는 치명적입니다.</li>
+          </ul>
+          <p>선정산 비용률이 순마진율을 넘어 <strong>역마진</strong>이 되는 사용일수는 <strong>순마진율 ÷ (일 수수료율 × 0.94)</strong>입니다. 일 0.045% 기준으로 순마진 5%는 <strong>약 118일</strong>, 8%는 약 189일입니다. 이론상 선정산 하나로 순마진이 0이 되는 건 반년 가까이 묶었을 때뿐입니다. 그런데 실제로 문제가 되는 건 역마진이 아니라 <strong>“이익의 10~40%가 사라지는 구간”</strong>과, 그 비용을 회전 속도로 만회하지 못할 때입니다.</p>
+          <div class="callout">
+            <strong>회전으로 만회하려면 ‘추가 회전의 순마진’이 비용보다 커야 합니다</strong> — 선정산을 써서 30일 회전을 27일로 줄여 연 1회전을 더 돌린다면, 추가 회전에서 매출의 <strong>1.27% 이상</strong>(30일치 선정산 비용률)의 순마진이 나와야 본전입니다. 5일을 줄여 10일 회전을 9일로 만든다면 추가 회전의 <strong>0.21% 이상</strong>이면 됩니다. 선정산은 “매출을 늘리는 비용”이 아니라 “시간을 사는 비용”이므로, 줄인 일수로 실제로 더 회전할 수 있는 셀러만 이득입니다.
+          </div>
+        </section>
+
+        <!-- ============ 9. 사례 3선 ============ -->
+        <section class="prose-section" id="cases">
+          <h2>9. 실전 시뮬레이션 사례 3선</h2>
+
+          <h3>사례 ① 신규 스마트스토어 — 빠른정산 자격이 없어 선정산으로 버티는 3개월</h3>
+          <p><strong>조건</strong>: 스마트스토어 가입 2개월, 월 매출 3,000만 원(일 100만 원), 수수료 6%(정산예정 월 2,820만 원), 재고 30일, 카드 30일 사입. 가입 3개월 미만이라 빠른정산 신청 불가. 선정산 한도 85%, 일 0.045%, 이용기간 11일(일반정산 리드타임) 가정.</p>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>항목</th><th>금액·계산</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>월 정산예정금액</td><td>2,820만 원</td></tr>
+                <tr><td>선정산 선지급 (85%)</td><td>2,397만 원</td></tr>
+                <tr><td>월 선정산 수수료 (×0.045%×11일)</td><td><strong>118,652원</strong></td></tr>
+                <tr><td>연간 수수료</td><td><strong>약 142.4만 원</strong> (매출 대비 0.40%)</td></tr>
+                <tr><td>같은 자금의 평균 노출 (2,397만×11÷30)</td><td>약 879만 원</td></tr>
+                <tr><td>인터넷은행 6.60%로 연간 조달 시 이자</td><td>약 58.0만 원</td></tr>
+                <tr><td>정책자금 5.72%(보증 1% 포함)로 조달 시</td><td>약 50.3만 원</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p><strong>해석</strong>: 선정산 비용은 같은 자금을 은행 대출로 조달할 때의 <strong>2.5~2.8배</strong>입니다. 다만 이 셀러는 가입 2개월이라 빠른정산도, KB셀러론(거래 3개월 이상)도 못 씁니다. 정답은 <strong>3개월을 빨리 채워 빠른정산(0원)을 켜는 것</strong>입니다. 신청 조건이 “최근 3개월 연속 월 20건 이상”이므로, 월 20건 이상만 꾸준히 팔면 4개월 차 첫 신청(매월 2일~말일)으로 연 142만 원을 절약합니다. 그 전에는 ① 카드 30일 유예로 매입을 늦춰 CCC를 줄이고, ② 선정산은 <strong>1~2주짜리 갭에만</strong> 쓰고, ③ 한도·요율이 더 낮은 곳(바이나우 13% 등)과 비교하세요.</p>
+
+          <h3>사례 ② 스마트스토어 5,000만 + 쿠팡 판매자배송 2,000만 — 채널별로 수단을 나눈다</h3>
+          <p><strong>조건</strong>: 스마트스토어 월 5,000만 원(빠른정산 사용), 쿠팡 판매자배송 월 2,000만 원(주정산, 수수료 6%), 재고 30일, 카드 30일 사입.</p>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>채널</th><th>정산 구조</th><th>묶이는 정산채권</th><th>대응 수단</th><th>연간 비용</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>스마트스토어</strong> 5,000만</td><td>빠른정산(2일, 100%)</td><td>약 313만 원 (일반정산이면 1,723만 원)</td><td>빠른정산 — 무료</td><td><strong>0원</strong></td></tr>
+                <tr><td><strong>쿠팡 판매자배송</strong> 2,000만</td><td>주정산 70% 약 35일 · 30% 약 57일 → 가중 41.25일</td><td>약 <strong>2,585만 원</strong></td><td>① 셀러월렛 빠른정산(90%)<br>② KB셀러론(90%)</td><td>① 약 <strong>81.7만 원</strong><br>② 97.4만 원 (자동 86.2만 원)</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p><strong>계산</strong>: 쿠팡 정산예정금액 월 1,880만 원의 90% = 1,692만 원을 셀러월렛으로 선지급받으면, 가중 이용일 40.25일 × 일 0.01% → 월 약 <strong>68,100원</strong>, 연 약 <strong>81.7만 원</strong>입니다. 같은 금액을 KB셀러론 4.35%로 쓰면 월 약 81,153원·연 약 97.4만 원, 자동선정산 우대 3.85%면 연 약 86.2만 원입니다. <strong>셀러월렛(3.65% 단리)이 자동선정산(3.85%)보다 조금 싸고, 대출이 아니라 신용 영향이 없습니다.</strong> 게다가 셀러월렛을 체크카드로 쓰면 수수료가 0원입니다. 단, 셀러월렛과 KB셀러론 모두 <strong>로켓그로스 매출은 대상이 아닙니다.</strong></p>
+          <p><strong>해석</strong>: 쿠팡 주정산은 30%가 두 달 가까이 묶여 평균 노출이 2,585만 원으로 커집니다. 이 채널은 “빠른정산 무료”가 없으므로, 셀러월렛 90% 선지급으로 노출을 줄이되 <strong>체크카드 사용분은 수수료 0원</strong>이라는 점을 활용하고, 현금이 더 필요하면 KB셀러론(3.85~4.35%)을 비교하세요. 핀테크 선정산(일 0.045%)을 41일 굴리면 같은 노출에 연 380만 원이 넘습니다.</p>
+
+          <h3>사례 ③ 월 1억(스마트스토어 6,000만 + 로켓그로스 4,000만) — 53일 리드타임에 선정산은 답이 아니다</h3>
+          <p><strong>조건</strong>: 로켓그로스 월 매출 4,000만 원(월정산 20영업일, 수수료 6%), 스마트스토어 6,000만 원은 빠른정산 사용.</p>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>항목</th><th>금액·계산</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>로켓그로스 월 정산예정금액</td><td>3,760만 원</td></tr>
+                <tr><td>묶이는 정산채권 (53일)</td><td><strong>약 6,643만 원</strong></td></tr>
+                <tr><td>핀테크 선정산 85% (3,196만 원) × 0.045% × 53일</td><td>월 <strong>762,246원</strong> · 연 <strong>약 914.7만 원</strong></td></tr>
+                <tr><td>같은 자금의 평균 노출 (3,196만×53÷30)</td><td>약 5,646만 원</td></tr>
+                <tr><td>정책자금 5.72%(보증 1% 포함)로 조달 시</td><td>연 <strong>약 323만 원</strong></td></tr>
+                <tr><td>인터넷은행 6.60%로 조달 시</td><td>연 <strong>약 372.7만 원</strong></td></tr>
+                <tr><td>스마트스토어 6,000만 원(빠른정산)</td><td>정산채권 376만 원 · 비용 0원</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p><strong>해석</strong>: 로켓그로스는 셀러월렛·KB셀러론 대상이 아닙니다. 여기에 핀테크 선정산을 쓰면 <strong>연 915만 원</strong>으로, 같은 노출을 정책자금(323만 원)이나 은행(373만 원)으로 메우는 것의 <strong>2.5~2.8배</strong>입니다. 순서를 다시 정리하면 ① 로켓그로스 <strong>세이버</strong>의 빠른 정산 월 500만 원 무료(6일차 가이드 참고) ② 모자란 부분은 <strong>정책자금·은행 대출</strong> ③ 선정산은 무료 한도로도 부족하고 대출 심사가 막힐 때 <strong>부족분만 단기간</strong>입니다. 53일짜리 자금을 연 16.4%로 1년 내내 굴리면 연 매출 12억 원의 약 0.76%가 사라지는데, 이는 이 셀러의 순마진(가정 8%)의 약 9.5%에 해당합니다.</p>
+        </section>
+
+        <!-- ============ 10. 조달 순서 ============ -->
+        <section class="prose-section" id="funding">
+          <h2>10. 대출·카드 유예와 조달 순서</h2>
+          <p>앞의 사례를 관통하는 결론은 <strong>“비용이 낮은 것부터, 조건이 맞는 것부터”</strong>입니다. 아래는 2026년 12월 기준으로 확인한 수단을 연 환산 비용 순으로 세운 표입니다. 대출 금리·정책자금 공고는 분기마다 바뀌므로 신청 시점에 다시 확인하세요.</p>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>순위</th><th>수단</th><th>비용</th><th>조건</th><th>비고</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>1</strong></td><td>스마트스토어 빠른정산</td><td><strong>0%</strong></td><td>가입 3개월·최근 3개월 연속 월 20건·반품률 20% 미만·내부 심사</td><td>신청 매월 2일~말일, 신청 다음 날 집화분부터. 가장 먼저 신청</td></tr>
+                <tr><td><strong>2</strong></td><td>카드 결제 유예 (45~53일)</td><td><strong>0%</strong> (무이자)</td><td>매입처가 카드 결제를 받아야 적용</td><td>4일차 가이드. 신한(법인) 15일=최대 45일, 하나(개인사업자) 23일=최대 53일. 현금가 할인 포기 여부와 비교</td></tr>
+                <tr><td><strong>3</strong></td><td>쿠팡 셀러월렛 빠른정산</td><td>단리 3.65% (공시 최저 3.698%)</td><td>쿠팡 판매자배송, 개인사업자 일부</td><td>체크카드 사용 시 수수료 0원. 로켓그로스 제외. 신용 영향 없음</td></tr>
+                <tr><td><strong>4</strong></td><td>KB셀러론</td><td>3.85~4.35%</td><td>제휴 마켓 거래 3개월 이상, 반품률 10~30%, 대표자 1인 내국인</td><td>대출. 중도상환 0원. 개인 5억·법인 20억 한도. 로켓그로스·로켓배송 제외</td></tr>
+                <tr><td><strong>5</strong></td><td>정책자금(일반경영안정 등)</td><td>4.72% + 보증료 0.5~2.0% = <strong>5.22~6.72%</strong></td><td>소상공인, 확인서·심사 2~3개월</td><td>3일차 가이드. 2026년 4분기 기준금리 4.12%. 2027년 1분기 공고는 미확정</td></tr>
+                <tr><td><strong>6</strong></td><td>개인사업자대출(평균)·인터넷은행 사업자 신용대출</td><td>5.43% · 5.94~7.54%</td><td>신용·매출 심사</td><td>3일차 가이드. 인터넷은행 최대 1억 원, 중도상환수수료 없는 상품 다수</td></tr>
+                <tr><td><strong>7</strong></td><td>쿠팡 판매자 성장대출</td><td>8.9~18.9% (보도 기준)</td><td>최근 6개월 월평균 매출 50만 원 이상</td><td>신용등급 미반영(쿠팡 안내). 보도 기준 수치</td></tr>
+                <tr><td><strong>8</strong></td><td>저축은행 신용대출·카드론</td><td>14.20~16.89%</td><td>—</td><td>3일차 가이드. 마지막 수단</td></tr>
+                <tr><td><strong>9</strong></td><td>핀테크 선정산</td><td><strong>14.6~18.25%</strong> (일 0.04~0.05%)</td><td>셀러 조건별, 대출 아님(신용 영향 적음)</td><td>10일 안팎의 짧은 갭, 또는 1~7순위가 모두 막혔을 때</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>순서를 뒤집으면 바로 손해가 납니다. 예를 들어 빠른정산을 켜지 않고 월 매출 3,000만 원을 핀테크 선정산(일 0.045%·11일)으로 돌리면 연 142만 원이 나가지만, 같은 자금을 쿠팡 셀러월렛(3.65%)으로 조달하면 연 32만 원, 정책자금(5.72%)이면 50만 원 수준입니다. <strong>“사업자 대출 금리”와 “선정산 연 환산 금리”를 같은 표에서 비교하지 않으면 3~5배 비싼 돈을 쓰게 됩니다.</strong></p>
+          <p>대출을 쓸 때 놓치기 쉬운 비용도 적어 둡니다. KB셀러론은 중도상환수수료 0원이지만, 약정금액이 5,000만 원을 넘으면 인지세(5,000만 원 초과~1억 원 35,000원, 1억~10억 원 75,000원)가 붙고, 정산일에 대출이 자동 상환되므로 부가세 납부·인건비 일정과 겹치지 않는지 봐야 합니다. 연체 시 약정이율에 연 3%p를 더한 지연배상금이 붙는다는 안내도 있습니다. 자동선정산은 정산예정금액 순증 100만 원마다 매 영업일 1만 원 단위로 자동 실행되므로, 필요 없는 돈까지 빌려 이자가 커지지 않도록 개별선정산과 비교하세요.</p>
+        </section>
+
+        <!-- ============ 11. 세무 ============ -->
+        <section class="prose-section" id="tax">
+          <h2>11. 세무·증빙 처리 — 부가세와 종합소득세</h2>
+          <p>정산·선정산에서 세무 사고가 나는 지점은 대부분 <strong>“통장에 들어온 돈을 매출로 적는 것”</strong>입니다. 선정산을 쓰든 안 쓰든 <strong>매출은 고객이 결제한 금액 그대로</strong>이고, 선정산 수수료는 매출에서 빼지 않고 <strong>별도 경비</strong>로 처리합니다. 조세심판원 결정(국심1996전2963)도 팩토링·카드 판매로 대금을 조기에 받으며 낸 지급이자·수수료는 소득세 필요경비이지만 부가가치세 공급가액에서 차감할 수 없다고 판단했습니다.</p>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>항목</th><th>처리</th><th>근거·메모</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>매출 과세표준</strong></td><td>고객 결제금액 그대로 (선정산 입금액 아님)</td><td>부가가치세법 제29조. 플랫폼 부가세 신고 자료(결제금액) 기준</td></tr>
+                <tr><td><strong>부가세 공급시기</strong></td><td>판매가 확정되는 때 — 스마트스토어는 <strong>구매확정·반품완료·교환완료일</strong>(세금신고기준일)</td><td>빠른정산을 써도 세금신고기준일은 구매확정일 그대로. 집화일이 아님</td></tr>
+                <tr><td><strong>빠른정산 수수료</strong></td><td><strong>0원 → 비용 없음</strong></td><td>무료, 신용도 영향 없음</td></tr>
+                <tr><td><strong>선정산 수수료 — 채권 매수형</strong></td><td><strong>매출채권처분손실</strong> (손금)</td><td>정산금 채권을 넘기는 계약. 일반기업회계기준 문단 6.5. 지급이자 손금불산입 대상 아님</td></tr>
+                <tr><td><strong>선정산 수수료 — 대출형</strong></td><td><strong>이자비용·단기차입금</strong></td><td>정산금을 담보로 빌리는 계약. 법인은 지급이자 손금불산입 계산에 들어갈 수 있음</td></tr>
+                <tr><td><strong>선정산 수수료의 부가세</strong></td><td>금융 용역 <strong>면세</strong> → 계산서·거래내역, <strong>매입세액 공제 없음</strong></td><td>부가가치세법 제26조 제1항 제11호, 시행령 제40조(팩토링의 판매대금 채권 매수·회수, 금전대부업)</td></tr>
+                <tr><td><strong>서비스 이용료로 세금계산서를 받은 경우</strong></td><td>과세 거래 → 일반과세자 <strong>매입세액 공제</strong>, 간이과세자 <strong>0.5%</strong></td><td>업체별로 과세·면세가 갈림. 올라는 요율에 ×1.1(VAT) 안내, 데일리페이는 부가세 면세 안내</td></tr>
+                <tr><td><strong>부가세 신고 일정</strong></td><td>2026년 2기 확정신고 <strong>2027-01-25(월)</strong> / 2026년 귀속 종합소득세 <strong>2027-05-01~05-31</strong></td><td>적격증빙 3만 원 초과·미수취 2% 가산세(소득세법 제81조의6)는 2·4일차 가이드 참고</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>국세청 서면 질의(서면-2021-부가-2302)는 스마트스토어 빠른정산(선정산) 이자·수수료를 <strong>이자비용 또는 금융 지급수수료로 전액 손금 인정</strong>한다고 회신했습니다. 계정 이름은 계약 구조(채권 양도인지 대출인지)에 따라 갈리지만, <strong>개인사업자 입장에서는 어느 쪽이든 필요경비</strong>입니다. 장부에 적을 때는 계약서 사본과 수수료 명세를 함께 보관해 두세요.</p>
+          <div class="callout warn">
+            <strong>입금액 기준으로 매출을 잡으면 부가세가 과소신고됩니다</strong> — 예를 들어 월 판매금액 3,300만 원(부가세 포함)을 전액 선정산으로 받고 수수료 1%(33만 원)를 냈다면, 통장 입금액은 3,267만 원입니다. 이를 매출로 적으면 매출세액이 297만 원이 되어 정확한 300만 원보다 <strong>3만 원 적게</strong> 신고됩니다(연 36만 원 과소). 여기에 수수료를 경비로 또 넣으면 이중 공제가 됩니다. 매출은 결제금액 3,300만 원, 수수료 33만 원은 별도 경비로 적으세요. 정산서에 수수료를 뗀 입금액만 보이기 때문에 가장 흔한 실수입니다.
+          </div>
+          <p>선정산을 받은 입금일을 매출 날짜로 잡는 것도 틀립니다. 선정산금은 이미 신고한 판매대금이 들어온 것이라 다시 매출이 되지 않고, 공급시기는 판매가 확정되는 때(구매확정 등)를 따릅니다. 부가세 신고는 플랫폼 판매자센터의 부가세 신고 자료와 선정산 업체의 이용 내역·수수료 명세를 대사해서 하면 됩니다. 정산금 대사는 <strong>① 플랫폼 정산서의 정산예정액 → ② 선정산 입금액(정산예정액 − 수수료) → ③ 정산일에 플랫폼이 지급한 곳(채권 매수형이면 업체, 대출형이면 상환 계좌)</strong> 세 줄을 맞추면 됩니다. 반품·취소로 정산액이 줄면 차액을 다음 선정산에서 빼는지, 따로 갚는지 계약서에서 확인하세요.</p>
+        </section>
+
+        <!-- ============ 12. 체크리스트 ============ -->
+        <section class="prose-section" id="checklist">
+          <h2>12. 실행 체크리스트</h2>
+
+          <h3>12-1. 빠른정산 신청 전 (스마트스토어)</h3>
+          <ul>
+            <li>☐ 스마트스토어센터 가입 승인일 기준 <strong>3개월 이상</strong>인지 확인.</li>
+            <li>☐ 최근 3개월 <strong>연속 월 거래건수 20건 이상</strong>인지 [정산관리 &gt; 빠른정산] 화면에서 확인(주문번호 기준, 구매확정 건수 − 교환완료·구매확정 후 취소).</li>
+            <li>☐ <strong>반품률 20% 미만</strong>인지 확인. 월 150건이면 반품 29건 이하. 반품 사유(사이즈·하자·변심)를 월별로 집계.</li>
+            <li>☐ 정상 판매자·페널티 점수 확인. 최근 3개월 내 양도양수·대표자 변경 이력이 있으면 신청 불가.</li>
+            <li>☐ 대표자 <strong>개인 명의 휴대폰</strong>으로 본인 인증 준비(법인 명의 휴대폰 불가, 공동 대표는 1인).</li>
+            <li>☐ <strong>매월 2일~말일</strong>에 PC로 신청. 신청 완료일 다음 날 집화분부터 적용.</li>
+            <li>☐ 택배사 연동(굿스플로·스윗트래커) 집화 정보가 스마트스토어에 정상 인식되는지 발주발송관리에서 확인. 예약발송 문구·예약구매·해외배송·e쿠폰 주문은 제외됨.</li>
+          </ul>
+
+          <h3>12-2. 매월 유지·점검</h3>
+          <ul>
+            <li>☐ 매월 1일 이후 [정산관리 &gt; 빠른정산] 상태가 ‘사용중’인지 확인(자동 중단·재적용 여부).</li>
+            <li>☐ 직전 3개월 거래건수 합계 <strong>10건 이상</strong>·반품률 20% 미만 유지. 비수기에도 최소 거래가 끊기지 않게.</li>
+            <li>☐ 빠른정산 회수(클레임·반품) 내역 확인. 반품률이 오르면 자격이 흔들리고 현금도 회수됨.</li>
+            <li>☐ 장바구니 묶음 주문의 배송비 정산이 ‘전체 주문 종료’ 후에 되는지 확인.</li>
+            <li>☐ 정산 내역(일별/건별)의 ‘세금신고기준일’과 ‘정산기준일’이 다르게 표시되는지 확인(세무는 구매확정일 기준).</li>
+          </ul>
+
+          <h3>12-3. 선정산 계약 전 확인</h3>
+          <ul>
+            <li>☐ <strong>계약 구조</strong>: 채권 매수형(매출채권처분손실)인지 대출형(이자비용·단기차입금)인지 — 제목보다 양도·상환 조항으로 확인.</li>
+            <li>☐ <strong>요율·기간</strong>: 일 수수료율 × 이용일수, 부가세 별도 여부, 최소 이용일수·최소 수수료.</li>
+            <li>☐ <strong>선지급 비율·한도</strong>: 정산예정액의 몇 %, 최소·최대 한도, 건별 이용료 유무.</li>
+            <li>☐ <strong>상환청구권·채권양도 금지 약정</strong>: 플랫폼이 정산을 못 했을 때 누가 손실을 지는지, 플랫폼 약관이 채권 양도를 막고 있지 않은지(민법 제449조·제450조).</li>
+            <li>☐ <strong>연체·중도상환</strong>: 연체이자율, 중도상환수수료, 정산금이 줄었을 때(반품·취소) 차액 처리 방식.</li>
+            <li>☐ <strong>신용 영향</strong>: 대출로 신용정보에 등록되는지, 채권 매입형인지.</li>
+            <li>☐ <strong>세금계산서·계산서</strong>: 과세(세금계산서·매입세액 공제 가능)인지 면세(계산서·거래내역)인지.</li>
+          </ul>
+
+          <h3>12-4. 월말 대사·신고</h3>
+          <ul>
+            <li>☐ 플랫폼 정산서(정산예정액)와 선정산 입금액, 정산일 지급처를 한 줄로 대사.</li>
+            <li>☐ 매출은 결제금액 그대로 신고 — 선정산 입금액으로 매출을 줄이지 않음.</li>
+            <li>☐ 선정산 수수료를 필요경비(지급수수료·이자비용·매출채권처분손실)로 계상하고 증빙 보관.</li>
+            <li>☐ 2027-01-25 부가세 확정신고 전에 수수료 증빙·플랫폼 신고 자료 대사. 2027-05-01~31 종합소득세 신고.</li>
+            <li>☐ 2월 첫 영업일(쿠팡 주정산 30%)·세이버·빠른정산 한도 변경 등 2027년 정책 공지 확인.</li>
+          </ul>
+        </section>
+
+        <!-- ============ 13. FAQ ============ -->
+        <section class="prose-section" id="faq">
+          <h2>13. 자주 묻는 질문 (FAQ)</h2>
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>스마트스토어 빠른정산은 정말 무료인가요? 신용도에 영향이 없나요?</summary>
+              <div class="faq-answer">
+                <p>네, 무료입니다. 스마트스토어 고객센터는 “빠른정산 서비스는 무료이며, 별도의 수수료 또한 없습니다”라고 안내하고, 이어서 Npay 수수료와 네이버쇼핑 판매수수료는 기존과 동일하게 부과된다고 밝힙니다. 신용도에도 영향이 없고, 일별 정산 한도도 없습니다. 단, 빠른정산으로 먼저 받은 금액을 제외한 <strong>리뷰적립·기타비용·공제·환급</strong>은 구매확정 다음 영업일의 일반정산으로 정리되고, 반품·교환이 생기면 <strong>빠른정산 회수</strong>로 공제됩니다. ‘무료’는 수수료가 0원이라는 뜻이지, 반품 위험이 사라진다는 뜻은 아닙니다.</p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary>빠른정산 신청 조건과 반품률 20%는 어떻게 계산하나요?</summary>
+              <div class="faq-answer">
+                <p>신청 조건은 ① 스마트스토어센터 가입 3개월 이상(승인일 기준) 국내사업자 ② 정상 판매자·페널티 점수 일정 수준 이하 ③ 최근 3개월 <strong>연속</strong> 월 거래건수 20건 이상 ④ <strong>반품률 20% 미만</strong> ⑤ FDS 기반 내부 운영 기준 통과입니다. 거래건수는 주문번호 기준으로 당월 구매확정 건수에서 교환완료·구매확정 후 취소를 뺀 값, 반품률은 상품주문번호 기준으로 당월 구매확정 건수 대비 (반품완료 + 구매확정 후 취소)의 비율이며 <strong>귀책사유를 묻지 않습니다</strong>. 월 150건이면 반품 29건 이하여야 합니다. 한 번 승인된 뒤의 유지 조건은 더 완화되어 직전 3개월 거래건수 <strong>합계 10건 이상</strong>·반품률 20% 미만이고, 매월 1일 자동 재심사합니다. 신청은 [정산관리 &gt; 빠른정산] ‘신청관리’에서 매월 2일~말일, PC로, 계정 단위로 하며 대표자 개인 명의 휴대폰 인증이 필요합니다.</p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary>빠른정산을 쓰면 부가세 신고 시점이 빨라지나요?</summary>
+              <div class="faq-answer">
+                <p>아니요. 빠른정산은 <strong>정산기준일</strong>만 집화일로 바꿀 뿐, <strong>세금신고기준일은 구매확정(반품완료·교환완료)일 그대로</strong>입니다. 스마트스토어 항목별 정산 내역에서도 ‘정산기준일’과 ‘세금신고기준일’이 별도로 표시됩니다. 부가세 신고는 플랫폼 판매자센터가 제공하는 부가세 신고 자료(결제금액 기준)로 하시면 되고, 빠른정산을 썼다고 신고 기간이 앞당겨지거나 달라지지 않습니다. 2026년 2기 확정신고는 2027년 1월 25일(월)입니다.</p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary>빠른정산이 적용되지 않는 주문은 어떤 게 있나요?</summary>
+              <div class="faq-answer">
+                <p>예약구매 상품(상품명·옵션명·상세설명에 ‘예약발송’을 적은 경우 포함), 해외배송·e쿠폰 주문, 배송추적이 안 되는 주문(퀵·방문수령·직접전달·화물 등), 그리고 <strong>집화 정보가 스마트스토어에 인식되지 않은 주문</strong>입니다. 집화일은 택배사 조회 화면이 아니라 굿스플로·스윗트래커 같은 연동업체가 최초 전송한 정보를 스마트스토어가 인식한 날짜이며, 택배사 기준으로 빠른정산을 따로 요청할 수는 없습니다. 배송비는 같은 주문번호 안에 빠른정산 대상 상품주문이 하나라도 있으면 그중 가장 먼저 집화된 상품주문을 기준으로 정산됩니다. 대상이 아닌 주문은 일반정산(구매확정 +1영업일)으로 들어옵니다.</p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary>선정산 일 0.04~0.05%는 연 이자로 얼마인가요?</summary>
+              <div class="faq-answer">
+                <p>단리로 ‘일 수수료율 × 365’입니다. 일 0.04%는 <strong>연 14.6%</strong>, 일 0.045%는 <strong>16.425%</strong>, 일 0.05%는 <strong>18.25%</strong>입니다. 1,000만 원을 30일 빌리면 120,000원·135,000원·150,000원입니다. 실제로 손에 쥔 금액(선지급액 − 수수료)을 기준으로 나누면 조금 더 높아집니다(예: 0.8%·30일 → 9.81%, 0.3%·7일 → 15.69%). 기간이 짧을수록 수수료율이 낮아도 환산 금리는 높아지므로, “일 0.04%니까 싸다”가 아니라 <strong>연 환산 금리와 사용일수</strong>로 비교해야 합니다. 쿠팡 셀러월렛(일 0.01% = 연 3.65%, 공시 최저 3.698%)과 비교하면 선정산이 4배 이상 비쌉니다.</p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary>선정산과 대출(마이너스통장·정책자금) 중 무엇이 유리한가요?</summary>
+              <div class="faq-answer">
+                <p>같은 금액을 같은 기간 쓰면 <strong>금리가 낮은 대출이 쌉니다</strong>. 일 0.045%(연 16.4%)는 정책자금 5.72%(4.72%+보증료 1%)나 인터넷은행 6.6%의 2.5~2.9배입니다. 1,000만 원·9일 기준으로 선정산 40,500원 vs KB셀러론 10,726원, 셀러월렛 9,000원입니다. 다만 ① 대출은 한도·심사·신용 영향이 있고, ② 약정 대출은 중도상환수수료(은행 상품 0.5~1.5% 가능)와 인지세가 붙을 수 있으며, ③ 선정산은 이미 발생한 매출채권을 담보로 해서 신용 심사 없이 빠릅니다. 그래서 순서는 <strong>빠른정산(0%) → 카드 유예 → 정책자금·은행 → 셀러월렛·KB셀러론 → 핀테크 선정산</strong>이고, 선정산은 <strong>10일 안팎의 짧은 갭</strong>이나 다른 수단이 모두 막혔을 때 쓰는 보완재가 맞습니다. 마이너스통장은 사용일수만큼만 이자가 붙어 짧은 갭에 유리하지만, 금리는 5~7%대로 선정산보다 낮습니다.</p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary>쿠팡 빠른정산(셀러월렛)과 KB셀러론은 무엇이 다른가요?</summary>
+              <div class="faq-answer">
+                <p>둘 다 “쿠팡 판매자배송 정산금을 먼저 받는” 상품이지만 성격이 다릅니다. <strong>셀러월렛 빠른정산</strong>은 하나은행이 정산채권을 사들이는 팩토링으로, 전날 구매확정 매출의 90%를 다음 날 입금하고 10%는 기존 정산일에 지급합니다. 수수료는 30일 약 0.3%(일 0.01%, 단리 연 3.65%, 공시 최저 3.698%·FTP 변동)이고, <strong>체크카드로 쓰면 수수료 0원</strong>, 계좌 인출 시에만 부과됩니다. 신용도 영향은 없다고 안내합니다. <strong>KB셀러론</strong>은 은행 대출로, 쿠팡 구매확정금액의 90%(마켓별 70~95%)를 연 4.35%, 자동선정산 우대 시 3.85%에 선지급하고 정산일에 자동 상환합니다. 한도는 개인 5억·법인 20억(최근 1년 정산금 이내), 중도상환수수료 0원이며, 대출이므로 신용·한도에 영향을 줄 수 있습니다. 둘 다 <strong>로켓그로스·로켓배송 매출은 대상이 아닙니다</strong>. 30일 사용 시 셀러월렛이 약간 싸거나 비슷합니다.</p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary>선정산 수수료는 부가세 매입세액공제가 되나요? 세무 처리는 어떻게 하나요?</summary>
+              <div class="faq-answer">
+                <p>선정산 수수료가 <strong>금융 용역(팩토링·금전대부)</strong>이면 부가세 <strong>면세</strong>라 계산서·거래내역만 발급되고 매입세액 공제는 없습니다(부가가치세법 제26조 제1항 제11호, 시행령 제40조). 반대로 업체가 이를 <strong>서비스 이용료</strong>로 보고 세금계산서를 발행하면 과세 거래가 되어 일반과세자는 매입세액 공제(간이과세자는 0.5%)를 받습니다. 올라는 요율에 ×1.1(VAT)을 안내하고, 데일리페이는 부가세 면세로 안내하므로 업체별로 확인해야 합니다. 소득세에서는 수수료가 필요경비로 인정됩니다(서면-2021-부가-2302 — 이자비용 또는 금융 지급수수료로 전액 손금). 계약이 채권 매수형이면 <strong>매출채권처분손실</strong>, 대출형이면 <strong>이자비용·단기차입금</strong>으로 분개합니다. 매출은 선정산 입금액이 아니라 고객 결제금액 그대로 신고해야 합니다.</p>
+              </div>
+            </details>
+          </div>
+        </section>
+
+        <!-- ============ 14. 출처 ============ -->
+        <section class="prose-section" id="sources">
+          <h2>14. 기준일과 출처</h2>
+          <p>이 문서의 스마트스토어 빠른정산·자동 구매확정 기준, 쿠팡·G마켓·11번가 정산 주기, 셀러월렛·KB셀러론·핀테크 요율, 공정위 법안, 세법 조문은 <strong>2026년 12월 25일</strong>까지 확인한 아래 자료를 바탕으로 정리했습니다. 빠른정산 자격·선정산 요율·한도, 쿠팡 FTP 기준금리, 정책자금 금리는 바뀔 수 있으므로 신청·계약·신고 전에 원문과 판매자센터 화면을 다시 확인하세요.</p>
+          <ul class="source-list">
+            <li>스마트스토어 고객센터 — 빠른정산 도움말 목록(신청·유지 조건, 정산·집화·공제 기준, 수수료, 일별 한도, 신용도 영향): <a href="https://help.sell.smartstore.naver.com/faq/list.help?categoryId=932" rel="nofollow noopener" target="_blank">help.sell.smartstore.naver.com</a>, 빠른정산 자주 묻는 질문: <a href="https://help.sell.smartstore.naver.com/faq/content.help?faqId=6103" rel="nofollow noopener" target="_blank">help.sell.smartstore.naver.com</a></li>
+            <li>스마트스토어 고객센터 — 「[판매관리] ‘자동 구매확정’ 기준」(배송완료일부터 8일째, 추적 불가 28일·해외 45일, 연장 10일·최대 3회, 요청 후 5일): <a href="https://help.sell.smartstore.naver.com/faq/content.help?faqId=3765" rel="nofollow noopener" target="_blank">help.sell.smartstore.naver.com</a></li>
+            <li>스마트스토어 고객센터 — 「정산 내역(일별/건별)」(주문 종료 +1영업일, 장바구니 배송비 조건): <a href="https://help.sell.smartstore.naver.com/faq/content.help?faqId=4121" rel="nofollow noopener" target="_blank">help.sell.smartstore.naver.com</a>, 「정산 시기」(구매확정 다음 영업일 예시): <a href="https://help.sell.smartstore.naver.com/faq/content.help?faqId=3630" rel="nofollow noopener" target="_blank">help.sell.smartstore.naver.com</a>, 「항목별 정산 내역」(정산기준일·세금신고기준일·빠른정산 회수): <a href="https://help.sell.smartstore.naver.com/faq/content.help?faqId=4503" rel="nofollow noopener" target="_blank">help.sell.smartstore.naver.com</a></li>
+            <li>네이버 스마트스토어 공식 블로그 — 「스마트스토어 빠른정산 서비스 정식 오픈 안내」(2020-12-03: 집화처리+1영업일 100%, 수수료 없음, 신청 조건, 매월 2일~말일): <a href="https://m.blog.naver.com/naver_seller/222161429093" rel="nofollow noopener" target="_blank">blog.naver.com/naver_seller</a></li>
+            <li>빠른정산 정리 — 실무팩 「스마트스토어 정산주기 2026」(2026-11-25: 자동 구매확정 8일·추적 불가 28일·해외 45일, 정산 주기·빠른정산 조건): <a href="https://silmupack.com/smartstore-settlement-cycle/" rel="nofollow noopener" target="_blank">silmupack.com</a>, seller-ops 「스마트스토어 빠른정산, 집화 다음날 100%·무료·3개월 20건 조건 총정리」(2026-12-19: 신청·유지 조건, 거래건수·반품률 계산, 월 2회 변경 제한): <a href="https://seller-ops.tistory.com/60" rel="nofollow noopener" target="_blank">seller-ops.tistory.com</a>, 사장마케팅 「스마트스토어 빠른정산 조건과 수수료」(2026-09-20: 고객센터 원문 인용, 공식 예시 9,797원): <a href="https://sajangmarketing.com/guide/quick-settlement.html" rel="nofollow noopener" target="_blank">sajangmarketing.com</a></li>
+            <li>빠른정산 부가세·신고 기준 — 리뷰케어 「스마트스토어 구매확정」(2026-11-20: 구매확정 요청 조건, 정산 시점): <a href="https://reviewcare.co.kr/blog_post/smartstore-purchase-confirmation" rel="nofollow noopener" target="_blank">reviewcare.co.kr</a>, DOREVE 「스마트스토어 정산일」(2026-11-30): <a href="https://doreve.co.kr/insight/smartstore-settlement-date-fast-settlement/" rel="nofollow noopener" target="_blank">doreve.co.kr</a>, 위사 네이버페이 빠른정산 안내(정산 기간 약 3일 vs 일반 약 8일): <a href="https://www.wisa.co.kr/bbs/notice/117143" rel="nofollow noopener" target="_blank">wisa.co.kr</a></li>
+            <li>쿠팡 마켓플레이스 — 셀러월렛 빠른정산 및 선정산(90% 다음 날, 30일 0.3%, 연 환산 최저 3.698%·FTP 3.08%+0.618%, 체크카드 수수료 0원, 로켓그로스 제외, 심의필 2026-03-17): <a href="https://marketplace.coupang.com/wallet" rel="nofollow noopener" target="_blank">marketplace.coupang.com/wallet</a></li>
+            <li>쿠팡 마켓플레이스 — 「쿠팡 정산 완전 정복」(2025-07-29: 주정산 70%·월 단위 합산, 월정산 100%·말일부터 영업일 15일): <a href="https://marketplace.coupang.com/information-center/salesnews4-20250729" rel="nofollow noopener" target="_blank">marketplace.coupang.com</a></li>
+            <li>쿠팡 판매자 도움말 — 정산 정책·정산유형(주정산 70%·주 마감 15영업일·30% 익익월 첫 영업일, 월정산 15영업일, 자동 구매확정 7일): <a href="https://helpseller.coupangcorp.com/hc/ko/articles/360023033593" rel="nofollow noopener" target="_blank">helpseller.coupangcorp.com</a>, 「로켓그로스 상품의 정산」(주 20영업일·월 20영업일): <a href="https://helpseller.coupangcorp.com/hc/ko/articles/15892170571289" rel="nofollow noopener" target="_blank">helpseller.coupangcorp.com</a></li>
+            <li>쿠팡 정산 정리 — sajangbu 「쿠팡 정산 일정·주기 정리」(2026-12-02 수정: 실제 정산 현황 대조 예시, 11/02~11/08 확정 → 11/27 지급): <a href="https://sajangbu.com/blog/coupang-settlement-schedule" rel="nofollow noopener" target="_blank">sajangbu.com</a>, seller-ops 「쿠팡 정산주기 70%·15영업일」(2026-12-16: 12월 확정분 70% 12-28·30% 2027-02-01 예시), Codingore 「쿠팡 정산 주기와 빠른정산」(2026-11-10), 식스원 「쿠팡윙 정산」(2026-12-02): <a href="https://seller-ops.tistory.com/27" rel="nofollow noopener" target="_blank">seller-ops.tistory.com</a>, <a href="https://codingore.com/blog/coupang-settlement-cycle-fast-settlement/" rel="nofollow noopener" target="_blank">codingore.com</a>, <a href="https://sixonebiz.com/blog/coupang-wing-settlement-schedule" rel="nofollow noopener" target="_blank">sixonebiz.com</a></li>
+            <li>G마켓 ESM PLUS — 판매자 가이드 정산(구매결정 +1영업일, 옥션 판매예치금 즉시, 자동 구매결정 배송완료 8일): <a href="https://pics.esmplus.com/front/Manual/SellerGuide2/depositSettlement.html" rel="nofollow noopener" target="_blank">pics.esmplus.com</a>, 「판매 대금 정산 프로세스 안내」(2024-07-29: 구매결정 후 익일정산): <a href="https://partner.gmarket.com/notice/?bmode=view&amp;idx=52979950" rel="nofollow noopener" target="_blank">partner.gmarket.com</a>, ESM 정산 가이드 PDF: <a href="https://doc.gmarket.co.kr/esmplus/SettleMng_Guide.pdf" rel="nofollow noopener" target="_blank">doc.gmarket.co.kr</a></li>
+            <li>11번가 판매이용약관 제9조(2026-04-14 시행: 구매확정일부터 2영업일 이내, 토요일·법정공휴일 제외) — ShakiLabs 「오픈마켓 수수료 비교 2026」(2026-08 확인)·amazingtour 「오픈마켓 정산일 계산기」(2026-07-20) 정리 인용: <a href="https://shakilabs.com/seller/market-compare" rel="nofollow noopener" target="_blank">shakilabs.com</a>, <a href="https://www.amazingtour.kr/business/settlement-date.html" rel="nofollow noopener" target="_blank">amazingtour.kr</a></li>
+            <li>공정거래위원회 — 「대규모유통업법 개정안 국회 본회의 통과」(2026-09-17: 직매입 60→35일, 특약매입·위수탁 40→20일, 공포 후 1년 시행): <a href="https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&amp;key=12&amp;nttSn=48026" rel="nofollow noopener" target="_blank">ftc.go.kr</a>, 국세신문 「유통대금 정산기한 절반 수준 단축」(네이버쇼핑·11번가·지마켓 등 중개거래 오픈마켓은 적용 대상 아님): <a href="https://www.intn.co.kr/news/articleView.html?idxno=2053457" rel="nofollow noopener" target="_blank">intn.co.kr</a>, 로우센츠 「정산주기 단축법 통과, 오픈마켓 셀러 정산도 빨라질까?」(2026-10-05): <a href="https://therawcents.com/insights/policy/settlement-period-law-2026/" rel="nofollow noopener" target="_blank">therawcents.com</a>, 커머스노트 「플랫폼 정산 규제는 어디까지 왔나」(2026-11-26: 2024-10 공정위 개정방안·전자금융거래법 개정): <a href="https://commerce.chulcheo.co.kr/news/pre-arc-con-003-commerce" rel="nofollow noopener" target="_blank">commerce.chulcheo.co.kr</a></li>
+            <li>KB국민은행 — KB셀러론 상품 안내(2026-04-07 기준: 연 4.35%·자동선정산 3.85%, 쿠팡 구매확정금액 90%, 마켓별 70~95%, 개인 5억·법인 20억, 중도상환 0원, 제휴마켓 6곳, 거래 3개월·반품률 10~30%, 로켓그로스 제외, 인지세·연체 안내): <a href="https://obiz.kbstar.com/quics?page=C059032" rel="nofollow noopener" target="_blank">obiz.kbstar.com</a>, <a href="https://zloan.kbstar.com/quics?page=C108424" rel="nofollow noopener" target="_blank">zloan.kbstar.com</a>, 디피로그 「쿠팡 선정산 2026」(2026-12-08: 이자 계산 예시·인지세·연체 3%p): <a href="https://blog.difizone.com/%ec%bf%a0%ed%8c%a1-%ec%84%a0%ec%a0%95%ec%82%b0/" rel="nofollow noopener" target="_blank">blog.difizone.com</a></li>
+            <li>올라핀테크 — 「선정산 수수료 아끼는 법 | 빠른납부 리워드」(2026-08-14: 일 0.05% 환급식, 설립 24개월 내 월 100만 원 수수료 0원 초기성장지원제도): <a href="https://allra.co.kr/blogs/270" rel="nofollow noopener" target="_blank">allra.co.kr</a>, 「사업자 단기대출 3가지」(2026-05-07: 쿠팡 윙 선정산 일 0.05% 비교), 올라 수수료 안내(쇼핑몰별 0.4~2.0%, ×1.1 VAT): <a href="https://allra.co.kr/blogs/259" rel="nofollow noopener" target="_blank">allra.co.kr</a>, <a href="https://allra.co.kr/blogs/8" rel="nofollow noopener" target="_blank">allra.co.kr</a>, DBR 「45조 사채시장에 덤빈 직장 동료 셋」(2026-04-03: 수수료 0.4~2.0%, 연 중금리 15% 미만, 20개 이상 쇼핑몰): <a href="https://dbr.donga.com/kfocus/view/article_no/2386" rel="nofollow noopener" target="_blank">dbr.donga.com</a></li>
+            <li>바이나우 — 「선정산이란? 구조·대출 차이·수수료」(2026-05-19: 매일정산 연 13%·일 0.0356%, 베이직 건당 2.9%, 부가세 별도): <a href="https://home.buy-now.kr/blog/articles/2026_sunjungsan_info" rel="nofollow noopener" target="_blank">home.buy-now.kr</a>, 「선정산 서비스 4곳 비교」(2026-12 기준: KB셀러론·올라·데일리페이 수수료, 올라 0.4~2.0%·데일리페이 2~2.4% 부가세 면세): <a href="https://home.buy-now.kr/blog/articles/compare-four-service" rel="nofollow noopener" target="_blank">home.buy-now.kr</a></li>
+            <li>핀테크 선정산 구조·수수료 — 고위드 「선정산 서비스, ‘연 이자율’만 보면 놓치는 진짜 비용은?」(2026-03-05: 플랫폼 6~12%·핀테크 10~18%·매출채권 담보 12~24%, 선지급 80~95%): <a href="https://www.gowid.com/blog/%EC%BB%A4%EB%A8%B8%EC%8A%A4-%EA%B8%B0%EC%97%85-%EC%84%A0%EC%A0%95%EC%82%B0-%EC%88%98%EC%88%98%EB%A3%8C/" rel="nofollow noopener" target="_blank">gowid.com</a>, 샵링커 「선정산 서비스란?」(2026-11-02: 일 0.04~0.05%=연 14.6~18.3%, 팩토링 vs 대출형, 쿠팡 빠른정산 연 4%대 보도, 은행 대출형 4~7%대): <a href="https://blog2.shoplinker.co.kr/post-1793585507" rel="nofollow noopener" target="_blank">blog2.shoplinker.co.kr</a>, 셀링부스터 「셀러 정산 2026」(2026-11-04: 셀러월렛 연 3.728%·판매자 성장대출 8.9~18.9%, 2026 상반기 우대수수료율 표): <a href="https://sellingbooster.io/community/blog/selreo-jeongsan-2026-kadeu-susuryoyulgwa-peulraetpombyeol-ipgeum-sokdo-bigyo" rel="nofollow noopener" target="_blank">sellingbooster.io</a></li>
+            <li>선정산 회계·세무 — 경리연구소 「선정산 수수료, 연이율로 바꾸면 얼마인가요 — 회계처리까지」(2026-10-14: 연이율 공식, 채권 매수형=매출채권처분손실·대출형=이자비용, 부가세 면세): <a href="https://accountinglab.kr/early-settlement-fee-accounting/" rel="nofollow noopener" target="_blank">accountinglab.kr</a>, 셀러·수입 세무연구소 「정산금을 선정산으로 미리 받고 수수료를 냈어요」(2026-12-06: 매출은 결제금액 그대로, 국심1996전2963, 3,300만 원 예시): <a href="https://seller.busan-tax.com/answer/seonjeongsan-susuryo" rel="nofollow noopener" target="_blank">seller.busan-tax.com</a>, 정평세무컨설팅 「이커머스 세무 가이드」(서면-2021-부가-2302: 팩토링 수수료 이자비용·금융 지급수수료 전액 손금): <a href="https://blog.jptaxteam.com/2026-10-06/jp-blog-0824-t9.html" rel="nofollow noopener" target="_blank">blog.jptaxteam.com</a></li>
+            <li>세법 — 부가가치세법 제26조 제1항 제11호(금융·보험 용역 면세)·제29조(과세표준), 같은 법 시행령 제40조(팩토링·금전대부업), 소득세법 제27조(필요경비)·제81조의6(적격증빙 미수취 가산세), 민법 제449조·제450조(채권 양도): <a href="https://www.law.go.kr/" rel="nofollow noopener" target="_blank">law.go.kr</a></li>
+            <li>공식 세정 해석 — 조세심판원 국심1996전2963(팩토링·카드 대금 조기 수취 수수료는 소득세 필요경비이나 부가세 공급가액에서 차감 불가), 국세청 서면-2021-부가-2302(스마트스토어 빠른정산(선정산) 이자·수수료 세무 처리 — 전액 손금)</li>
+            <li>조달 금리·카드 유예 — 3일차 가이드(소진공 2026년 4분기 정책자금 기준금리 4.12%·일반경영안정 4.72%·인터넷은행 5.94~7.54%·금감원 개인사업자대출 평균 5.43%·저축은행 14.82~16.89%·카드론 14.20~14.47%)와 4일차 가이드(신한 법인 결제일 15일=최대 45일·하나 개인사업자 23일=최대 53일, 2026년 하반기 우대수수료율 0.40~1.45%)에서 확인한 수치를 그대로 인용했습니다.</li>
+          </ul>
+          <p>참고로 이 글의 모든 계산 예시는 <strong>1인 개인사업자(전자상거래 소매업)</strong>가 스마트스토어·쿠팡·오픈마켓을 운영하는 구조를 가정했고, 결제일·배송일·자동 구매확정일·수수료율(6%)·매입원가율(60%)·재고일수(30·45일)는 예시 값입니다. 실제 빠른정산 자격과 선정산 요율·한도는 계정·계약·시점에 따라 달라질 수 있으므로 신청·계약·신고 전에 스마트스토어센터·쿠팡 Wing·금융사·세무사에게 확인하세요. 관련 글로 <a href="business-loan-policy-fund-margin.html">소상공인 정책자금·사업자 대출 사입 레버리지</a>, <a href="business-card-vs-cash-sourcing-tax.html">사업자 신용카드 사입 vs 현금결제</a>, <a href="3pl-fulfillment-vs-rocket-growth-cost.html">3PL 물류대행 vs 쿠팡 로켓그로스 비용</a>, <a href="ebay-global-resell-payoneer-fx.html">해외 판매·역직구 외화정산</a>, <a href="simple-vs-general-taxpayer-vat.html">간이과세자 vs 일반과세자 부가가치세 손익 분기점</a>, <a href="ecommerce-income-tax-saving-2027.html">1인 온라인 사업자 종합소득세·절세 체크리스트</a>, <a href="../guide.html">마켓별 수수료 가이드</a>가 있습니다.</p>
+          <p style="margin-top:16px"><a class="btn btn-primary" href="../index.html#calculator">계산기로 돌아가 내 마진 계산하기 →</a></p>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="logo" href="../index.html">
+            <span class="logo-mark" aria-hidden="true">₩</span>
+            <span class="logo-text"><small>PlanRoad Tools</small><b>셀러 마진 계산기</b></span>
+          </a>
+          <p>리셀러·스마트스토어·디지털 셀러가 수수료와 세금을 빼고 실제 남는 돈을 바로 확인할 수 있도록 만든 무료 계산 도구입니다.</p>
+          <p class="footer-disclaimer">이 사이트는 쿠팡, 네이버, 오늘의집, 크림(KREAM), 번개장터, Gumroad, Etsy, eBay, Adobe Stock, Payoneer, 콜로세움, 파스토, 품고와 제휴하거나 후원받지 않은 독립 도구입니다. 모든 상표는 각 권리자에게 있습니다. 계산 결과와 가이드 내용은 참고용 정보이며 법적·세무적 조언이 아닙니다.</p>
+        </div>
+        <div>
+          <h3>메뉴</h3>
+          <ul class="footer-links">
+            <li><a href="../index.html#calculator">마진 계산기</a></li>
+            <li><a href="../index.html#compare">마켓별 비교</a></li>
+            <li><a href="../guide.html">수수료 가이드</a></li>
+            <li><a href="../index.html#faq">자주 묻는 질문</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>사이트 정보</h3>
+          <ul class="footer-links">
+            <li><a href="../about.html">서비스 소개</a></li>
+            <li><a href="../contact.html">문의하기</a></li>
+            <li><a href="../privacy.html">개인정보처리방침</a></li>
+            <li><a href="../terms.html">이용약관</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-info" style="margin-top:22px">
+        <strong>운영</strong> 씨탑 · 대표 최민준 · 사업자등록번호 619-05-11117 · 통신판매업 신고 2024-고양일산서-1197<br>
+        <strong>사업장</strong> 경기도 고양시 일산서구 산현로15, 5층 502호-B05호 · <strong>이메일</strong> <a href="mailto:contact@byulun.com">contact@byulun.com</a>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 PlanRoad Tools. All rights reserved.</span>
+        <span>정산 기준일: 2026-12-25 · 스마트스토어 고객센터 빠른정산·자동 구매확정 도움말·쿠팡 셀러월렛·KB셀러론·핀테크 공개 요금·공정위 보도자료·부가가치세법·소득세법 확인 기준</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
