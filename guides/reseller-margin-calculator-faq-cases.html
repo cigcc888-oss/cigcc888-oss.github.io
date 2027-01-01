@@ -1,0 +1,1268 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>실전 셀러 마진·세후 순이익 시뮬레이션 사례 5선 — 리셀러 마진 계산기 실전 FAQ 총정리 (2027년 기준) | PlanRoad Tools</title>
+  <meta name="description" content="부업 간이과세자(연 3,600만)부터 1인 위탁·사입(1.8억), 쿠팡 로켓그로스·3PL(4.8억), 중국 사입(3억), eBay US·Gumroad 디지털(월 $5,000)까지 5개 셀러 구조를 매출→수수료→원가·물류→반품 충당→광고→고정비→부가세→종합소득세·지방세→지역 건보료·장기요양(2027년 13.90%)→세후 가처분 순이익까지 워터폴로 계산한 2027년 완결 가이드. 노란우산·IRP 절세 전후 비교, 반품안심케어·로켓그로스 세이버 손익분기, 한중 FTA 관세, 영세율 환급, 환율 ±5% 민감도, 종합 FAQ 12문항, 2027년 세무 일정표·체크리스트를 담았습니다.">
+  <meta name="keywords" content="리셀러 마진 계산기, 셀러 마진 계산, 세후 순이익, 순마진율, 워터폴 계산, 간이과세자 부가세, 스마트스토어 Npay 수수료, 쿠팡 로켓그로스 수수료, 3PL 물류비, 중국 사입 총착지가, 한중 FTA 관세, KC 인증, eBay 수수료 13.6%, Payoneer 수수료, Gumroad 수수료, 영세율 부가세 환급, 종합소득세 8구간, 노란우산 소득공제 600만, IRP 세액공제 900만, 지역 건강보험료 7.19%, 장기요양 13.90%, 2027년 최저임금 10700원, 반품 손실 충당금, 반품안심케어, 로켓그로스 세이버 99000원, 환율 민감도, 2027-01-25 부가세, 2027-05-31 종합소득세">
+  <meta name="author" content="PlanRoad Tools">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#0f766e">
+  <link rel="canonical" href="https://cigcc888-oss.github.io/guides/reseller-margin-calculator-faq-cases.html">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="PlanRoad Tools">
+  <meta property="og:title" content="실전 셀러 마진·세후 순이익 시뮬레이션 사례 5선 — 리셀러 마진 계산기 실전 FAQ 총정리 (2027년 기준)">
+  <meta property="og:description" content="명목 마진 50%가 세후 20.3%로 남는 이유를 5개 사례로 끝까지 계산했습니다. 부업 간이(연 3,600만) 세후 9,953,031원·27.65%, 1인 위탁·사입(1.8억) 36,538,909원·20.30%, 로켓그로스·3PL(4.8억) 96,477,055원·20.10%, 중국 사입(3억) 75,090,801원·25.03%, eBay+디지털(월 $5,000) 29,021,481원·36.10%.">
+  <meta property="og:url" content="https://cigcc888-oss.github.io/guides/reseller-margin-calculator-faq-cases.html">
+  <meta property="og:image" content="https://cigcc888-oss.github.io/assets/og-ko.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="PlanRoad Tools 실전 셀러 마진·세후 순이익 시뮬레이션 사례 5선 가이드">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="실전 셀러 마진·세후 순이익 시뮬레이션 사례 5선 — 리셀러 마진 계산기 실전 FAQ 총정리 (2027년 기준) — PlanRoad Tools">
+  <meta name="twitter:description" content="매출 100원당 어디로 얼마가 빠지는지, 5개 셀러 구조를 워터폴로 계산. 2027년 장기요양 13.90%·최저임금 10,700원 반영, 노란우산·IRP 절세 전후, 로켓그로스 세이버 53건 손익분기, 한중 FTA·영세율 환급, 환율 ±5% 민감도, FAQ 12문항.">
+  <meta name="twitter:image" content="https://cigcc888-oss.github.io/assets/og-ko.png">
+  <meta name="twitter:image:alt" content="PlanRoad Tools 실전 셀러 마진 시뮬레이션 5선 가이드">
+
+  <meta name="google-adsense-account" content="ca-pub-6139395021940745">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6139395021940745" crossorigin="anonymous"></script>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://cigcc888-oss.github.io/guides/reseller-margin-calculator-faq-cases.html#article",
+      "headline": "실전 셀러 마진·세후 순이익 시뮬레이션 사례 5선 — 리셀러 마진 계산기 실전 FAQ 총정리 (2027년 기준)",
+      "description": "부업 간이과세자(연 3,600만)부터 1인 위탁·사입(1.8억), 쿠팡 로켓그로스·3PL(4.8억), 중국 사입(3억), eBay US·Gumroad 디지털(월 $5,000)까지 5개 셀러 구조를 매출→수수료→원가·물류→반품 충당→광고→고정비→부가세→종합소득세·지방세→지역 건보료·장기요양(2027년 13.90%)→세후 가처분 순이익까지 워터폴로 계산한 2027년 완결 가이드. 노란우산·IRP 절세 전후 비교, 반품안심케어·로켓그로스 세이버 손익분기, 한중 FTA 관세, 영세율 환급, 환율 ±5% 민감도, 종합 FAQ 12문항, 2027년 세무 일정표·체크리스트를 담았습니다.",
+      "datePublished": "2027-01-01",
+      "dateModified": "2027-01-01",
+      "inLanguage": "ko-KR",
+      "author": {
+        "@type": "Organization",
+        "name": "PlanRoad Tools",
+        "url": "https://cigcc888-oss.github.io/"
+      },
+      "publisher": {
+        "@id": "https://cigcc888-oss.github.io/#organization"
+      },
+      "mainEntityOfPage": "https://cigcc888-oss.github.io/guides/reseller-margin-calculator-faq-cases.html",
+      "articleSection": "종합·사례",
+      "keywords": "리셀러 마진 계산기, 셀러 마진 계산, 세후 순이익, 순마진율, 워터폴 계산, 간이과세자 부가세, 스마트스토어 Npay 수수료, 쿠팡 로켓그로스 수수료, 3PL 물류비, 중국 사입 총착지가, 한중 FTA 관세, KC 인증, eBay 수수료 13.6%, Payoneer 수수료, Gumroad 수수료, 영세율 부가세 환급, 종합소득세 8구간, 노란우산 소득공제 600만, IRP 세액공제 900만, 지역 건강보험료 7.19%, 장기요양 13.90%, 2027년 최저임금 10700원, 반품 손실 충당금, 반품안심케어, 로켓그로스 세이버 99000원, 환율 민감도, 2027-01-25 부가세, 2027-05-31 종합소득세"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "홈",
+          "item": "https://cigcc888-oss.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "수수료 가이드",
+          "item": "https://cigcc888-oss.github.io/guide.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "실전 마진 시뮬레이션 5선·FAQ 총정리",
+          "item": "https://cigcc888-oss.github.io/guides/reseller-margin-calculator-faq-cases.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="../index.html" aria-label="PlanRoad Tools 홈">
+        <span class="logo-mark" aria-hidden="true">₩</span>
+        <span class="logo-text"><small>PlanRoad Tools</small><b>셀러 마진 계산기</b></span>
+      </a>
+      <nav class="site-nav" aria-label="주요 메뉴">
+        <a href="../index.html#calculator">계산기</a>
+        <a href="../index.html#compare">마켓 비교</a>
+        <a href="../guide.html" class="is-current" aria-current="page">수수료 가이드</a>
+        <a href="../index.html#faq">FAQ</a>
+        <a href="../about.html">소개</a>
+        <a href="../contact.html">문의</a>
+      </nav>
+      <span class="lang-switch" aria-label="언어">
+        <a href="reseller-margin-calculator-faq-cases.html" class="is-current" aria-current="page" hreflang="ko" lang="ko">KO</a><a href="../en/index.html" hreflang="en" lang="en">EN</a>
+      </span>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="위치"><a href="../index.html">홈</a><span>›</span><a href="../guide.html">수수료 가이드</a><span>›</span>실전 마진 시뮬레이션 5선·FAQ 총정리</nav>
+        <h1>실전 셀러 마진·세후 순이익 시뮬레이션 사례 5선과 리셀러 마진 계산기 실전 FAQ 총정리</h1>
+        <p>“명목 마진 50%인데 통장에는 왜 20%만 남지?” 이 질문에 숫자로 끝까지 답하는 <strong>2주 시리즈의 완결편</strong>입니다. 매출 3,600만 원 부업 간이과세자부터 연 4억 8,000만 원 로켓그로스·3PL 셀러, 월 $5,000 해외·디지털 복합 셀러까지 <strong>5개 사례</strong>를 놓고, 결제금액에서 수수료·원가·물류·반품 충당금·광고비·고정비·부가세·종합소득세·지방소득세·지역 건강보험료·장기요양(2027년 <strong>13.90%</strong>)을 차례로 빼 <strong>최종 세후 가처분 순이익과 실제 순마진율(%)</strong>까지 계산했습니다. 사례별 워터폴 표, 노란우산·IRP 절세 전·후 비교, 로켓그로스 세이버·안심케어 손익분기, 한중 FTA·영세율 환급, 환율 ±5% 민감도와 <strong>종합 FAQ 12문항</strong>, 2027년 세무 일정표·체크리스트를 한 편에 담았습니다.</p>
+        <p class="page-meta">기준일 2027-01-01 · 2027년 최저임금 10,700원(고용노동부고시 제2026-60호) · 건강보험료율 7.19% 동결(건정심 2026-09-08) · 장기요양보험료율 13.90%(대통령령 제37003호, 2026-12-29 공포·2027-01-01 시행) · 지역 월 보험료 상한 4,715,790원·하한 20,160원(보건복지부고시 제2026-280호) · 2026년 2기 부가세 확정신고 2027-01-25(월) · 2026년 귀속 종합소득세 2027-05-01(토)~05-31(월)(성실신고 2027-06-30(수)) · 2027년 1기 부가세 2027-07-26(월)</p>
+      </div>
+    </section>
+
+    <div class="container prose-layout">
+      <aside class="prose-aside">
+        <nav class="toc" aria-label="목차">
+          <h2>목차</h2>
+          <ol>
+            <li><a href="#numbers">한눈에 보기 — 2027년 핵심 숫자와 5개 사례 요약</a></li>
+            <li><a href="#structure">공통 계산 구조 — 워터폴 12단계와 세금 순서</a></li>
+            <li><a href="#case1">사례 1 — 부업·초기 간이과세자 (월 300만)</a></li>
+            <li><a href="#case2">사례 2 — 1인 국내 위탁·사입 셀러 (월 1,500만)</a></li>
+            <li><a href="#case3">사례 3 — 쿠팡 로켓그로스·3PL 병행 (월 4,000만)</a></li>
+            <li><a href="#case4">사례 4 — 해외 사입(중국) 국내 판매 (월 2,500만)</a></li>
+            <li><a href="#case5">사례 5 — eBay US·디지털 복합 (월 $5,000)</a></li>
+            <li><a href="#compare">5개 사례 종합 비교 — 매출 100원당 구조</a></li>
+            <li><a href="#faq">리셀러 마진 계산기 종합 FAQ 12문항</a></li>
+            <li><a href="#calendar">2027년 세무 일정표와 신고 전 체크리스트</a></li>
+            <li><a href="#sources">기준일과 출처 — 시리즈 1~13편 안내</a></li>
+          </ol>
+        </nav>
+      </aside>
+
+      <article class="prose">
+        <div class="callout">
+          <strong>먼저 안내드릴 점</strong> — 이 글은 2027년 1월 1일까지 공개된 법령·고시·플랫폼 공식 안내를 바탕으로 정리한 일반 정보이며 법적·세무적 조언이 아닙니다. 5개 사례의 원가율·반품률·광고비·투입시간·임차료·이자율·환율은 <strong>계산을 위한 가정</strong>이고, 세율(종합소득세 8구간 6~45%, 지방소득세 10%)·건보료율(7.19%)·장기요양(13.90%)·최저임금(10,700원)·노란우산 한도(600/500/400/200만 원)·IRP 세액공제(900만 원, 15%/12%)는 <strong>2027년 1월 1일 기준 확정치</strong>입니다. 공개 화면에서 확인되지 않는 값(안심케어 이용료, 로켓그로스 2027-02 이후 요금 등)은 ‘가정/미발표’로 표시했습니다. 실제 값은 본인 판매자센터와 장부로 바꿔 넣으세요. 계산은 <a href="../index.html#calculator">마진 계산기</a>에서 바로 해 볼 수 있습니다.
+        </div>
+        <!-- ============ 1. 한눈에 보기 ============ -->
+        <section class="prose-section" id="numbers">
+          <h2>1. 한눈에 보기 — 2027년 1월 1일 기준 핵심 숫자와 5개 사례 요약</h2>
+          <p>이 시리즈의 마지막 편은 <strong>숫자를 실제 통장 잔고까지 끝까지 따라가는 글</strong>입니다. 앞선 13편에서 따로따로 다룬 수수료·부가세·종합소득세·노란우산·건강보험료·물류비·반품 충당금·환율을 <strong>하나의 워터폴(waterfall)</strong>로 이어 붙여, 매출 3,600만 원 부업 셀러부터 연 4억 8,000만 원 로켓그로스 셀러, 월 $5,000 해외·디지털 복합 셀러까지 <strong>서로 다른 규모·과세유형·채널·리스크를 대표하는 5개 사례</strong>를 계산했습니다. 기준일은 <strong>2027년 1월 1일</strong>이며, 이날부터 시행되는 장기요양보험료율 13.90%(대통령령 제37003호, 2026-12-29 공포)와 2027년 최저임금 10,700원을 반영했습니다.</p>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>구분</th><th>2027년 1월 1일 기준값</th><th>근거·상태</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>최저임금</strong></td><td>시간급 <strong>10,700원</strong> · 일급 85,600원 · 월 환산 2,236,300원(209시간)</td><td>고용노동부고시 제2026-60호(2026-08-05), 2027-01-01 시행 — 확정</td></tr>
+                <tr><td><strong>건강보험료율</strong></td><td><strong>7.19%</strong> 동결(직장 근로자 3.595%) · 지역 재산점수당 211.5원 동결</td><td>건강보험정책심의위원회 2026-09-08 의결 — 확정</td></tr>
+                <tr><td><strong>장기요양보험료율</strong></td><td>건강보험료의 <strong>13.90%</strong>(소득 대비 0.9994%, 2026년 13.14%·0.9448%에서 인상)</td><td>노인장기요양보험법 시행령 <strong>대통령령 제37003호</strong>(2026-12-29 공포, 2027-01-01 시행) — 확정</td></tr>
+                <tr><td><strong>지역가입자 월 보험료 상·하한(2027)</strong></td><td>상한 <strong>4,715,790원</strong> · 하한 <strong>20,160원</strong>(직장 보수월액보험료 상한 9,431,580원)</td><td>보건복지부고시 <strong>제2026-280호</strong>(2026-12-28, 2027-01-01 시행) — 2026년(4,591,740원)에서 인상</td></tr>
+                <tr><td><strong>지역가입자 총부담률</strong></td><td>건강 7.19% + 장기요양 0.9994% = <strong>8.1894%</strong>(2026년 8.1348%)</td><td>소득월액 기준. 노란우산·IRP 납입액은 부과소득에서 차감되지 않음</td></tr>
+                <tr><td><strong>종합소득세</strong></td><td>8구간 <strong>6~45%</strong> + 누진공제(과표 1,400만 이하 6% · 5,000만 15% · 8,800만 24% · 1.5억 35% · 3억 38% · 5억 40% · 10억 42% · 초과 45%)</td><td>2026년 귀속(2027-05 신고) 그대로. 지방소득세 10% 별도 → 합산 6.6~49.5%</td></tr>
+                <tr><td><strong>기본공제</strong></td><td>본인 1인 <strong>150만 원</strong>(모든 사례 공통 적용)</td><td>소득세법 제50조. 부양가족 공제는 사례 단순화를 위해 제외</td></tr>
+                <tr><td><strong>노란우산 소득공제</strong></td><td>사업소득금액 4,000만 이하 <strong>600만</strong> · 6,000만 이하 500만 · 1억 이하 400만 · 1억 초과 <strong>200만 원</strong></td><td>조세특례제한법 제86조의3(2025년 납입분부터). 건보료 부과소득에서 차감 없음</td></tr>
+                <tr><td><strong>IRP·연금저축 세액공제</strong></td><td>연 <strong>900만 원</strong> 한도(연금저축 600 + IRP 300) · 종합소득금액 4,500만 이하 15%(지방 포함 16.5%) · 초과 12%(13.2%)</td><td>세액공제는 산출세액 한도 내. 2027-01-01 시행 청년 IRP 15% 확대는 청년 범위 시행령 미공포</td></tr>
+                <tr><td><strong>간이과세 기준</strong></td><td>직전 연도 공급대가 <strong>1억 400만 원 미만</strong> · 납부의무 면제 <strong>4,800만 원 미만</strong>(면제도 신고는 해야 함) · 소매(전자상거래) 부가가치율 15% · 매입 공제 0.5%</td><td>2027년에도 그대로. <strong>2억 원 상향안(의안 2222009·2224454)은 2026-12-31 기준 국회 심사 중 — 미확정</strong></td></tr>
+                <tr><td><strong>스마트스토어 수수료(모델)</strong></td><td>Npay 주문관리 <strong>영세 1.947%</strong> + 판매수수료 <strong>3%</strong> = <strong>4.947%</strong>(공급가액 기준). 연 매출 3억 이하가 영세 등급</td><td>2025-10-01 결제분부터. 1·13일차 가이드와 같은 기준(판매수수료 3%는 정산 기준)</td></tr>
+                <tr><td><strong>쿠팡·로켓그로스</strong></td><td>판매수수료 <strong>4~10.9%</strong>(패션 대분류 10.5%) · 서비스 이용료 월 <strong>55,000원</strong>(VAT 포함) · 소형 입출고 650원+배송 1,250원 · 세이버 월 <strong>99,000원</strong>(VAT 별도)</td><td>쿠팡 마켓플레이스 공식 안내(프로모션 최저가·VAT 별도). 6·13일차 가이드와 일관</td></tr>
+                <tr><td><strong>eBay US</strong></td><td>판매수수료 <strong>13.6%</strong> · 주문당 <strong>$0.40</strong> · 국제수수료 <strong>1.45%</strong> · 판매자 환전수수료 3.0%(리스팅·지급 통화 상이 시)</td><td>5일차 가이드 기준. VAT ID 제출 시 수수료 부가세 면제 전제(미제출 시 +10%)</td></tr>
+                <tr><td><strong>Payoneer·외화통장</strong></td><td>한국 계정 비현지 통화 인출 <strong>1.2~4%</strong>(모델 1.2%) · 연 계정 수수료 $29.95(연 수취 $6,000 미만) · 국내 은행 환전 스프레드 우대 시 0.097% + 수취 10,000원</td><td>Payoneer 공개 요금표(한국어 페이지)·국민은행 전신환 스프레드 0.97%의 90% 우대 가정</td></tr>
+                <tr><td><strong>Gumroad</strong></td><td>직접 판매 <strong>10% + $0.50</strong> + 카드 처리 2.9% + $0.30(건당 $150 기준 실효 <strong>13.43%</strong>) · Discover 유입 30%</td><td>Gumroad 공식 요금·도움말(직접 판매/디스커버리 구분)</td></tr>
+                <tr><td><strong>환율(예시)</strong></td><td>1,340원/USD · 관세 과세환율 1,338.48원/USD(2026-12-27 기준), 199.46원/CNY</td><td>9일차 가이드 과세환율. 실제 결제·통관일 환율로 교체</td></tr>
+                <tr><td><strong>2026년 2기 부가세</strong></td><td><strong>2027-01-25(월)</strong> — 개인 일반과세자 2026년 7~12월분, 간이과세자 2026년 1~12월분</td><td>국세기본법 제5조(토·일·공휴일이면 다음 날). 간이→일반 전환은 2027-07-01</td></tr>
+                <tr><td><strong>2026년 귀속 종합소득세</strong></td><td><strong>2027-05-01(토)~05-31(월)</strong> · 성실신고확인 <strong>2027-06-30(수)</strong></td><td>매출 3억 초과(도소매) 복식부기·성실신고 대상</td></tr>
+                <tr><td><strong>2027년 1기 부가세</strong></td><td><strong>2027-07-26(월)</strong>(7월 25일이 일요일)</td><td>8·13일차 가이드와 같은 기준</td></tr>
+                <tr><td><strong>2027-01-01 시행(근로·보험)</strong></td><td>국민연금 <strong>10%</strong>(근로자 5%) · 고용보험 실업급여 <strong>2.0%</strong>(근로자 1.0%) · 프리랜서 인적용역 원천징수 <strong>3.3%→2.2%</strong></td><td>국민연금법 부칙, 대통령령 제37053호(2026-12-31 공포) — 직원을 둔 사례 3에서 인건비 원가에 영향</td></tr>
+                <tr><td><strong>카드 매출 세액공제</strong></td><td>1.3% · 연 1,000만 원 <strong>2027-12-31까지 연장</strong>(2028년 1%·500만 원)</td><td>2026-12-22 공포 조세특례제한법 — 일반과세자 카드·현금영수증 매출분</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>1-1. 5개 사례 최종 결과 — 매출에서 세후 가처분까지</h3>
+          <p>다섯 사례 모두 <strong>같은 공통 가정</strong>(본인 기본공제 150만 원, 재산 과표 0, 노란우산·IRP는 각 사례별 한도 내 최적 납입, 부가세는 공급가액 기준 손익)으로 계산했습니다. 표의 '세후 순이익'은 사업소득금액에서 종합소득세·지방소득세와 지역 건강보험료·장기요양보험료를 뺀 금액이며, 노란우산·IRP는 별도 적립으로 따로 표시했습니다.</p>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>사례</th><th>연 매출</th><th>과세·채널</th><th>사업소득금액</th><th>종소세·지방</th><th>건보·장기요양</th><th>세후 순이익</th><th>실효 순마진율</th><th>시간당 실수익</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>1. 부업 간이</strong></td><td>3,600만 원</td><td>간이(납부면제)·스마트스토어</td><td>11,095,312원</td><td>233,640원</td><td>908,641원</td><td><strong>9,953,031원</strong></td><td><strong>27.65%</strong></td><td>13,824원(월 60h)</td></tr>
+                <tr><td><strong>2. 1인 위탁·사입</strong></td><td>1억 8,000만 원</td><td>일반·스마트스토어</td><td>43,281,310원</td><td>3,197,917원</td><td>3,544,484원</td><td><strong>36,538,909원</strong></td><td><strong>20.30%</strong></td><td>20,299원(월 150h)</td></tr>
+                <tr><td><strong>3. 로켓그로스·3PL</strong></td><td>4억 8,000만 원</td><td>일반·쿠팡+3PL</td><td>144,356,975원</td><td>36,057,935원</td><td>11,821,985원</td><td><strong>96,477,055원</strong></td><td><strong>20.10%</strong></td><td>40,199원(월 200h)</td></tr>
+                <tr><td><strong>4. 중국 사입</strong></td><td>3억 원</td><td>일반·스마트스토어</td><td>104,240,643원</td><td>20,613,148원</td><td>8,536,694원</td><td><strong>75,090,801원</strong></td><td><strong>25.03%</strong></td><td>46,932원(월 133h)</td></tr>
+                <tr><td><strong>5. eBay+디지털</strong></td><td>8,040만 원($60,000)</td><td>일반·eBay US+Gumroad</td><td>33,080,317원</td><td>1,349,753원</td><td>2,709,083원</td><td><strong>29,021,481원</strong></td><td><strong>36.10%</strong></td><td>48,369원(월 50h)</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>사례</th><th>사업소득 대비 (세금+건보) 부담률</th><th>노란우산·IRP 적립</th><th>적립 후 현금 가처분</th><th>최저시급(10,700원) 대비 시간당 배수</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>1. 부업 간이</td><td>10.29%(1,142,281원)</td><td>0원</td><td>9,953,031원</td><td>1.29배</td></tr>
+                <tr><td>2. 1인 위탁·사입</td><td>15.58%(6,742,401원)</td><td>1,400만 원(노란 500 + IRP 900)</td><td>22,538,909원</td><td>1.90배</td></tr>
+                <tr><td>3. 로켓그로스·3PL</td><td><strong>33.17%</strong>(47,879,920원)</td><td>1,100만 원(노란 200 + IRP 900)</td><td>85,477,055원</td><td>3.76배</td></tr>
+                <tr><td>4. 중국 사입</td><td>27.96%(29,149,842원)</td><td>1,100만 원(노란 200 + IRP 900)</td><td>64,090,801원</td><td>4.39배</td></tr>
+                <tr><td>5. eBay+디지털</td><td>12.27%(4,058,836원)</td><td>1,500만 원(노란 600 + IRP 900)</td><td>14,021,481원</td><td>4.52배</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="callout">
+            <strong>세 표에서 바로 읽히는 것</strong> — ① <strong>매출 규모와 순마진율은 반대로 움직인다</strong>: 사례 3(연 4.8억)의 순마진율 20.10%는 사례 2(연 1.8억)의 20.30%보다 낮다. 수수료·물류·ERP·임차·이자·세금이 매출보다 빠르게 붙기 때문이다. ② <strong>세금+건보 부담률은 사례 3에서 33.17%</strong>로 뛴다(종합소득세 35% 구간 + 지방세 10% + 건보·장기 8.1894%). ③ 반대로 <strong>사례 5는 부담률 12.27%</strong>인데, 디지털 매출 $18,000이 원가·배송 없이 사업소득의 62%를 만들기 때문이다. ④ <strong>시간당 실수익</strong>이 가장 높은 것도 사례 5(48,369원)다.
+          </div>
+        </section>
+        <!-- ============ 2. 공통 계산 구조 ============ -->
+        <section class="prose-section" id="structure">
+          <h2>2. 공통 계산 구조 — 워터폴 12단계와 세금 계산 순서</h2>
+          <p>사례가 달라도 계산 순서는 같습니다. 첫 줄은 <strong>고객이 결제한 금액(결제금액·공급대가)</strong>이고, 마지막 줄은 <strong>세금과 4대 보험을 모두 내고 손에 남는 돈(세후 가처분)</strong>입니다. 중간에 한 줄이라도 건너뛰면 “마진 30%인데 왜 통장에 안 남지”가 됩니다. 부가세 과세유형 선택은 <a href="simple-vs-general-taxpayer-vat.html">1일차 가이드</a>, 종합소득세 8구간·필요경비·절세 구조는 <a href="ecommerce-income-tax-saving-2027.html">2일차 가이드</a>에서 자세히 다뤘습니다.</p>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>단계</th><th>무엇을 빼는가</th><th>공식·기준</th><th>자주 하는 실수</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>①</td><td>매출(결제금액)</td><td>판매가 × 판매 수량. 배송비를 따로 받았다면 합산</td><td>정산금을 매출로 착각 → 수수료·반품을 이중 차감</td></tr>
+                <tr><td>②</td><td>부가가치세(일반과세)</td><td>공급가액 = 결제금액 ÷ 1.1, 매출세액 = 공급가액 × 10%</td><td>결제금액 × 10%를 매출세액으로 계산(110,000원의 부가세는 11,000원이 아니라 10,000원)</td></tr>
+                <tr><td>③</td><td>마켓·PG 수수료</td><td>스마트스토어 4.947%(Npay 영세 1.947% + 판매수수료 3%, 공급가액 기준) · 쿠팡 4~10.9% · eBay 13.6%+1.45%+$0.40 · Gumroad 실효 13.43%</td><td>판매수수료만 빼고 Npay 주문관리·결제·환전·인출 수수료 누락</td></tr>
+                <tr><td>④</td><td>원가(사입가·총착지가)</td><td>국내 사입가 또는 해외 총착지가(CIF+관세+물류·통관+결제수수료+KC 상각)</td><td>수입 부가세를 원가에 넣음(일반과세자는 매입세액 공제로 환원)</td></tr>
+                <tr><td>⑤</td><td>배송·포장</td><td>출고 택배 3,000원(VAT 포함 → 공급가액 2,727.27원) · 포장재 400원(→363.64원)</td><td>무료배송 상품에서 택배비를 빼먹음</td></tr>
+                <tr><td>⑥</td><td>반품 충당금</td><td>반품률 r × 반품 1건 손실 L. L = 왕복 택배 + 포장 + 검수·CS 인건비(11분, 1,961.67원) + 광고비 매몰 + 재판매 불가 원가 − 고객 부담 반품비 순액</td><td>반품률 0%로 계산하거나 왕복 택배비만 반영</td></tr>
+                <tr><td>⑦</td><td>광고비</td><td>실제 집행액. ROAS = 광고 귀속 매출 ÷ 광고비</td><td>광고비를 변동비로 보고 손익분기 ROAS를 계산하지 않음</td></tr>
+                <tr><td>⑧</td><td>고정비·SaaS·보험·이자</td><td>ERP 구독료, PL·화재보험, 임차료, 통신·소모품, 정책자금 이자</td><td>연 단위로 환산하지 않고 월 금액을 연 매출과 비교</td></tr>
+                <tr><td>⑨</td><td>사업소득금액</td><td>② − (③~⑧). 간이과세자는 총수입금액 − 필요경비(장부) 또는 단순경비율 추계</td><td>노란우산·IRP 납입을 사업 필요경비로 처리(둘 다 필요경비 아님)</td></tr>
+                <tr><td>⑩</td><td>종합소득세·지방소득세</td><td>과세표준 = 사업소득금액 − 기본공제 150만 − 노란우산 소득공제 → 8구간 세율(6~45%) → IRP·연금저축 세액공제(15%/12%) → 지방소득세 10%</td><td>노란우산 소득공제 구간(600/500/400/200만)을 소득과 무관하게 600만으로 적용</td></tr>
+                <tr><td>⑪</td><td>지역 건강보험료·장기요양</td><td>부과소득 = 사업소득금액(소득공제 전) ÷ 12 × 7.19% + 재산점수 × 211.5원 → 장기요양 = 건보료 × <strong>13.90%</strong>(2027)</td><td>종합소득세 과표(공제 후)로 건보료 계산. 노란우산·IRP 납입액은 차감되지 않음</td></tr>
+                <tr><td>⑫</td><td>세후 가처분</td><td>사업소득금액 − ⑩ − ⑪. 노란우산·IRP 납입액은 별도 적립으로 분리</td><td>적립금을 비용으로 빼서 순자산 증가를 과소 표시</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>2-1. 세금 계산 순서 — 과세표준과 부과소득은 다르다</h3>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>구분</th><th>계산식</th><th>이 글의 예(사례 2)</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>사업소득금액</td><td>공급가액 − 필요경비(③~⑧)</td><td>163,636,364 − 120,355,053 = <strong>43,281,310원</strong></td></tr>
+                <tr><td>종합소득 과세표준</td><td>사업소득금액 − 기본공제 150만 − 노란우산 소득공제 500만</td><td>43,281,310 − 1,500,000 − 5,000,000 = <strong>36,781,310원</strong></td></tr>
+                <tr><td>산출세액</td><td>과세표준 × 15% − 누진공제 1,260,000원(1,400만 초과~5,000만 이하)</td><td>4,257,197원</td></tr>
+                <tr><td>세액공제</td><td>IRP·연금저축 900만 × 15% = 1,350,000원(종합소득금액 4,500만 이하)</td><td>−1,350,000원</td></tr>
+                <tr><td>종합소득세 + 지방소득세</td><td>(산출세액 − 세액공제) × 1.1</td><td>2,907,197 + 290,720 = <strong>3,197,917원</strong></td></tr>
+                <tr><td>건강보험료 부과소득</td><td><strong>사업소득금액 그대로</strong>(노란우산·기본공제 차감 없음) ÷ 12 = 소득월액</td><td>43,281,310 ÷ 12 = 3,606,776원</td></tr>
+                <tr><td>월 건강보험료</td><td>소득월액 × 7.19% + 재산점수 × 211.5원(재산 0 가정)</td><td>259,327원</td></tr>
+                <tr><td>월 장기요양보험료</td><td>월 건강보험료 × <strong>13.90%</strong>(2027-01-01 시행)</td><td>36,046원 → 월 합 295,374원, <strong>연 3,544,484원</strong></td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>2-2. 공통 가정 — 사례 간 비교가 가능하도록 고정한 값</h3>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>항목</th><th>가정값</th><th>근거·메모</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>스마트스토어 수수료</td><td>공급가액의 <strong>4.947%</strong>(Npay 영세 1.947% + 판매수수료 3%)</td><td>연 매출 3억 이하 영세 등급. Npay는 결제금액 기준·판매수수료는 공급가액 기준이라 정확히는 사례 1처럼 결제금액 1.947% + 공급가액 3%로 나눠 계산</td></tr>
+                <tr><td>출고 택배비</td><td>3,000원(VAT 포함) → 필요경비 <strong>2,727.27원</strong></td><td><a href="return-rate-hidden-cost-reseller.html">13일차 가이드</a>와 동일</td></tr>
+                <tr><td>포장재</td><td>400원(→ <strong>363.64원</strong>)</td><td>박스·완충재·라벨</td></tr>
+                <tr><td>검수·CS 인건비</td><td>11분 × 10,700원 ÷ 60 = <strong>1,961.67원</strong></td><td>검수·재포장 6분 + CS 5분. 2027년 최저임금 기준, 본인 인건비 기회비용</td></tr>
+                <tr><td>폐기 처리비</td><td>300원(→ 272.73원)</td><td>재판매 불가분 처리</td></tr>
+                <tr><td>반품 1건 손실 L</td><td>왕복 택배(2,727.27×2) + 포장 363.64 + 인건비 1,961.67 + 광고비 매몰(광고비÷주문수) + 재판매 불가율 × (원가 + 폐기 272.73) − 고객 귀책 70% × 반품비 수납 순액(5,348.35)</td><td><a href="return-rate-hidden-cost-reseller.html">13일차 반품 손실 모델</a>의 단순화. 고객이 낸 반품비 6,000원도 Npay 1.947%(116.82원)를 뗀 5,348.35원만 들어옴</td></tr>
+                <tr><td>안심케어 이용료</td><td>건당 150원(가정) · 보상 반품 편도 4,000원</td><td>공식 이용료는 카테고리별·비공개. 보상 한도는 주문당 8,000원</td></tr>
+                <tr><td>지역 건보 재산</td><td>재산 과표 0(무주택·임차 가정)</td><td>재산이 있으면 재산등급 점수 × 211.5원이 월 보험료에 가산됨</td></tr>
+                <tr><td>부양가족 공제·자녀 세액공제</td><td>0원(본인 기본공제 150만 원만)</td><td>사례를 단순하게 유지. 실제 신고에서는 추가 공제 가능</td></tr>
+                <tr><td>노란우산·IRP 납입</td><td>사례 1은 0원(현금 여력 우선), 사례 2~5는 한도 내 최대</td><td>노란우산은 소득 구간별 600/500/400/200만, IRP·연금저축은 900만 한도</td></tr>
+                <tr><td>부가세 손익 처리</td><td>일반과세자는 <strong>공급가액 기준</strong>으로 손익 계산, 부가세는 아래 2-3에서 별도 정산</td><td>부가세는 손익 항목이 아니라 통과 항목(수금한 부가세를 납부)</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>2-3. 부가세는 '비용'이 아니라 통과 항목 — 사례별 정산표</h3>
+          <p>일반과세자는 고객에게 받은 매출세액에서 사입·물류·광고 등에 붙은 매입세액을 빼고 차액만 납부합니다. 그래서 위 워터폴의 매출은 공급가액이고, 부가세는 아래 표처럼 별도로 정산됩니다. 이 차액은 <strong>손익에는 이미 반영되지 않았으므로</strong> 워터폴에서 다시 빼면 이중 차감이 됩니다. 간이과세자는 매출세액을 따로 받지 않는 대신 공급대가 × 부가가치율 15% × 10%를 내며, 사례 1은 납부면제 구간(공급대가 4,800만 원 미만)이라 0원입니다.</p>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>사례</th><th>과세유형</th><th>매출세액</th><th>매입세액</th><th>납부세액(또는 환급)</th><th>신고·납부 기한</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>1. 부업 간이</td><td>간이(납부면제)</td><td>0원</td><td>매입 공제 0.5%(면제로 실익 없음)</td><td><strong>0원</strong>(과세였다면 540,000원)</td><td>2027-01-25(월)</td></tr>
+                <tr><td>2. 1인 위탁·사입</td><td>일반과세</td><td>16,363,636원</td><td>11,702,236원</td><td><strong>4,661,400원</strong></td><td>2027-01-25(월) / 2027-07-26(월)</td></tr>
+                <tr><td>3. 로켓그로스·3PL</td><td>일반과세</td><td>43,636,364원</td><td>27,774,601원</td><td><strong>15,861,763원</strong></td><td>2027-01-25(월) / 2027-07-26(월)</td></tr>
+                <tr><td>4. 중국 사입</td><td>일반과세</td><td>27,272,727원</td><td>15,583,387원(수입부가세 9,179,296 포함)</td><td><strong>11,689,341원</strong></td><td>2027-01-25(월) / 2027-07-26(월)</td></tr>
+                <tr><td>5. eBay+디지털</td><td>일반과세(영세율)</td><td>0원(수출 영세율)</td><td>204,545원</td><td><strong>204,545원 환급</strong></td><td>2027-01-25(월) / 2027-07-26(월)</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="page-meta">※ 매입세액은 세금계산서·수입세금계산서를 정상 수취한 항목(원가·택배·포장·광고·플랫폼 수수료·물류비·ERP·임차·소모품, 사례 4는 수입부가세 포함)만 반영했습니다. 보험료·이자·인건비·폐기 손실처럼 면세이거나 증빙이 없는 항목은 제외했고, 신고기한은 2026년 2기·2027년 1기 기준입니다.</p>
+          <div class="callout warn">
+            <strong>부가세를 워터폴에서 또 빼지 마세요</strong> — “매출 4억 8,000만 원인데 부가세 1,586만 원도 나가니 1,500만 원 더 손해”가 아닙니다. 그 1,586만 원은 고객이 이미 부가세로 얹어 낸 돈(매출세액 4,363만 원)에서 매입세액 2,777만 원을 뺀 것입니다. 반대로 간이과세자는 1,000만 원 매출에 부가세가 15,000원뿐이지만, <strong>매입세액을 공제받지 못하고(0.5%만)</strong> 거래처가 일반과세자일 때 세금계산서 발급이 어려워 B2B 판매가 막힙니다. 어느 쪽이 유리한지는 <a href="simple-vs-general-taxpayer-vat.html">1일차 가이드</a>의 손익분기(매입 비율 88.36%)로 판단합니다.
+          </div>
+        </section>
+
+        <div class="ad-slot" role="complementary" aria-label="광고 영역">
+          <span>광고 영역 · Google AdSense (가이드 본문 중단)</span>
+        </div>
+        <!-- ============ 3. 사례 1 ============ -->
+        <section class="prose-section" id="case1">
+          <h2>3. 사례 1 — 부업·초기 간이과세자 (스마트스토어, 월 매출 300만 원 / 연 3,600만 원)</h2>
+          <p>첫 사례는 <strong>퇴근 후 하루 3시간, 월 150건</strong>을 파는 부업 셀러입니다. 연 공급대가 3,600만 원은 간이과세 <strong>납부의무 면제 기준(4,800만 원)</strong> 아래라 부가가치세는 0원이고, 소득금액이 6,000만 원 미만이라 <strong>단순경비율 추계신고</strong>를 쓸 수 있습니다. “부업이면 세금도 보험료도 없다”고 생각하기 쉬운 구간인데, 계산해 보면 <strong>연 908,641원의 지역 건강보험료</strong>가 붙고 <strong>시간당 실수익은 13,824원</strong>으로 최저시급(10,700원)의 1.29배에 그칩니다.</p>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>항목</th><th>설정값</th><th>비고</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>채널</td><td>스마트스토어 단일</td><td>Npay 주문관리 영세 1.947% + 판매수수료 3%</td></tr>
+                <tr><td>평균 판매가·수량</td><td>20,000원(무료배송) × 연 1,800건(월 150건)</td><td>연 결제금액 36,000,000원, 공급대가 3,600만 원</td></tr>
+                <tr><td>과세유형</td><td>간이과세자(신규)</td><td>공급대가 4,800만 원 미만 → 납부면제, 신고 의무는 있음</td></tr>
+                <tr><td>원가율</td><td>결제금액의 40%</td><td>도매 사입(부가세 포함 지출 가정)</td></tr>
+                <tr><td>반품률·재판매율</td><td>5% · 80%</td><td>연 90건 반품</td></tr>
+                <tr><td>광고비·고정비</td><td>광고 월 100,000원 · 통신·소모품 월 50,000원</td><td>보관은 자택, 보험 미가입(의무 아님), SaaS 무료</td></tr>
+                <tr><td>투입 시간</td><td>월 60시간(하루 3시간 × 20일) = 연 720시간</td><td>시간당 실수익 계산 기준</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>3-1. 워터폴 — 매출 36,000,000원에서 세후 9,953,031원까지</h3>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>단계</th><th>항목</th><th>계산</th><th>금액</th><th>매출 대비</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>①</td><td><strong>매출(결제금액)</strong></td><td>20,000원 × 1,800건</td><td><strong>36,000,000원</strong></td><td>100.00%</td></tr>
+                <tr><td>②</td><td>Npay 주문관리 수수료</td><td>36,000,000 × 1.947%</td><td>−700,920원</td><td>1.95%</td></tr>
+                <tr><td>③</td><td>판매수수료</td><td>공급가액 32,727,273 × 3%</td><td>−981,818원</td><td>2.73%</td></tr>
+                <tr><td>④</td><td>원가</td><td>36,000,000 × 40%</td><td>−14,400,000원</td><td>40.00%</td></tr>
+                <tr><td>⑤</td><td>출고 택배비</td><td>3,000원 × 1,800건</td><td>−5,400,000원</td><td>15.00%</td></tr>
+                <tr><td>⑥</td><td>포장재</td><td>400원 × 1,800건</td><td>−720,000원</td><td>2.00%</td></tr>
+                <tr><td>⑦</td><td>반품 충당금</td><td>5% × 1,800건 = 90건 × 10,021.67원</td><td>−901,950원</td><td>2.51%</td></tr>
+                <tr><td>⑧</td><td>광고비</td><td>월 100,000원 × 12</td><td>−1,200,000원</td><td>3.33%</td></tr>
+                <tr><td>⑨</td><td>고정비(통신·소모품)</td><td>월 50,000원 × 12</td><td>−600,000원</td><td>1.67%</td></tr>
+                <tr><td>⑩</td><td><strong>사업소득금액</strong></td><td>① − (②~⑨)</td><td><strong>11,095,312원</strong></td><td>30.82%</td></tr>
+                <tr><td>⑪</td><td>부가가치세</td><td>간이과세·납부면제(공급대가 3,600만 &lt; 4,800만)</td><td>0원</td><td>0.00%</td></tr>
+                <tr><td>⑫</td><td>종합소득세·지방소득세</td><td>단순경비율 86% 추계 → 과표 3,540,000원 → 6% + 지방 10%</td><td>−233,640원</td><td>0.65%</td></tr>
+                <tr><td>⑬</td><td>지역 건강보험료·장기요양</td><td>소득월액 924,609원 × 7.19% → 장기요양 13.90%</td><td>−908,641원</td><td>2.52%</td></tr>
+                <tr><td>⑭</td><td><strong>최종 세후 가처분 순이익</strong></td><td>⑩ − ⑫ − ⑬</td><td><strong>9,953,031원</strong></td><td><strong>27.65%</strong></td></tr>
+                <tr><td>⑮</td><td>시간당 실수익</td><td>9,953,031원 ÷ 720시간</td><td><strong>13,824원/시간</strong></td><td>최저시급의 129.19%</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="page-meta">※ 간이과세자는 매입세액 공제가 0.5%뿐이므로 원가·택배·포장을 부가세 포함 지출액으로 반영했습니다. 수수료는 공식 부과 기준대로 Npay 1.947%는 결제금액, 판매수수료 3%는 공급가액에 적용했으며, <a href="return-rate-hidden-cost-reseller.html">13일차 가이드</a>처럼 4.947%를 공급가액에 일괄 적용하면 1,619,018원으로 63,720원 차이가 납니다. 수수료 합계는 1,682,738원입니다.</p>
+
+          <h3>3-2. 반품 1건 손실 분해 — 20,000원 상품인데 반품 1건에 10,022원이 나간다</h3>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>구성</th><th>계산</th><th>금액</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>왕복 택배비</td><td>출고 3,000 + 회수 3,000</td><td>6,000.00원</td></tr>
+                <tr><td>포장재(재포장 불가)</td><td>400원</td><td>400.00원</td></tr>
+                <tr><td>검수·CS 인건비</td><td>11분 × 10,700원 ÷ 60</td><td>1,961.67원</td></tr>
+                <tr><td>재판매 불가 손실(20%)</td><td>20% × (원가 8,000 + 폐기 300)</td><td>1,660.00원</td></tr>
+                <tr><td><strong>반품 1건 손실 L</strong></td><td>보수적으로 고객 반품비 수납·광고 매몰 제외</td><td><strong>10,021.67원</strong></td></tr>
+                <tr><td>연간 반품 충당금</td><td>90건 × 10,021.67원</td><td><strong>901,950원</strong>(매출의 2.51%)</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>판매가의 절반이 반품 1건으로 날아갑니다. 저단가 상품에서 반품률을 5%에서 10%로 낮추지 못하면 순이익은 <strong>약 90만 원(순마진 2.5%p)</strong>이 그대로 사라집니다. 사진·실측표·옵션 안내로 반품 사유 1순위를 먼저 줄이는 것이 광고비를 늘리는 것보다 빠릅니다.</p>
+
+          <h3>3-3. 단순경비율 86% vs 간편장부 — 이 구간은 '추계'가 유리하다</h3>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>구분</th><th>단순경비율(86.0%) 추계</th><th>간편장부(실제 경비)</th><th>차이</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>매출(총수입금액)</td><td>36,000,000원</td><td>36,000,000원</td><td>—</td></tr>
+                <tr><td>필요경비</td><td>36,000,000 × 86.0% = 30,960,000원</td><td>24,904,688원(경비율 69.18%)</td><td>+6,055,312원</td></tr>
+                <tr><td>사업소득금액</td><td>5,040,000원</td><td>11,095,312원</td><td>−6,055,312원</td></tr>
+                <tr><td>과세표준(기본공제 150만)</td><td>3,540,000원</td><td>9,595,312원</td><td>−6,055,312원</td></tr>
+                <tr><td>산출세액(6% 구간)</td><td>212,400원</td><td>575,719원</td><td>−363,319원</td></tr>
+                <tr><td>지방소득세(10%)</td><td>21,240원</td><td>57,572원</td><td>−36,332원</td></tr>
+                <tr><td><strong>합계</strong></td><td><strong>233,640원</strong></td><td><strong>633,291원</strong></td><td><strong>399,651원 절감</strong></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>실제 경비율이 69.18%인데 단순경비율은 86.0%를 인정해 주므로 <strong>추계신고가 399,651원 유리</strong>합니다. 단순경비율은 직전 연도 수입금액이 업종별 기준(도소매 6,000만 원) 미만인 사업자 등이 쓸 수 있고, 도소매 단순경비율 86.0%는 국세청고시 제2026-14호(2025년 귀속) 기준입니다(2026년 귀속 경비율 고시는 2027년 3월 말 예정이므로 그때 다시 확인). 다만 <strong>사업소득금액이 6,000만 원을 넘으면</strong> 단순경비율을 쓸 수 없고, 장부를 적지 않으면 기준경비율·복식부기 가산세가 붙습니다. 매출이 4,800만 원을 넘는 달이 생기면 납부면제도 끝나 납부세액(공급대가 × 15% × 10%)이 붙습니다.</p>
+
+          <h3>3-4. 시간당 실수익 — 월 80시간을 넘기면 최저시급 아래로 내려간다</h3>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>월 투입 시간</th><th>연 시간</th><th>시간당 실수익</th><th>최저시급(10,700원) 대비</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>40시간(하루 2시간)</td><td>480시간</td><td>20,735원</td><td>193.79%</td></tr>
+                <tr><td><strong>60시간(하루 3시간)</strong></td><td><strong>720시간</strong></td><td><strong>13,824원</strong></td><td><strong>129.19%</strong></td></tr>
+                <tr><td>80시간(하루 4시간)</td><td>960시간</td><td>10,368원</td><td>96.90% (최저시급 미만)</td></tr>
+                <tr><td>100시간</td><td>1,200시간</td><td>8,294원</td><td>77.52%</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="callout warn">
+            <strong>부업 셀러가 놓치는 두 가지</strong> — ① <strong>건강보험료</strong>: 사업자등록이 있는 사업소득자는 소득이 2,000만 원 이하여도 피부양자 자격이 되지 않습니다(<a href="seller-insurance-pl-fire-nhis.html">11일차 가이드</a>). 이 사례는 지역가입자로 월 75,720원(건보 66,479 + 장기 9,241), 연 <strong>908,641원</strong>을 냅니다. ② <strong>납부면제의 함정</strong>: 공급대가 4,800만 원 미만이면 납부할 부가세는 0원이지만 <strong>1월 25일까지 신고는 해야</strong> 하고, 신고를 빠뜨리면 가산세가 붙습니다. 또한 4,800만 원을 넘는 해에는 다음 해 1월에 공급대가 × 15% × 10%(4,800만 원이면 720,000원)를 냅니다.
+          </div>
+        </section>
+        <!-- ============ 4. 사례 2 ============ -->
+        <section class="prose-section" id="case2">
+          <h2>4. 사례 2 — 1인 국내 위탁·사입 셀러 (스마트스토어 + 도매 사입, 일반과세, 월 매출 1,500만 원 / 연 1억 8,000만 원)</h2>
+          <p>두 번째는 <strong>혼자서 위탁과 도매 사입을 섞어 파는 일반과세자</strong>입니다. 연 매출 1억 8,000만 원은 간이과세 기준(1억 400만 원)을 넘어 일반과세자로 전환된 구간이고, 스마트스토어 수수료 등급은 아직 영세(연 매출 3억 이하)입니다. 이 사례의 핵심은 <strong>반품 8%를 안심케어로 얼마나 막는지</strong>, 그리고 <strong>노란우산 500만 + IRP 900만을 넣었을 때 세후가 얼마나 달라지는지</strong>입니다.</p>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>항목</th><th>설정값</th><th>비고</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>채널·과세유형</td><td>스마트스토어 · 일반과세자</td><td>Npay 영세 1.947% + 판매수수료 3% = 4.947%(공급가액 기준)</td></tr>
+                <tr><td>평균 판매가·수량</td><td>40,000원 × 4,500건(월 375건)</td><td>연 결제금액 180,000,000원, 공급가액 163,636,364원</td></tr>
+                <tr><td>원가율</td><td>공급가액의 50%</td><td>위탁 40%·사입 60% 혼합 평균 가정</td></tr>
+                <tr><td>반품률·재판매율</td><td>8%(360건) · 80% · 고객 귀책 70%</td><td>반품안심케어 가입(이용료 150원 가정, 보상 4,000원)</td></tr>
+                <tr><td>광고비·ROAS</td><td>연 12,000,000원(월 100만 원) · 광고 귀속 매출 54,000,000원</td><td>ROAS 450%</td></tr>
+                <tr><td>고정비</td><td>PL보험 206,000원(의류) + 화재보험 150,000원 + 통신·소모품 1,200,000원</td><td>합 1,556,000원. 보관은 자가 창고, ERP는 엑셀(0원)</td></tr>
+                <tr><td>절세 계좌</td><td>노란우산 5,000,000원 + IRP·연금저축 9,000,000원</td><td>사업소득 4,000만 초과~6,000만 이하 → 노란우산 공제 500만</td></tr>
+                <tr><td>투입 시간</td><td>월 150시간(하루 7시간 × 21일) = 연 1,800시간</td><td>1인 운영</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>4-1. 워터폴 — 공급가액 163,636,364원에서 세후 36,538,909원까지</h3>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>단계</th><th>항목</th><th>계산</th><th>금액</th><th>공급가액 대비</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>①</td><td><strong>매출(결제금액)</strong></td><td>40,000원 × 4,500건</td><td><strong>180,000,000원</strong></td><td>—</td></tr>
+                <tr><td>②</td><td>부가가치세 제외</td><td>180,000,000 ÷ 1.1 × 10%</td><td>−16,363,636원</td><td>—</td></tr>
+                <tr><td>③</td><td><strong>공급가액(매출)</strong></td><td>① − ②</td><td><strong>163,636,364원</strong></td><td>100.00%</td></tr>
+                <tr><td>④</td><td>마켓 수수료</td><td>163,636,364 × 4.947%</td><td>−8,095,091원</td><td>4.95%</td></tr>
+                <tr><td>⑤</td><td>상품 원가</td><td>163,636,364 × 50%</td><td>−81,818,182원</td><td>50.00%</td></tr>
+                <tr><td>⑥</td><td>출고 택배비</td><td>2,727.27원 × 4,500건</td><td>−12,272,727원</td><td>7.50%</td></tr>
+                <tr><td>⑦</td><td>포장재</td><td>363.64원 × 4,500건</td><td>−1,636,364원</td><td>1.00%</td></tr>
+                <tr><td>⑧</td><td>반품 충당금(안심케어 차감 후)</td><td>360건 × 10,393.58원 + 이용료 675,000원 − 보상 1,440,000원</td><td>−2,976,690원</td><td>1.82%</td></tr>
+                <tr><td>⑨</td><td>광고비</td><td>월 1,000,000원 × 12(ROAS 450%)</td><td>−12,000,000원</td><td>7.33%</td></tr>
+                <tr><td>⑩</td><td>고정비(보험·통신·소모품)</td><td>206,000 + 150,000 + 1,200,000</td><td>−1,556,000원</td><td>0.95%</td></tr>
+                <tr><td>⑪</td><td><strong>사업소득금액</strong></td><td>③ − (④~⑩)</td><td><strong>43,281,310원</strong></td><td>26.45%</td></tr>
+                <tr><td>⑫</td><td>부가세 납부(통과 항목)</td><td>매출세액 16,363,636 − 매입세액 11,702,236</td><td>4,661,400원(손익 영향 0)</td><td>—</td></tr>
+                <tr><td>⑬</td><td>종합소득세·지방소득세</td><td>과표 36,781,310원(노란우산 500만·기본 150만 공제, IRP 세액공제 135만) → 15% 구간</td><td>−3,197,917원</td><td>1.95%</td></tr>
+                <tr><td>⑭</td><td>지역 건강보험료·장기요양</td><td>소득월액 3,606,776원 × 7.19% → 장기요양 13.90%</td><td>−3,544,484원</td><td>2.17%</td></tr>
+                <tr><td>⑮</td><td><strong>최종 세후 가처분 순이익</strong></td><td>⑪ − ⑬ − ⑭</td><td><strong>36,538,909원</strong></td><td><strong>22.33%</strong>(결제금액의 20.30%)</td></tr>
+                <tr><td>⑯</td><td>노란우산·IRP 적립(자산 이동)</td><td>5,000,000 + 9,000,000</td><td>14,000,000원</td><td>— (적립 후 현금 22,538,909원)</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="page-meta">※ 공급가액 대비 비율은 163,636,364원 기준. ⑮의 22.33%는 공급가액 대비, 결제금액(180,000,000원) 대비로는 20.30%입니다. 노란우산·IRP 납입액은 필요경비·부가세 매입세액공제 대상이 아니고, 적립금은 사업소득에서 빠져나가 본인 계좌(노란우산·연금계좌)로 들어가는 자산 이동입니다.</p>
+
+          <h3>4-2. 반품 8% 충당금과 반품안심케어 — 765,000원을 돌려받는다</h3>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>구성</th><th>계산</th><th>금액</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>왕복 택배비</td><td>2,727.27 × 2</td><td>5,454.55원</td></tr>
+                <tr><td>포장재</td><td>400 ÷ 1.1</td><td>363.64원</td></tr>
+                <tr><td>검수·CS 인건비</td><td>11분 × 10,700원 ÷ 60</td><td>1,961.67원</td></tr>
+                <tr><td>광고비 매몰</td><td>12,000,000 ÷ 4,500건</td><td>2,666.67원</td></tr>
+                <tr><td>재판매 불가 손실(20%)</td><td>20% × (원가 18,181.82 + 폐기 272.73)</td><td>3,690.91원</td></tr>
+                <tr><td>고객 반품비 수납(귀책 70%)</td><td>−70% × (6,000 − Npay 116.82) ÷ 1.1</td><td>−3,743.85원</td></tr>
+                <tr><td><strong>반품 1건 손실 L</strong></td><td>—</td><td><strong>10,393.58원</strong></td></tr>
+                <tr><td>연간 반품 손실(360건)</td><td>360 × 10,393.58원</td><td>3,741,690원</td></tr>
+                <tr><td>반품안심케어 이용료</td><td>150원(가정) × 4,500건</td><td>+675,000원</td></tr>
+                <tr><td>반품안심케어 보상</td><td>4,000원 × 360건</td><td>−1,440,000원</td></tr>
+                <tr><td><strong>반품 순충당금</strong></td><td>3,741,690 + 675,000 − 1,440,000</td><td><strong>2,976,690원</strong>(공급가액의 1.82%)</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>안심케어가 없었다면 반품 충당금은 3,741,690원이었습니다. 이용료 675,000원을 내고 보상 1,440,000원을 받아 <strong>순 765,000원</strong>을 아꼈습니다. 다만 보상은 반품 편도 4,000원·주문당 8,000원 한도이고, <strong>반품 승인 전 '반품배송비 청구' 보류를 유지</strong>해야 보상에서 빠지지 않습니다(<a href="return-rate-hidden-cost-reseller.html">13일차 가이드</a>). 안심케어 등록 조건은 기본·반품 배송비 4,000원 이하·교환 8,000원 이하 상품이므로, 택배 단가가 3,000원인 이 사례는 조건을 충족합니다.</p>
+
+          <h3>4-3. 광고비와 손익분기 ROAS — ROAS 450%면 광고는 남는가</h3>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>구분</th><th>공급가액 기준</th><th>결제금액 기준</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>광고 전 공헌이익</td><td>56,837,310원(공급가액의 34.73%)</td><td>31.58%</td></tr>
+                <tr><td>손익분기 ROAS</td><td>287.9%(1 ÷ 0.3473)</td><td><strong>316.7%</strong>(× 1.1)</td></tr>
+                <tr><td>실제 ROAS</td><td>—</td><td><strong>450%</strong>(54,000,000 ÷ 12,000,000)</td></tr>
+                <tr><td>광고 후 공헌이익(고정비 전)</td><td>44,837,310원</td><td>24.91%</td></tr>
+                <tr><td>ROAS 여유</td><td colspan="2">450% − 316.7% = 133.3%p. ROAS가 316.7% 아래로 내려가면 광고는 손해</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>광고비 100만 원을 쓸 때 광고 귀속 매출이 316.7만 원 아래면 광고를 끄는 편이 낫습니다. 이 사례는 450만 원을 만들어 <strong>광고 후에도 광고 전 공헌이익의 78.9%(44,837,310 ÷ 56,837,310)</strong>가 남습니다. 다만 <a href="roas-ad-spend-tax-deduction-margin.html">8일차 가이드</a>처럼 결제액에 <strong>부가세(VAT)를 다시 곱해</strong> ROAS를 계산하면 손익분기선이 실제보다 낮게 보이므로, ‘공급가액 기준 공헌이익률’로 계산해야 합니다.</p>
+
+          <h3>4-4. 노란우산 500만 + IRP 900만 — 절세 전·후 비교</h3>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>구분</th><th>절세 전(기본공제만)</th><th>절세 후(노란우산 500만 + IRP 900만)</th><th>차이</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>사업소득금액</td><td>43,281,310원</td><td>43,281,310원</td><td>—</td></tr>
+                <tr><td>소득공제(기본 150만 + 노란우산)</td><td>1,500,000원</td><td>6,500,000원</td><td>+5,000,000원</td></tr>
+                <tr><td>과세표준</td><td>41,781,310원</td><td>36,781,310원</td><td>−5,000,000원</td></tr>
+                <tr><td>산출세액(15% 구간, 누진공제 126만)</td><td>5,007,197원</td><td>4,257,197원</td><td>−750,000원</td></tr>
+                <tr><td>세액공제(IRP·연금저축 900만 × 15%)</td><td>0원</td><td>−1,350,000원</td><td>−1,350,000원</td></tr>
+                <tr><td>종합소득세 + 지방소득세</td><td>5,507,916원</td><td><strong>3,197,917원</strong></td><td><strong>−2,309,999원</strong></td></tr>
+                <tr><td>지역 건보료·장기요양(변동 없음)</td><td>3,544,484원</td><td>3,544,484원</td><td>0원</td></tr>
+                <tr><td>세후 순이익</td><td>34,228,910원</td><td><strong>36,538,909원</strong></td><td>+2,309,999원</td></tr>
+                <tr><td>실효 순마진율(결제금액 대비)</td><td>19.02%</td><td><strong>20.30%</strong></td><td>+1.28%p</td></tr>
+                <tr><td>적립액(노란우산 500만 + IRP 900만)</td><td>0원</td><td>14,000,000원</td><td>+14,000,000원</td></tr>
+                <tr><td>적립 후 현금 가처분</td><td>34,228,910원</td><td>22,538,909원</td><td>— (14,000,000원은 자산)</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>절세 효과 <strong>2,309,999원</strong>은 노란우산 500만 원의 소득공제(500만 × 15% × 1.1 = 825,000원)와 IRP 900만 원의 세액공제(900만 × 15% × 1.1 = 1,485,000원)를 합한 값입니다. <strong>건보료는 두 납입 모두 부과소득에서 차감되지 않아</strong> 3,544,484원 그대로입니다(<a href="yellow-umbrella-irp-tax-saving.html">10일차</a>·<a href="seller-insurance-pl-fire-nhis.html">11일차 가이드</a>). 사업소득이 4,500만 원을 살짝 넘으면 IRP 세액공제율이 15%에서 12%(지방 포함 13.2%)로 내려가므로, 이 사례는 4,328만 원이라 15%를 받는 마지막 구간에 걸쳐 있습니다. 노란우산 한도도 소득 4,000만 원을 넘으면 600만 원에서 500만 원으로 줄어듭니다.</p>
+          <div class="callout">
+            <strong>사례 2의 결론</strong> — 명목 마진(공급가액 − 원가)은 50%지만, 수수료·택배·포장·반품·광고·고정비를 빼면 <strong>사업소득률 26.45%</strong>, 세금·건보 후 <strong>실효 순마진율 20.30%</strong>입니다. 여기에 노란우산·IRP를 최대로 넣으면 순자산 증가는 36,538,909원(결제금액의 20.30%)이고, 현금만 보면 22,538,909원입니다. “마진 50%인데 왜 20%만 남지”의 답이 이 표에 모두 있습니다.
+          </div>
+        </section>
+
+        <div class="ad-slot" role="complementary" aria-label="광고 영역">
+          <span>광고 영역 · Google AdSense (가이드 본문 중단)</span>
+        </div>
+        <!-- ============ 5. 사례 3 ============ -->
+        <section class="prose-section" id="case3">
+          <h2>5. 사례 3 — 쿠팡 로켓그로스·3PL 병행 셀러 (패션·잡화, 일반과세, 월 매출 4,000만 원 / 연 4억 8,000만 원)</h2>
+          <p>세 번째는 <strong>연 매출 4억 8,000만 원, 복식부기 의무(도소매 3억 초과) 구간</strong>에 들어선 패션·잡화 셀러입니다. 쿠팡 로켓그로스로 70%(5,600건), 3PL을 거쳐 스마트스토어로 30%(2,400건)를 팝니다. 매출은 다섯 사례 중 가장 크지만 <strong>실효 순마진율은 20.10%로 사례 2보다 낮고, 세금+건보 부담률은 33.17%로 가장 높습니다</strong>. 규모의 함정이 숫자로 드러나는 사례입니다.</p>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>항목</th><th>설정값</th><th>비고</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>채널·과세유형</td><td>쿠팡 로켓그로스 70% + 스마트스토어(3PL) 30% · 일반과세자</td><td>연 매출 3억 초과 → 복식부기 의무</td></tr>
+                <tr><td>평균 판매가·수량</td><td>60,000원 × 8,000건(월 666.67건)</td><td>연 결제금액 480,000,000원, 공급가액 436,363,636원</td></tr>
+                <tr><td>판매수수료</td><td>쿠팡 패션 10.5% · 스마트스토어 4.947%</td><td>쿠팡 카테고리 요율은 4~10.9% 범위</td></tr>
+                <tr><td>로켓그로스 물류</td><td>소형 입출고 650원 + 배송 1,250원 = 1,900원/건</td><td>프로모션 최저가, VAT 별도. 의류·신발·액세서리 보관 45일 무료</td></tr>
+                <tr><td>3PL 물류</td><td>택배 2,400 + 작업 600 + 박스 220 + 완충 80 + 입고·보관 배분 500 = 3,800원/건</td><td>콜로세움 공개단가 기준(<a href="3pl-fulfillment-vs-rocket-growth-cost.html">6일차 가이드</a>)</td></tr>
+                <tr><td>반품률·재판매율</td><td>12%(960건) · 70% · 광고비 매몰 포함</td><td>패션 카테고리 평균 수준</td></tr>
+                <tr><td>광고비</td><td>연 24,000,000원(공급가액의 5.50%)</td><td>쿠팡 광고 + 메타·네이버</td></tr>
+                <tr><td>ERP·SaaS</td><td>플레이오토 STANDARD 1년 정기 128,040원/월 + 이카운트 1년 선납 440,000원</td><td>연 1,976,480원</td></tr>
+                <tr><td>보험·임차·기타</td><td>PL 206,000원 + 화재 550,000원 + 임차 월 500,000원 + 통신·소모품 2,400,000원</td><td>화재보험은 재고 규모(3억 대) 기준 예시</td></tr>
+                <tr><td>운전자금 이자</td><td>정책자금 30,000,000원 × 5.72%</td><td>기준금리 4.12% + 0.6%p + 보증료 1.0% 가정(<a href="business-loan-policy-fund-margin.html">3일차 가이드</a>)</td></tr>
+                <tr><td>절세 계좌</td><td>노란우산 2,000,000원(소득 1억 초과) + IRP 9,000,000원</td><td>IRP 세액공제율 12%(지방 포함 13.2%)</td></tr>
+                <tr><td>투입 시간</td><td>월 200시간 = 연 2,400시간</td><td>대표 1인 + 물류대행</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>5-1. 워터폴 — 공급가액 436,363,636원에서 세후 96,477,055원까지</h3>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>단계</th><th>항목</th><th>계산</th><th>금액</th><th>공급가액 대비</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>①</td><td><strong>매출(결제금액)</strong></td><td>60,000원 × 8,000건</td><td><strong>480,000,000원</strong></td><td>—</td></tr>
+                <tr><td>②</td><td>부가가치세 제외</td><td>480,000,000 ÷ 1.1 × 10%</td><td>−43,636,364원</td><td>—</td></tr>
+                <tr><td>③</td><td><strong>공급가액(매출)</strong></td><td>① − ②</td><td><strong>436,363,636원</strong></td><td>100.00%</td></tr>
+                <tr><td>④</td><td>쿠팡 판매수수료</td><td>436,363,636 × 10.5% × 70%</td><td>−32,072,727원</td><td>7.35%</td></tr>
+                <tr><td>⑤</td><td>스마트스토어 수수료</td><td>436,363,636 × 4.947% × 30%</td><td>−6,476,073원</td><td>1.48%</td></tr>
+                <tr><td>⑥</td><td>쿠팡 서비스 이용료</td><td>50,000원 × 12개월(월 55,000원, VAT 포함)</td><td>−600,000원</td><td>0.14%</td></tr>
+                <tr><td>⑦</td><td>로켓그로스 입출고·배송</td><td>1,900원 × 5,600건</td><td>−10,640,000원</td><td>2.44%</td></tr>
+                <tr><td>⑧</td><td>로켓그로스 세이버</td><td>99,000원 × 12개월(VAT 별도)</td><td>−1,188,000원</td><td>0.27%</td></tr>
+                <tr><td>⑨</td><td>3PL 물류비</td><td>3,800원 × 2,400건</td><td>−9,120,000원</td><td>2.09%</td></tr>
+                <tr><td>⑩</td><td>상품 원가</td><td>436,363,636 × 42%</td><td>−183,272,727원</td><td>42.00%</td></tr>
+                <tr><td>⑪</td><td>반품 충당금</td><td>960건 × 12,279.85원</td><td>−11,788,655원</td><td>2.70%</td></tr>
+                <tr><td>⑫</td><td>광고비</td><td>연 24,000,000원</td><td>−24,000,000원</td><td>5.50%</td></tr>
+                <tr><td>⑬</td><td>ERP·SaaS</td><td>1,536,480 + 440,000</td><td>−1,976,480원</td><td>0.45%</td></tr>
+                <tr><td>⑭</td><td>보험(PL·화재)</td><td>206,000 + 550,000</td><td>−756,000원</td><td>0.17%</td></tr>
+                <tr><td>⑮</td><td>임차료</td><td>월 500,000원 × 12</td><td>−6,000,000원</td><td>1.38%</td></tr>
+                <tr><td>⑯</td><td>통신·소모품</td><td>연 2,400,000원</td><td>−2,400,000원</td><td>0.55%</td></tr>
+                <tr><td>⑰</td><td>정책자금 이자</td><td>30,000,000 × 5.72%</td><td>−1,716,000원</td><td>0.39%</td></tr>
+                <tr><td>⑱</td><td><strong>사업소득금액</strong></td><td>③ − (④~⑰)</td><td><strong>144,356,975원</strong></td><td>33.08%</td></tr>
+                <tr><td>⑲</td><td>부가세 납부(통과 항목)</td><td>매출세액 43,636,364 − 매입세액 27,774,601</td><td>15,861,763원(손익 영향 0)</td><td>—</td></tr>
+                <tr><td>⑳</td><td>종합소득세·지방소득세</td><td>과표 140,856,975원 → 35% 구간, IRP 세액공제 108만</td><td>−36,057,935원</td><td>8.26%</td></tr>
+                <tr><td>㉑</td><td>지역 건강보험료·장기요양</td><td>소득월액 12,029,748원 × 7.19% → 장기요양 13.90%(월 985,165원)</td><td>−11,821,985원</td><td>2.71%</td></tr>
+                <tr><td>㉒</td><td><strong>최종 세후 가처분 순이익</strong></td><td>⑱ − ⑳ − ㉑</td><td><strong>96,477,055원</strong></td><td><strong>22.11%</strong>(결제금액의 20.10%)</td></tr>
+                <tr><td>㉓</td><td>노란우산·IRP 적립</td><td>2,000,000 + 9,000,000</td><td>11,000,000원</td><td>적립 후 현금 85,477,055원</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="page-meta">※ 매출 4억 8,000만 원의 7.51%(3,605만 원)가 종합소득세·지방소득세, 2.46%가 건보·장기요양입니다. 두 항목만 합쳐 4,787만 원으로, 사례 1의 연 세후 순이익(995만 원)의 4.8배입니다. 매출이 커질수록 한계세율(35% + 지방 10% = 38.5%)과 건보 8.1894%가 겹쳐 <strong>추가 매출의 절반 가까이(46.7%)가 세금·보험으로 나갑니다</strong>.</p>
+
+          <h3>5-2. 로켓그로스 세이버 손익분기 — 월 반품 53건이 본전</h3>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>사이즈</th><th>반품 회수 + 재입고 단가</th><th>월 99,000원 ÷ 단가</th><th>본전 반품 건수(무료 20건 +)</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>극소</td><td>2,200 + 600 = 2,800원</td><td>35.36건</td><td>55.36건</td></tr>
+                <tr><td><strong>소(이 사례)</strong></td><td>2,400 + 600 = 3,000원</td><td>33.00건</td><td><strong>53.00건</strong></td></tr>
+                <tr><td>중</td><td>3,000 + 600 = 3,600원</td><td>27.50건</td><td>47.50건</td></tr>
+                <tr><td>대1</td><td>4,000 + 600 = 4,600원</td><td>21.52건</td><td>41.52건</td></tr>
+                <tr><td>대2</td><td>5,500 + 600 = 6,100원</td><td>16.23건</td><td>36.23건</td></tr>
+                <tr><td>특대</td><td>9,500 + 600 = 10,100원</td><td>9.80건</td><td>29.80건</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>구분</th><th>계산</th><th>연 비용</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>로켓그로스 반품 건수</td><td>960건 × 70% = 672건 → 월 56건</td><td>—</td></tr>
+                <tr><td>세이버 미가입 시</td><td>(56 − 20건 무료) × 3,000원 × 12개월</td><td>1,296,000원</td></tr>
+                <tr><td>세이버 가입 시</td><td>99,000원 × 12개월(반품 회수 무제한 무료 + 보관 60일 무료)</td><td><strong>1,188,000원</strong></td></tr>
+                <tr><td>차이</td><td>본전 53건을 3건 초과</td><td><strong>108,000원 절감</strong></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>세이버는 반품이 월 53건(소형 기준)을 넘으면 이득입니다. 이 사례는 56건이라 겨우 3건 초과로 <strong>연 108,000원</strong>을 아끼는 데 그칩니다. 반품률이 12%에서 10%로 내려가면 월 46.7건이 되어 세이버 없이도 무료 20건을 넘는 비용이 960,000원으로 줄어 <strong>세이버(1,188,000원)보다 228,000원 싸집니다</strong>. 반품률이 낮은 달에는 세이버가 오히려 손해라는 뜻입니다. 쿠팡 로켓그로스 2027년 계약은 <strong>2027-01-31 동의 마감, 2027-02-01 기존 약관 종료</strong>이고 프로모션 최저가·무료 한도는 2027-02 이후 요금이 아직 발표되지 않았으니, 1월 안에 반품 건수와 사이즈별 단가를 다시 확인해야 합니다.</p>
+
+          <h3>5-3. 로켓그로스 vs 3PL — 건당 1,900원, 5,600건이면 1,064만 원 차이</h3>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>항목</th><th>로켓그로스(소형·프로모션 최저가)</th><th>3PL(콜로세움 공개단가 기준)</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>입고</td><td>쿠팡 입고(프로모션 무료)</td><td>250원/박스(별도)</td></tr>
+                <tr><td>보관</td><td>의류·신발·액세서리 45일 무료(세이버 60일)</td><td>셀 200원/일 등(회전 30일 이내 가정 시 소액)</td></tr>
+                <tr><td>피킹·포장</td><td>입출고 650원에 포함</td><td>작업 600 + 박스 220 + 완충 80</td></tr>
+                <tr><td>배송</td><td>1,250원</td><td>택배 2,400원</td></tr>
+                <tr><td>입고·보관 배분</td><td>—</td><td>500원(가정)</td></tr>
+                <tr><td><strong>건당 합계</strong></td><td><strong>1,900원</strong></td><td><strong>3,800원</strong></td></tr>
+                <tr><td>건당 차이</td><td colspan="2"><strong>1,900원</strong> × 5,600건 = <strong>10,640,000원</strong></td></tr>
+                <tr><td>반품 처리</td><td>세이버 시 무제한 무료, 미가입 시 월 20건 무료 후 회수 2,400 + 재입고 600</td><td>반품 600원~ 별도, 왕복 택배 판매자 부담</td></tr>
+                <tr><td>정산 주기</td><td>주정산 70% 20영업일 + 30% 익익월 1일 / 월정산 100% 20영업일</td><td>계약별 상이</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>단가는 로켓그로스가 절반이지만 <strong>초기 재고를 쿠팡 센터에 미리 입고해야 하고, 판매가·카테고리·사이즈에 따라 실제 요금이 달라집니다</strong>. 쿠팡은 “판매 수수료·로켓그로스 물류 처리 비용은 VAT 별도”라고 안내합니다. 3PL은 재고를 직접 통제하고 개봉 검수·부분 환불·리퍼 판매가 가능하지만, 이 사례처럼 로켓그로스 비중이 70%면 <strong>3PL 30%는 백업·직접 응대용</strong>으로 남기는 혼합 구조가 맞습니다.</p>
+
+          <h3>5-4. 유료 ERP·금융비용 — 규모가 커질수록 '고정비'가 마진을 먹는다</h3>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>항목</th><th>공개 요금</th><th>이 사례 연 비용</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>플레이오토 STANDARD</td><td>월 150,000원 · 1년 정기 128,040원/월</td><td>1,536,480원</td></tr>
+                <tr><td>이카운트</td><td>월 40,000원 + 가입비 200,000원 · 1년 선납 440,000원</td><td>440,000원</td></tr>
+                <tr><td><strong>ERP·SaaS 합계</strong></td><td>—</td><td><strong>1,976,480원</strong>(공급가액의 0.45%)</td></tr>
+                <tr><td>참고: 엑셀(무료) 대비</td><td>복식부기 의무(연 3억 초과)라 장부를 직접 작성해야 함</td><td><a href="seller-erp-inventory-saas-roi.html">12일차 기준</a> 월 주문 4,000건이면 ERP 도입으로 월 오류 손실이 4,591,610원 → 1,589,139원으로 줄어 월 3,002,471원 절감(구독료 372,093원 차감 후)</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>운전자금 30,000,000원 조달 수단</th><th>연 금리</th><th>연 비용</th><th>기준</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>정책자금(이 사례 적용)</strong></td><td>5.72%</td><td><strong>1,716,000원</strong></td><td>기준금리 4.12% + 0.6%p + 보증료 1.0% 가정</td></tr>
+                <tr><td>쿠팡 셀러월렛 빠른정산(연 환산)</td><td>3.698%</td><td>1,109,400원</td><td>공시 최저 연 환산(FTP 3.08% + 0.618%), 90% 다음 날 지급</td></tr>
+                <tr><td>핀테크 선정산(일 0.045%)</td><td>16.425%</td><td>4,927,500원</td><td>일 0.045% × 365일 단리</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>같은 3,000만 원이라도 셀러월렛(1,109,400원)이 정책자금(1,716,000원)보다 <strong>606,600원</strong> 싸고, 핀테크 선정산(4,927,500원)은 정책자금의 2.9배입니다. <a href="smartstore-quick-settlement-cashflow.html">7일차 가이드</a>의 조달 순위(빠른정산 무료 → 정책자금 → 은행 → 카드론 순)대로, 로켓그로스 정산 주기가 20영업일 이상이라 정산 공백을 메우는 비용이 붙습니다.</p>
+
+          <h3>5-5. 절세 — 노란우산 200만·IRP 900만으로 1,958,000원</h3>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>구분</th><th>절세 전</th><th>절세 후(노란우산 200만 + IRP 900만)</th><th>절감</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>과세표준</td><td>142,856,975원</td><td>140,856,975원</td><td>−2,000,000원</td></tr>
+                <tr><td>산출세액(35% 구간)</td><td>34,559,941원</td><td>33,859,941원</td><td>−700,000원</td></tr>
+                <tr><td>세액공제(IRP 900만 × 12%)</td><td>0원</td><td>−1,080,000원</td><td>−1,080,000원</td></tr>
+                <tr><td>종소세+지방소득세</td><td>38,015,935원</td><td><strong>36,057,935원</strong></td><td><strong>−1,958,000원</strong></td></tr>
+                <tr><td>건보·장기요양</td><td>11,821,985원</td><td>11,821,985원</td><td>0원</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="callout">
+            <strong>사례 3의 결론</strong> — 매출 4억 8,000만 원이어도 <strong>세후 96,477,055원(결제금액 대비 20.10%)</strong>입니다. 매출의 7.35%는 쿠팡 수수료, 42%는 원가, 4.5%는 물류·세이버, 5.5%는 광고, 7.51%는 종합소득세·지방소득세, 2.46%는 건보·장기요양입니다. ‘매출 5억’을 ‘순이익 1억’으로 착각하지 않으려면 <strong>한계세율 38.5% + 건보 8.1894% = 46.69%</strong>를 항상 염두에 두고, 매출 10% 증가 시 세후 순이익은 8.52%(8,223,071원)만 는다(8절 민감도 표)는 점을 기억해야 합니다.
+          </div>
+        </section>
+        <!-- ============ 6. 사례 4 ============ -->
+        <section class="prose-section" id="case4">
+          <h2>6. 사례 4 — 해외 사입(중국) 국내 판매 셀러 (일반과세, 월 매출 2,500만 원 / 연 3억 원)</h2>
+          <p>네 번째는 <strong>중국에서 무선이어폰을 사입해 국내에서 파는 일반과세자</strong>입니다. 판매가 30,000원 × 연 10,000개, FOB $6.00 기준입니다. 이 사례의 계산 포인트는 네 가지입니다. ① <strong>CIF 과세가격</strong>에 운임·보험을 넣어야 하고, ② <strong>한중 FTA</strong>를 쓰면 관세가 8%에서 1.6%로 내려가며, ③ <strong>KC 인증·결제수수료</strong>까지 포함한 <strong>총착지가(개당 9,624.10원)</strong>가 진짜 원가이고, ④ 이 원가로 <strong>손익분기 판매가(광고·고정비 포함 17,936.76원)</strong>를 계산해야 한다는 점입니다. 무선이어폰(HS 8518.30)은 <a href="sourcing-import-customs-vat-cost.html">9일차 가이드</a> 기준 한중 FTA 세율이 8% → 1.6%인 품목입니다.</p>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>항목</th><th>설정값</th><th>비고</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>품목·채널</td><td>무선이어폰 · 스마트스토어(일반과세)</td><td>전파법 적합등록·전기용품 안전확인(KC) 대상</td></tr>
+                <tr><td>평균 판매가·수량</td><td>30,000원 × 10,000개(월 833개)</td><td>연 결제금액 300,000,000원, 공급가액 272,727,273원</td></tr>
+                <tr><td>사입 조건</td><td>FOB $6.00 × 10,000개 · 해상 LCL 10CBM · 보험 $300</td><td>과세환율 1,338.48원/USD(2026-12-27 기준)</td></tr>
+                <tr><td>관세</td><td>한중 FTA 1.6%(일반세율 8%)</td><td>기관발급 원산지증명서(C/O) 유효 1년</td></tr>
+                <tr><td>수입 부가세</td><td>(CIF + 관세) × 10%</td><td>일반과세자 매입세액 전액 공제</td></tr>
+                <tr><td>결제·인증</td><td>콰징바오 0.8% · KC 인증 2모델 4,000,000원 ÷ 3년 상각</td><td>카드 결제(3%) 대비 1,766,794원 절감</td></tr>
+                <tr><td>반품률·재판매율</td><td>4%(400건) · 70%</td><td>가전 카테고리 수준</td></tr>
+                <tr><td>광고비</td><td>연 18,000,000원(공급가액의 6.60%)</td><td>건당 1,800원</td></tr>
+                <tr><td>고정비</td><td>PL 1,069,200원 + 화재 400,000원 + 이카운트 440,000원 + 통신·소모품 1,200,000원 + 정책자금 이자 1,716,000원</td><td>합 4,825,200원</td></tr>
+                <tr><td>절세 계좌</td><td>노란우산 2,000,000원(소득 1억 초과) + IRP 9,000,000원</td><td>IRP 세액공제율 12%</td></tr>
+                <tr><td>투입 시간</td><td>월 133시간 = 연 1,600시간</td><td>—</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>6-1. 총착지가(Landed Cost) — 개당 9,624.10원이 진짜 원가다</h3>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>단계</th><th>구분</th><th>계산</th><th>개당</th><th>연 총액</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>①</td><td>FOB 물품대금</td><td>$6.00 × 10,000개 × 1,338.48원</td><td>8,030.88원</td><td>80,308,800원</td></tr>
+                <tr><td>②</td><td>해상 LCL 운임</td><td>$7,200 × 1,338.48원(10CBM·항만 포함)</td><td>963.71원</td><td>9,637,056원</td></tr>
+                <tr><td>③</td><td>보험료</td><td>$300 × 1,338.48원</td><td>40.15원</td><td>401,544원</td></tr>
+                <tr><td>④</td><td><strong>CIF 과세가격</strong></td><td>① + ② + ③</td><td><strong>9,034.74원</strong></td><td><strong>90,347,400원</strong></td></tr>
+                <tr><td>⑤</td><td>관세(한중 FTA 1.6%)</td><td>CIF × 1.6%</td><td>144.56원</td><td>1,445,558원</td></tr>
+                <tr><td>⑥</td><td>물류·통관 실비</td><td>LCL 1,249,000 + 통관 정액 30,800×4회 + 항만·내륙 900,000 + 검수·라벨 200,000</td><td>247.22원</td><td>2,472,200원</td></tr>
+                <tr><td>⑦</td><td>결제수수료(콰징바오 0.8%)</td><td>FOB 80,308,800 × 0.8%</td><td>64.25원</td><td>642,470원</td></tr>
+                <tr><td>⑧</td><td>KC 인증 상각</td><td>4,000,000원 ÷ 3년</td><td>133.33원</td><td>1,333,333원</td></tr>
+                <tr><td>⑨</td><td><strong>총착지가</strong></td><td>④ + ⑤ + ⑥ + ⑦ + ⑧</td><td><strong>9,624.10원</strong></td><td><strong>96,240,962원</strong></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="page-meta">※ 수입 부가세(FTA 적용 시 9,179,296원)는 매입세액으로 전액 공제되므로 총착지가에서 제외했습니다(현금은 먼저 나가지만 1월 25일·7월 26일 부가세 신고에서 환원). 물류·통관 실비에는 <a href="sourcing-import-customs-vat-cost.html">9일차 가이드</a>의 통관 정액 30,800원(세관자료 5,500 + C/O 11,000 + 관세사 3,300 + 대행 11,000)과 포트에이블 웨이하이→인천 10CBM 1,249,000원을 반영했습니다.</p>
+
+          <h3>6-2. 한중 FTA 적용 전·후 — 관세 5,782,234원 차이</h3>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>구분</th><th>일반세율 8%</th><th>한중 FTA 1.6%</th><th>차이</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>CIF 과세가격</td><td>90,347,400원</td><td>90,347,400원</td><td>—</td></tr>
+                <tr><td>관세</td><td>7,227,792원</td><td>1,445,558원</td><td><strong>−5,782,234원</strong></td></tr>
+                <tr><td>수입 부가세</td><td>9,757,519원</td><td>9,179,296원</td><td>−578,223원(매입세액 공제로 환원)</td></tr>
+                <tr><td>총착지가</td><td>102,023,196원</td><td>96,240,962원</td><td>−5,782,234원</td></tr>
+                <tr><td>사업소득금액</td><td>98,458,410원</td><td><strong>104,240,643원</strong></td><td><strong>+5,782,234원</strong></td></tr>
+                <tr><td>C/O 발급 비용</td><td>불필요</td><td>통관 정액에 C/O 대행 11,000원 포함</td><td>관세 절감 대비 무시 가능</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>FTA를 쓰면 관세가 5,782,234원 줄어 <strong>사업소득이 그대로 5,782,234원 늘어납니다</strong>. C/O는 기관발급(협정부호 112)이며 유효기간은 1년, 상품·수량·금액이 인보이스와 일치해야 합니다. 다만 <strong>수입 부가세 578,223원 감소는 최종 손익과 무관</strong>합니다(매입세액 공제). 품목 분류가 바뀌면 FTA 세율이 0%가 아닐 수 있으므로, <a href="sourcing-import-customs-vat-cost.html">9일차 가이드</a>의 품목별 세율표(머리핀·가방·보온병 0%, 무선이어폰 1.6%, 가죽 핸드백 3.2%, 면 티셔츠 2.6% 등)를 통관 전에 확인하세요.</p>
+
+          <h3>6-3. 결제수단 비교 — 콰징바오 0.8% vs 카드 3%</h3>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>결제수단</th><th>수수료율</th><th>연 비용(FOB 80,308,800원 기준)</th><th>콰징바오 대비</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>콰징바오(이 사례)</strong></td><td>0.8%</td><td><strong>642,470원</strong></td><td>—</td></tr>
+                <tr><td>카카오페이</td><td>2%</td><td>1,606,176원</td><td>+963,706원</td></tr>
+                <tr><td>신용카드(국내 발급)</td><td>3%</td><td>2,409,264원</td><td>+1,766,794원</td></tr>
+                <tr><td>카드 국제브랜드 + 해외서비스</td><td>1.18~1.40%</td><td>947,644~1,124,323원</td><td>+305,174~+481,853원</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>같은 $60,000 결제라도 수단에 따라 <strong>최대 1,766,794원</strong> 차이가 납니다. 다만 콰징바오 같은 간편 결제는 분쟁·환불 절차가 카드보다 약할 수 있으니, 첫 거래처는 소액 테스트 후 잔금을 보내는 편이 안전합니다.</p>
+
+          <h3>6-4. 총착지가 기반 손익분기 판매가 — 17,936.76원</h3>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>구분</th><th>공급가액 기준</th><th>판매가(VAT 포함, ×1.1)</th><th>비고</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>건당 고정 원가</td><td>총착지가 9,624.10 + 택배 2,727.27 + 포장 363.64 + 반품 충당 501.96</td><td>13,216.97원</td><td>변동비 성격</td></tr>
+                <tr><td>광고비</td><td>18,000,000 ÷ 10,000개</td><td>1,800.00원</td><td>건당</td></tr>
+                <tr><td>고정비·이자</td><td>4,825,200 ÷ 10,000개</td><td>482.52원</td><td>건당</td></tr>
+                <tr><td>수수료율</td><td colspan="3">4.947%(공급가액 기준)</td></tr>
+                <tr><td><strong>손익분기 ① 변동비만 회수</strong></td><td>13,904.84원</td><td><strong>15,295.32원</strong></td><td>광고·고정비 0 가정</td></tr>
+                <tr><td><strong>손익분기 ② 광고·고정비 포함</strong></td><td>16,306.15원</td><td><strong>17,936.76원</strong></td><td>실제 판매가 30,000원 대비 67.25% 여유</td></tr>
+                <tr><td>실제 판매가</td><td>27,272.73원</td><td><strong>30,000원</strong></td><td>—</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>판매가를 17,936원까지 내려도 본전이라는 뜻이지만, 그 아래로 내려가면 <strong>팔수록 손해</strong>입니다. 쿠폰·할인으로 30,000원에서 20,000원까지 내려가는 것은 아직 흑자 구간이지만, 17,936원을 넘어서는 순간 광고비·고정비를 회수하지 못합니다. 9절 FAQ의 ‘가격 인하 전 체크’와 함께 쓰면 좋습니다.</p>
+
+          <h3>6-5. 국내 판매 워터폴 — 공급가액 272,727,273원에서 세후 75,090,801원까지</h3>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>단계</th><th>항목</th><th>계산</th><th>금액</th><th>공급가액 대비</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>①</td><td><strong>매출(결제금액)</strong></td><td>30,000원 × 10,000개</td><td><strong>300,000,000원</strong></td><td>—</td></tr>
+                <tr><td>②</td><td>부가가치세 제외</td><td>300,000,000 ÷ 1.1 × 10%</td><td>−27,272,727원</td><td>—</td></tr>
+                <tr><td>③</td><td><strong>공급가액(매출)</strong></td><td>① − ②</td><td><strong>272,727,273원</strong></td><td>100.00%</td></tr>
+                <tr><td>④</td><td>마켓 수수료</td><td>272,727,273 × 4.947%</td><td>−13,491,818원</td><td>4.95%</td></tr>
+                <tr><td>⑤</td><td>총착지가(원가)</td><td>FOB·운임·보험·관세·물류·결제·KC</td><td>−96,240,962원</td><td>35.29%</td></tr>
+                <tr><td>⑥</td><td>출고 택배비</td><td>2,727.27원 × 10,000개</td><td>−27,272,727원</td><td>10.00%</td></tr>
+                <tr><td>⑦</td><td>포장재</td><td>363.64원 × 10,000개</td><td>−3,636,364원</td><td>1.33%</td></tr>
+                <tr><td>⑧</td><td>반품 충당금</td><td>400건 × 12,548.90원</td><td>−5,019,558원</td><td>1.84%</td></tr>
+                <tr><td>⑨</td><td>광고비</td><td>건당 1,800원 × 10,000개</td><td>−18,000,000원</td><td>6.60%</td></tr>
+                <tr><td>⑩</td><td>고정비·이자</td><td>PL 1,069,200 + 화재 400,000 + ERP 440,000 + 통신 1,200,000 + 이자 1,716,000</td><td>−4,825,200원</td><td>1.77%</td></tr>
+                <tr><td>⑪</td><td><strong>사업소득금액</strong></td><td>③ − (④~⑩)</td><td><strong>104,240,643원</strong></td><td>38.22%</td></tr>
+                <tr><td>⑫</td><td>부가세 납부(통과 항목)</td><td>매출세액 27,272,727 − 매입세액 15,583,387(수입부가세 9,179,296 포함)</td><td>11,689,341원(손익 영향 0)</td><td>—</td></tr>
+                <tr><td>⑬</td><td>종합소득세·지방소득세</td><td>과표 100,740,643원 → 산출세액 19,819,225원, IRP 세액공제 1,080,000원 → 종소세 18,739,225원 + 지방 1,873,923원</td><td>−20,613,148원</td><td>7.56%</td></tr>
+                <tr><td>⑭</td><td>지역 건강보험료·장기요양</td><td>소득월액 8,686,720원 × 7.19% → 장기요양 13.90%(월 711,391원)</td><td>−8,536,694원</td><td>3.13%</td></tr>
+                <tr><td>⑮</td><td><strong>최종 세후 가처분 순이익</strong></td><td>⑪ − ⑬ − ⑭</td><td><strong>75,090,801원</strong></td><td><strong>27.53%</strong>(결제금액의 25.03%)</td></tr>
+                <tr><td>⑯</td><td>노란우산·IRP 적립</td><td>2,000,000 + 9,000,000</td><td>11,000,000원</td><td>적립 후 현금 64,090,801원</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="page-meta">※ 소득월액 8,686,720원 = 104,240,643 ÷ 12. 2027년 지역가입자 보험료 상한(4,715,790원)에 닿지 않습니다. 반품 1건 손실 12,548.90원 = 왕복 택배 5,454.55 + 포장 363.64 + 인건비 1,961.67 + 광고비 매몰 1,800 + 재판매 불가 30% × (총착지가 9,624.10 + 폐기 272.73).</p>
+          <div class="callout">
+            <strong>사례 4의 결론</strong> — 총착지가가 공급가액의 35.29%를 차지하는데도 실효 순마진율이 25.03%로 사례 2·3(20%대)보다 높은 이유는 <strong>판매가(30,000원) 대비 원가율이 낮고, 한중 FTA로 관세를 1.6%까지 낮췄으며, 광고비 비중(6.6%)과 반품률(4%)이 낮기</strong> 때문입니다. 반대로 환율이 5% 오르면 총착지가가 약 462만 원(4,621,771원) 늘어 사업소득이 그만큼 줄어듭니다(9절 Q11).
+          </div>
+        </section>
+
+        <div class="ad-slot" role="complementary" aria-label="광고 영역">
+          <span>광고 영역 · Google AdSense (가이드 본문 중단)</span>
+        </div>
+        <!-- ============ 7. 사례 5 ============ -->
+        <section class="prose-section" id="case5">
+          <h2>7. 사례 5 — 글로벌 역직구·디지털 복합 셀러 (eBay US + Gumroad + Payoneer, 일반과세, 월 매출 $5,000)</h2>
+          <p>마지막 사례는 <strong>월 $5,000(연 $60,000, 1,340원 기준 80,400,000원)</strong>을 버는 해외 복합 셀러입니다. eBay US 소형 실물이 월 $3,500, Gumroad 디지털 상품(템플릿·전자책)이 월 $1,500입니다. 정산은 Payoneer로 받고, 두 채널 모두 <strong>영세율 수출</strong>이라 부가세는 매출세액 0원에 국내 매입세액이 환급됩니다. 이 사례의 결론은 명확합니다. <strong>디지털 매출 $18,000이 사업소득의 62.36%(20,629,321원)를 만들고, 실효 순마진율을 36.10%로 끌어올립니다.</strong></p>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>항목</th><th>설정값</th><th>비고</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>채널 구성</td><td>eBay US 실물 월 $3,500 + Gumroad 디지털 월 $1,500</td><td>연 $42,000 + $18,000 = $60,000</td></tr>
+                <tr><td>거래 규모</td><td>eBay 주문 $40 × 1,050건 · Gumroad 건당 $150 × 120건</td><td>환율 1,340원/USD → 80,400,000원</td></tr>
+                <tr><td>eBay 수수료</td><td>판매 13.6% + 주문당 $0.40 + 국제 1.45%</td><td>VAT ID 제출로 수수료 부가세 면제 가정(미제출 시 +10%)</td></tr>
+                <tr><td>Gumroad 수수료</td><td>10% + $0.50 + 카드 2.9% + $0.30 → 건당 $20.15(실효 13.43%)</td><td>Discover 유입은 30% 정액</td></tr>
+                <tr><td>정산</td><td>Payoneer 비현지 통화 인출 1.2%(모델)</td><td>연 계정 수수료 $29.95는 수취 $6,000 초과로 0원</td></tr>
+                <tr><td>원가·배송</td><td>실물 원가 35%($14,700) · 국제 배송 $6 × 1,050건($6,300)</td><td>포장 1,000원 × 1,050건, 반품률 3%</td></tr>
+                <tr><td>광고비</td><td>eBay Promoted Listings 4%($1,680)</td><td>디지털은 광고 없음</td></tr>
+                <tr><td>고정비</td><td>ERP(스프레드시트·노션 등) $20/월 = $240 + 통신·소모품 1,200,000원</td><td>합 2,250,000원(원화 고정비)</td></tr>
+                <tr><td>절세 계좌</td><td>노란우산 6,000,000원(소득 4,000만 이하) + IRP 9,000,000원</td><td>IRP 세액공제율 15%</td></tr>
+                <tr><td>투입 시간</td><td>월 50시간 = 연 600시간</td><td>—</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>7-1. 해외 수수료 분해 — $60,000에서 $9,769.09가 먼저 나간다</h3>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>수수료</th><th>계산(USD)</th><th>USD</th><th>원화(×1,340)</th><th>매출 대비</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>eBay 판매수수료 13.6%</td><td>$42,000 × 13.6%</td><td>$5,712.00</td><td>7,654,080원</td><td>9.52%</td></tr>
+                <tr><td>eBay 주문 수수료</td><td>$0.40 × 1,050건</td><td>$420.00</td><td>562,800원</td><td>0.70%</td></tr>
+                <tr><td>eBay 국제수수료 1.45%</td><td>$42,000 × 1.45%</td><td>$609.00</td><td>816,060원</td><td>1.02%</td></tr>
+                <tr><td><strong>eBay 소계</strong></td><td>—</td><td><strong>$6,741.00</strong></td><td><strong>9,032,940원</strong></td><td><strong>11.24%</strong></td></tr>
+                <tr><td>Gumroad 수수료</td><td>건당 $20.15 × 120건(실효 13.43%)</td><td>$2,418.00</td><td>3,240,120원</td><td>4.03%</td></tr>
+                <tr><td>Payoneer 인출 1.2%</td><td>($60,000 − $9,159) × 1.2%</td><td>$610.09</td><td>817,523원</td><td>1.02%</td></tr>
+                <tr><td><strong>합계</strong></td><td>—</td><td><strong>$9,769.09</strong></td><td><strong>13,090,583원</strong></td><td><strong>16.28%</strong></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>eBay 환전수수료 3.0%는 <strong>리스팅 통화와 지급 통화가 다를 때만</strong> 붙습니다. 리스팅·지급 모두 USD면 0원이지만, 원화 리스팅 등으로 조건이 달라지면 $42,000 × 3% = <strong>$1,260(1,688,400원)</strong>이 추가됩니다. eBay 수수료에 붙는 한국 부가세 10%도 VAT ID를 제출하지 않으면 $6,741 × 10% = $674.10이 더 나갑니다.</p>
+
+          <h3>7-2. Payoneer vs 국내 외화통장 — 같은 $50,841을 바꿀 때 741,440원 차이</h3>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>경로</th><th>계산</th><th>연 비용</th><th>비고</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>Payoneer 인출(1.2%)</strong></td><td>$50,841 × 1.2% = $610.09</td><td><strong>817,523원</strong></td><td>한국 계정 비현지 통화 인출 공개 범위 1.2~4%, 실제 요율은 인출 화면 확인</td></tr>
+                <tr><td><strong>국내 외화통장(우대)</strong></td><td>$50,841 × 0.097% × 1,340 + 수취 10,000원</td><td><strong>76,083원</strong></td><td>국민은행 전신환 스프레드 0.97%의 90% 모바일 우대 가정</td></tr>
+                <tr><td>차이</td><td>—</td><td><strong>741,440원</strong></td><td>연 매출의 0.92%</td></tr>
+                <tr><td>참고: eBay 환전 3% 발생 시</td><td>$42,000 × 3%</td><td>1,688,400원</td><td>리스팅·지급 통화 상이 시</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Payoneer는 마켓 정산금을 달러로 모아 두고 필요할 때 국내 계좌로 옮기는 데 편하지만, <strong>인출 수수료 1.2%가 우대 외화통장(0.097% + 10,000원)보다 741,440원 비쌉니다</strong>. 해외 플랫폼이 국내 은행 계좌 지급을 지원하는지, Payoneer에서 은행으로 보내는 비용이 얼마인지 인출 화면에서 확인해 더 싼 경로를 택하세요. <a href="ebay-global-resell-payoneer-fx.html">5일차 가이드</a>처럼 토스뱅크 외화통장(살 때·팔 때 100% 우대), 카카오뱅크 달러박스(100% 무료)도 비교 대상입니다.</p>
+
+          <h3>7-3. 워터폴 — 매출 80,400,000원에서 세후 29,021,481원까지</h3>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>단계</th><th>항목</th><th>계산</th><th>금액</th><th>매출 대비</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>①</td><td><strong>매출(결제금액)</strong></td><td>$60,000 × 1,340원</td><td><strong>80,400,000원</strong></td><td>100.00%</td></tr>
+                <tr><td>②</td><td>eBay 수수료</td><td>$6,741 × 1,340원</td><td>−9,032,940원</td><td>11.24%</td></tr>
+                <tr><td>③</td><td>Gumroad 수수료</td><td>$2,418 × 1,340원</td><td>−3,240,120원</td><td>4.03%</td></tr>
+                <tr><td>④</td><td>Payoneer 인출 수수료</td><td>$610.09 × 1,340원</td><td>−817,523원</td><td>1.02%</td></tr>
+                <tr><td>⑤</td><td>상품 원가(실물)</td><td>$14,700 × 1,340원</td><td>−19,698,000원</td><td>24.50%</td></tr>
+                <tr><td>⑥</td><td>국제 배송비</td><td>$6 × 1,050건 × 1,340원</td><td>−8,442,000원</td><td>10.50%</td></tr>
+                <tr><td>⑦</td><td>포장재</td><td>1,000원 × 1,050건</td><td>−1,050,000원</td><td>1.31%</td></tr>
+                <tr><td>⑧</td><td>반품 충당금</td><td>3% × 1,050건 = 31.5건 × $30 × 1,340원</td><td>−1,266,300원</td><td>1.58%</td></tr>
+                <tr><td>⑨</td><td>광고비(Promoted Listings 4%)</td><td>$1,680 × 1,340원</td><td>−2,251,200원</td><td>2.80%</td></tr>
+                <tr><td>⑩</td><td>ERP·툴 구독</td><td>$20 × 12개월 × 1,340원</td><td>−321,600원</td><td>0.40%</td></tr>
+                <tr><td>⑪</td><td>통신·소모품</td><td>연 1,200,000원</td><td>−1,200,000원</td><td>1.49%</td></tr>
+                <tr><td>⑫</td><td><strong>사업소득금액</strong></td><td>① − (②~⑪). USD 이익 $26,365.91</td><td><strong>33,080,317원</strong></td><td>41.14%</td></tr>
+                <tr><td>⑬</td><td>부가세(영세율)</td><td>매출세액 0원 · 국내 매입세액 환급 +204,545원</td><td>+204,545원(통과 항목)</td><td>—</td></tr>
+                <tr><td>⑭</td><td>종합소득세·지방소득세</td><td>과표 25,580,317원 → 산출세액 2,577,048원 − IRP 세액공제 1,350,000원 = 종소세 1,227,048원 + 지방 122,705원(절세 전 3,824,752원)</td><td>−1,349,753원</td><td>1.68%</td></tr>
+                <tr><td>⑮</td><td>지역 건강보험료·장기요양</td><td>소득월액 2,756,693원 × 7.19% → 장기요양 13.90%(월 225,757원)</td><td>−2,709,083원</td><td>3.37%</td></tr>
+                <tr><td>⑯</td><td><strong>최종 세후 가처분 순이익</strong></td><td>⑫ − ⑭ − ⑮</td><td><strong>29,021,481원</strong></td><td><strong>36.10%</strong></td></tr>
+                <tr><td>⑰</td><td>노란우산·IRP 적립</td><td>6,000,000 + 9,000,000</td><td>15,000,000원</td><td>적립 후 현금 14,021,481원</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="page-meta">※ 달러 비용 합계는 $33,634.09, 달러 이익은 $26,365.91이며 여기에 환율 1,340원을 곱해 35,330,317원, 원화 고정비 2,250,000원을 빼 33,080,317원이 됩니다. ⑬ 영세율 매입세액 환급 204,545원 = (포장재 1,050,000 + 통신·소모품 1,200,000) × 10 ÷ 110. 수출 실적은 부가가치세 신고 시 영세율로 반영하고, 수출실적명세서·외화입금증명서 등 첨부서류를 갖춰야 합니다(<a href="ebay-global-resell-payoneer-fx.html">5일차 가이드</a>). 환급액은 손익이 아니라 현금 유입이라 워터폴에서 다시 더하지 않았습니다.</p>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>구성</th><th>연 매출</th><th>연 사업소득 기여</th><th>비중</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>eBay 실물만</td><td>$42,000</td><td>12,450,995원</td><td>37.64%</td></tr>
+                <tr><td>Gumroad 디지털</td><td>$18,000</td><td><strong>20,629,321원</strong></td><td><strong>62.36%</strong></td></tr>
+                <tr><td><strong>합계</strong></td><td><strong>$60,000</strong></td><td><strong>33,080,317원</strong></td><td>100.00%</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>매출은 디지털이 30%인데 사업소득은 62.36%를 만듭니다. 원가·배송·반품이 0에 가깝고 수수료도 실효 13.43%로 eBay 실물(13.6% + $0.40 + 1.45% + 배송·원가)보다 낮기 때문입니다. 디지털 상품은 <strong>해외 고객에게 파는 전자적 용역</strong>도 영세율 대상이므로, 디지털 판매 비중을 늘리는 것이 이 사례에서 가장 강력한 마진 개선책입니다.</p>
+
+          <h3>7-4. 환율 ±5% 민감도 — 1,273원이면 사업소득 1,766,516원 감소</h3>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>환율(원/USD)</th><th>USD 이익 $26,365.91 원화</th><th>− 원화 고정비 2,250,000원</th><th>사업소득 증감</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>1,273원(−5%)</td><td>33,563,801원</td><td><strong>31,313,801원</strong></td><td>−1,766,516원(−5.34%)</td></tr>
+                <tr><td><strong>1,340원(기준)</strong></td><td>35,330,317원</td><td><strong>33,080,317원</strong></td><td>0원</td></tr>
+                <tr><td>1,407원(+5%)</td><td>37,096,833원</td><td><strong>34,846,833원</strong></td><td>+1,766,516원(+5.34%)</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>매출과 비용 대부분이 달러라 환율 1% 변동에 사업소득이 약 1.07%씩 움직입니다. 환율이 1,273원으로 내려가면 세후 순이익도 약 133만 원(1,330,374원) 줄어듭니다(한계세율 16.5% + 건보 8.1894% 적용). 수출 영세율 사업자는 <strong>환차손익이 환전한 해에 확정</strong>되므로(소득세법 시행령 제97조), 연말에 달러를 그대로 두면 평가손익을 신고하지 않고 환전한 해에만 반영됩니다.</p>
+          <div class="callout">
+            <strong>사례 5의 결론</strong> — 월 $5,000 복합 셀러의 세후 가처분은 <strong>29,021,481원(매출의 36.10%)</strong>이고 시간당 실수익은 <strong>48,369원</strong>으로 다섯 사례 중 가장 높습니다. 비결은 매출 규모가 아니라 <strong>디지털 비중(사업소득의 62.36%)</strong>과 <strong>영세율·매입세액 환급</strong>, 그리고 <strong>낮은 고정비(2,250,000원)</strong>입니다. 대신 환율·플랫폼 수수료·정산 경로라는 3가지 변수가 원화 수익을 직접 흔듭니다.
+          </div>
+        </section>
+        <!-- ============ 8. 5개 사례 종합 비교 ============ -->
+        <section class="prose-section" id="compare">
+          <h2>8. 5개 사례 종합 비교 — 매출 100원당 어디로 얼마가 빠지는가</h2>
+          <p>다섯 사례를 <strong>매출(결제금액) 100원당</strong>으로 나란히 놓으면 구조가 보입니다. 같은 ‘셀러’라도 수수료·물류·광고·세금이 어디에 몰려 있는지가 완전히 다르고, <strong>매출이 클수록 세금·보험·고정비의 비중이 커져 순마진율이 내려가는</strong> 역설이 반복됩니다.</p>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>항목(매출 100원당)</th><th>1. 부업 간이</th><th>2. 1인 위탁·사입</th><th>3. 로켓그로스·3PL</th><th>4. 중국 사입</th><th>5. eBay+디지털</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>수수료·결제·정산</td><td>4.67원</td><td>4.50원</td><td>8.03원</td><td>4.50원</td><td><strong>16.28원</strong></td></tr>
+                <tr><td>원가·물류·포장</td><td>57.00원</td><td>53.18원</td><td>42.67원</td><td>42.38원</td><td><strong>36.31원</strong></td></tr>
+                <tr><td>반품 충당금</td><td>2.51원</td><td>1.65원</td><td>2.46원</td><td>1.67원</td><td>1.58원</td></tr>
+                <tr><td>광고비</td><td>3.33원</td><td>6.67원</td><td>5.00원</td><td>6.00원</td><td>2.80원</td></tr>
+                <tr><td>고정비·SaaS·보험·이자</td><td>1.67원</td><td>0.86원</td><td>2.68원</td><td>1.61원</td><td>1.89원</td></tr>
+                <tr><td>부가가치세(공급가액 전환)</td><td>0원(간이 면제)</td><td>9.09원</td><td>9.09원</td><td>9.09원</td><td>0원(영세율)</td></tr>
+                <tr><td><strong>사업소득금액</strong></td><td><strong>30.82원</strong></td><td><strong>24.05원</strong></td><td><strong>30.07원</strong></td><td><strong>34.75원</strong></td><td><strong>41.14원</strong></td></tr>
+                <tr><td>종소세·지방소득세</td><td>0.65원</td><td>1.78원</td><td><strong>7.51원</strong></td><td>6.87원</td><td>1.68원</td></tr>
+                <tr><td>건보·장기요양(2027)</td><td>2.52원</td><td>1.97원</td><td>2.46원</td><td>2.85원</td><td>3.37원</td></tr>
+                <tr><td><strong>세후 가처분 순이익</strong></td><td><strong>27.65원</strong></td><td><strong>20.30원</strong></td><td><strong>20.10원</strong></td><td><strong>25.03원</strong></td><td><strong>36.10원</strong></td></tr>
+                <tr><td>노란우산·IRP 적립(참고)</td><td>0원</td><td>7.78원</td><td>2.29원</td><td>3.67원</td><td>18.66원</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="page-meta">※ 모두 결제금액(부가세 포함) 100원 기준입니다. ‘원가·물류·포장’은 사례 1 원가 40.00 + 택배 15.00 + 포장 2.00 = 57.00원, 사례 2 원가 45.45 + 택배 6.82 + 포장 0.91 = 53.18원, 사례 3 원가 38.18 + 로켓그로스·3PL 물류(세이버·서비스 이용료 포함) 4.49 = 42.67원, 사례 4 총착지가 32.08 + 택배·포장 10.30 = 42.38원, 사례 5 원가 24.50 + 국제 배송 10.50 + 포장 1.31 = 36.31원입니다. 사례 3의 수수료 8.03원은 쿠팡 판매수수료 6.68 + 스마트스토어 1.35원입니다. 부가가치세 9.09원은 공급가액(결제금액 ÷ 1.1)으로 전환되는 부분이라 손익 항목이 아닙니다.</p>
+
+          <h3>8-1. 매출 +10%면 세후 순이익은 얼마나 늘까 — 규모가 클수록 작아진다</h3>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>사례</th><th>매출 +10% 증가분</th><th>사업소득 증가</th><th>세금·건보 증가 후 세후 증가</th><th>세후 증가율</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>1. 부업 간이</td><td>+3,600,000원</td><td>+1,169,531원</td><td><strong>+996,565원</strong></td><td><strong>10.01%</strong></td></tr>
+                <tr><td>2. 1인 위탁·사입</td><td>+18,000,000원</td><td>+4,407,231원</td><td><strong>+3,319,112원</strong></td><td><strong>9.08%</strong></td></tr>
+                <tr><td>3. 로켓그로스·3PL</td><td>+48,000,000원</td><td>+15,839,345원</td><td><strong>+8,223,071원</strong></td><td><strong>8.52%</strong></td></tr>
+                <tr><td>4. 중국 사입</td><td>+30,000,000원</td><td>+10,906,584원</td><td><strong>+5,814,366원</strong></td><td><strong>7.74%</strong></td></tr>
+                <tr><td>5. eBay+디지털</td><td>+8,040,000원</td><td>+3,149,122원</td><td><strong>+2,371,623원</strong></td><td><strong>8.17%</strong></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>같은 10% 성장이라도 사례 4·3은 세후 <strong>7.7~8.5%</strong>만 늘고 사례 1은 <strong>10.01%</strong> 늘어납니다. 사례 3·4는 35% 구간(지방 포함 38.5%)과 건보 8.1894%가 겹치는 데다, 변동비(원가·물류·광고)도 매출과 함께 늘기 때문입니다. 실제로 사례 3은 매출 +10%(4,800만 원)가 사업소득 1,500만 원대를 만들지만 과표가 1억 5,000만 원 구간을 넘어서며 한계세율이 35%→38%로 올라 세후 증가가 822만 원대에 머뭅니다. <strong>매출을 키우는 것보다 원가율·광고비·반품률을 1%p 낮추는 것이 순이익에 더 크게 작용하는 구간</strong>입니다.</p>
+
+          <h3>8-2. 사례별 최대 리스크와 1순위 개선 레버</h3>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>사례</th><th>최대 리스크</th><th>1순위 개선 레버(이 글의 숫자 기준)</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>1. 부업 간이</td><td>반품률·투입 시간 과다 → 최저시급 미만</td><td>월 60시간을 50시간으로 줄이면 시간당 13,824원 → <strong>16,588원</strong>(+20%). 반품률 5%→3%면 <strong>360,780원</strong> 절감(2%p × 1,800건 × 10,021.67원)</td></tr>
+                <tr><td>2. 1인 위탁·사입</td><td>광고 의존(ROAS 450%)·반품 8%</td><td>안심케어 순절감 <strong>765,000원</strong>, 노란우산·IRP 절세 <strong>2,309,999원</strong>. ROAS가 316.7% 아래로 내려가면 광고 중단</td></tr>
+                <tr><td>3. 로켓그로스·3PL</td><td>한계세율 38.5% + 건보 8.1894%, 반품 12%</td><td>반품률 12%→10%면 세이버 없이 <strong>228,000원</strong> 절감, 셀러월렛으로 조달하면 이자 <strong>606,600원</strong> 절감</td></tr>
+                <tr><td>4. 중국 사입</td><td>환율·관세·결제수단</td><td>한중 FTA <strong>5,782,234원</strong>, 콰징바오 결제 <strong>1,766,794원</strong> 절감. 판매가 17,936.76원 아래로 인하 금지</td></tr>
+                <tr><td>5. eBay+디지털</td><td>환율 ±5%·정산 경로·플랫폼 수수료</td><td>우대 외화통장으로 <strong>741,440원</strong> 절감, 디지털 비중 확대(매출 30%로 사업소득 <strong>62.36%</strong> 기여)</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="callout">
+            <strong>다섯 사례를 관통하는 하나의 공식</strong> — <strong>세후 가처분 = 결제금액 − 부가세(통과) − 수수료 − 원가·물류·포장 − 반품(r × L) − 광고비 − 고정비·이자 − 종소세·지방세 − 건보·장기요양</strong>. 어느 항목 하나를 빼면 순마진율이 3~10%p씩 부풀려집니다. 마진 계산기(<a href="../index.html#calculator">index.html#calculator</a>)에 이 순서대로 값을 넣으면 이 글의 5개 표가 그대로 재현됩니다.
+          </div>
+        </section>
+        <!-- ============ 9. 종합 FAQ ============ -->
+        <section class="prose-section" id="faq">
+          <h2>9. 리셀러 마진 계산기 종합 FAQ 12문항</h2>
+          <p>1~13일차 가이드에서 가장 많이 나온 질문을 한곳에 모았습니다. 답마다 이 글의 5개 사례 숫자를 붙였으니, 본인 사업에 맞는 사례를 찾아 대입하면 됩니다.</p>
+
+          <h3>Q1. 명목 마진 30%인데 왜 통장에 돈이 안 남나요?</h3>
+          <p>‘명목 마진 30%’는 보통 <strong>(공급가액 − 원가) ÷ 공급가액</strong>입니다. 여기서 마켓 수수료, 택배, 포장, 광고비, 반품 충당금이 차례로 빠지면 공헌이익은 1%대로 줄어듭니다.</p>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>단계(판매가 33,000원, 원가율 70%)</th><th>계산</th><th>금액</th><th>공급가액 대비</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>공급가액</td><td>33,000 ÷ 1.1</td><td>30,000.00원</td><td>100.00%</td></tr>
+                <tr><td>원가</td><td>30,000 × 70%</td><td>−21,000.00원</td><td>70.00%</td></tr>
+                <tr><td>마켓 수수료</td><td>30,000 × 4.947%</td><td>−1,484.10원</td><td>4.95%</td></tr>
+                <tr><td>출고 택배비</td><td>3,000 ÷ 1.1</td><td>−2,727.27원</td><td>9.09%</td></tr>
+                <tr><td>포장재</td><td>400 ÷ 1.1</td><td>−363.64원</td><td>1.21%</td></tr>
+                <tr><td>광고비(순매출의 10%)</td><td>30,000 × 10%</td><td>−3,000.00원</td><td>10.00%</td></tr>
+                <tr><td>반품 충당금(반품률 8%)</td><td>8% × 11,290.55원</td><td>−903.24원</td><td>3.01%</td></tr>
+                <tr><td><strong>공헌이익</strong></td><td>—</td><td><strong>521.75원</strong></td><td><strong>1.74%</strong></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>명목 마진 30%가 <strong>공헌이익 1.74%</strong>로 줄었고, 여기서 고정비를 빼면 적자일 수 있습니다. 광고비를 0으로 두면 3,521.75원, 반품을 0으로 두면 1,424.99원, 둘 다 0으로 두면 4,424.99원으로 늘어납니다. 사례 2도 명목 마진 50%가 <strong>실효 순마진율 20.30%</strong>로 내려갔습니다. 수수료·택배·포장·광고·반품·세금·건보를 모두 넣어야 ‘통장에 남는 마진’이 됩니다.</p>
+
+          <h3>Q2. VAT 포함가와 공급가액 계산에서 어디서 틀리기 쉬운가요?</h3>
+          <p>가장 흔한 실수가 <strong>결제금액 × 10%를 매출세액으로 계산</strong>하는 것입니다. 결제금액 110,000원이라면 공급가액 100,000원, 매출세액은 <strong>10,000원</strong>입니다. 결제금액 × 10%로 계산하면 11,000원이 되어 <strong>1,000원을 과대계상</strong>하고, 그만큼 마진율이 왜곡됩니다. 부가가치세 신고에서도 공급가액 기준으로 적어야 하며, 매출세액 10,000원에서 매입세액(원가 50,000원 × 10% = 5,000원)을 빼면 납부세액은 5,000원입니다. 이 5,000원은 손익 항목이 아니라 고객이 낸 부가세 10,000원에서 나가는 <strong>통과 항목</strong>이므로, 워터폴에서 매출(공급가액)과 함께 이중 차감하지 않습니다. 간이과세자만 예외적으로 <strong>공급대가 × 부가가치율 15% × 10%</strong>를 납부세액으로 계산합니다(공급대가 1,000,000원 → 15,000원).</p>
+
+          <h3>Q3. 간이과세자가 일반과세자로 바뀌면 가격을 몇 % 올려야 하나요?</h3>
+          <p>간이과세자는 부가세가 공급대가의 <strong>1.5%</strong>(부가가치율 15% × 10%)라 1,000,000원을 받으면 15,000원만 내고 <strong>985,000원(98.5%)</strong>이 남습니다. 일반과세자는 공급가액의 10%에서 매입세액을 빼고 내므로, 같은 판매가를 유지하면 순수취율이 <strong>원가율×매입세액</strong>에 따라 달라집니다. 간이 때와 같은 순수취를 유지하려면 다음만큼 인상해야 합니다.</p>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>원가율(공급가액 기준)</th><th>일반과세 순수취율</th><th>판매가 인상률(간이와 동일 순수취)</th><th>간이 납부세액(공급대가 100만 원)</th><th>일반 납부세액(공급가액 100만 원)</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>40%</td><td>94.55%</td><td><strong>4.18%</strong></td><td>15,000원</td><td>60,000원</td></tr>
+                <tr><td><strong>50%</strong></td><td><strong>95.45%</strong></td><td><strong>3.19%</strong></td><td>15,000원</td><td>50,000원</td></tr>
+                <tr><td>60%</td><td>96.36%</td><td><strong>2.22%</strong></td><td>15,000원</td><td>40,000원</td></tr>
+                <tr><td>70%</td><td>97.27%</td><td><strong>1.26%</strong></td><td>15,000원</td><td>30,000원</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>즉 <strong>3% 안팎(원가율 50% 기준 3.19%)</strong> 올리면 간이 때와 같은 순수취를 유지합니다. 다만 인상하지 않아도 <strong>세금계산서 발급이 가능해져 B2B·도매 거래가 열리는</strong> 편익이 큽니다. 간이과세 기준 1억 400만 원을 넘으면 그해 7월 1일부터 일반과세로 전환되며(예: 2026년 공급대가 초과 → 2027-07-01 전환), 2억 원 상향안(의안 2222009·2224454)은 2026-12-31 기준 국회 심사 중으로 아직 확정되지 않았습니다.</p>
+
+          <h3>Q4. 광고비·반품·건보료까지 넣고 마진 계산기를 쓰는 순서는?</h3>
+          <p>마진 계산기(<a href="../index.html#calculator">index.html#calculator</a>)에 아래 순서로 넣으면 이 글의 워터폴이 그대로 재현됩니다.</p>
+          <ol>
+            <li><strong>결제금액·공급가액</strong>: 판매가(부가세 포함)와 과세유형(일반/간이)을 먼저 고릅니다. 일반과세면 공급가액 자동 환산.</li>
+            <li><strong>마켓·PG 수수료</strong>: 스마트스토어 4.947%(영세), 쿠팡 4~10.9%, eBay 13.6%+1.45%+$0.40, Gumroad 실효 13.43%. 결제·정산·환전 수수료까지.</li>
+            <li><strong>원가</strong>: 국내 사입가는 VAT 제외, 해외 사입은 총착지가(CIF+관세+물류+결제+KC 상각).</li>
+            <li><strong>배송·포장</strong>: 택배 3,000원(→2,727.27원), 포장 400원(→363.64원). 무료배송이면 판매가에 포함.</li>
+            <li><strong>반품 충당금</strong>: 반품률 r × 반품 1건 손실 L(왕복 택배+포장+11분 인건비+광고비 매몰+재판매 불가 원가−고객 반품비 순액). ‘기타 비용’에 건당 금액으로 넣습니다.</li>
+            <li><strong>광고비</strong>: 월 광고비 × 12. ROAS가 손익분기 ROAS(1 ÷ 공헌이익률, 결제액 기준 ×1.1) 아래면 광고 중단.</li>
+            <li><strong>고정비·보험·이자</strong>: ERP·SaaS, PL·화재보험, 임차료, 통신·소모품, 정책자금 이자를 연 단위로 합산.</li>
+            <li><strong>부가세</strong>: 일반과세는 매출세액 − 매입세액을 별도 확인(손익 반영 0). 간이는 공급대가 × 15% × 10%(4,800만 원 미만 면제).</li>
+            <li><strong>종합소득세·지방소득세</strong>: 사업소득금액 − 기본공제 150만 − 노란우산(600/500/400/200만) → 8구간 세율 → IRP·연금저축 세액공제(15%/12%) → 지방 10%.</li>
+            <li><strong>건강보험료·장기요양</strong>: 사업소득금액 ÷ 12 × 7.19% + 재산점수 × 211.5원 → 장기요양 × 13.90%(2027). 마지막에 <strong>시간당 실수익</strong>(세후 ÷ 투입시간)까지 확인.</li>
+          </ol>
+
+          <h3>Q5. 2027년 1월(부가세)·5월(종소세) 신고 전 체크리스트는?</h3>
+          <p><strong>1월 25일(월) 2026년 2기 부가세 확정신고</strong> 전에 ① 7~12월 매출·매입 전자세금계산서 합계 대사, ② 카드·현금영수증 매출 누락 확인, ③ 반품·취소(카드취소일 기준) 차감, ④ 수입세금계산서(사례 4) 반영, ⑤ 영세율 수출실적명세서·외화입금증명서(사례 5), ⑥ 간이과세자는 공급대가 4,800만 원 미만 여부와 납부면제 확인, ⑦ 카드 매출 세액공제 1.3%(일반과세, 2027-12-31까지 연장) 적용 여부를 확인합니다. <strong>2027년 5월 1일~31일 2026년 귀속 종합소득세</strong> 전에는 ① 사업소득금액(장부 또는 단순경비율 추계 — 2026년 귀속 경비율은 2027년 3월 말 고시 예정) 결정, ② 노란우산 소득공제 구간(600/500/400/200만) 확인, ③ IRP·연금저축 900만 원 세액공제(2026년 납입분), ④ 성실신고확인 대상(도소매 15억 원 이상) 여부, ⑤ 6월 30일(수) 성실신고 기한, ⑥ 지역 건보료는 종소세 신고 후 11월 확정 정산된다는 점을 확인합니다.</p>
+
+          <h3>Q6. 부업으로 간이과세자인데 건강보험료가 붙나요?</h3>
+          <p>붙습니다. 사업자등록이 있는 사업소득자는 소득이 2,000만 원 이하여도 직장가입자의 피부양자 자격을 유지할 수 없습니다(11일차 가이드). 사례 1은 사업소득금액 11,095,312원으로 소득월액 924,609원, 월 건강보험료 66,479원 + 장기요양 9,241원 = <strong>월 75,720원, 연 908,641원</strong>입니다. 소득이 적어도 <strong>월 최저 20,160원</strong>은 내야 하고, 2027년부터는 장기요양보험료율이 건강보험료의 13.90%(2026년 13.14%)로 올라 월 부담이 조금 늘었습니다(2027년 지역 월 보험료 상한 4,715,790원·하한 20,160원, 보건복지부고시 제2026-280호). 소득이 줄었으면 ‘지역보험료 조정신청’(휴·폐업·소득 감소 시)을 활용할 수 있습니다.</p>
+
+          <h3>Q7. 노란우산·IRP를 넣으면 세후가 얼마나 달라지나요?</h3>
+          <p>사례 2에서는 <strong>2,309,999원</strong>(노란우산 500만 원 소득공제 825,000원 + IRP 900만 원 세액공제 1,485,000원)이 줄어 실효 순마진율이 19.02% → <strong>20.30%</strong>로 올라갔습니다. 사례 3은 1,958,000원(노란우산 200만 × 35% 구간 + IRP 900만 × 12%), 사례 5는 2,474,999원(노란우산 600만 + IRP 900만 × 15%)입니다. 주의할 점은 ① 노란우산 한도가 사업소득금액 구간에 따라 600/500/400/200만 원으로 줄어드는 것, ② IRP 세액공제율이 종합소득금액 4,500만 원을 넘으면 15%→12%로 내려가는 것, ③ <strong>둘 다 건보료 부과소득에서는 차감되지 않아</strong> 건보료는 그대로라는 것입니다. 세액공제는 산출세액 한도 내에서만 받을 수 있으므로(사례 5처럼 소득이 작으면) 납입 전에 예상 세액을 먼저 계산하세요.</p>
+
+          <h3>Q8. 쿠팡 로켓그로스와 3PL 중 뭐가 유리한가요?</h3>
+          <p>단가만 보면 로켓그로스(소형 입출고 650원 + 배송 1,250원 = <strong>1,900원/건</strong>)가 3PL(콜로세움 공개단가 기준 택배 2,400 + 작업 600 + 박스 220 + 완충 80 + 입고·보관 배분 500 = <strong>3,800원/건</strong>)보다 건당 1,900원 쌉니다. 사례 3의 로켓그로스 5,600건이면 연 10,640,000원 차이입니다. 다만 ① 로켓그로스는 <strong>사이즈·카테고리·최종 판매가에 따라 요금이 달라지고 VAT 별도</strong>이며, 프로모션 최저가·무료 한도는 <strong>2027-02 이후 요금이 아직 발표되지 않았습니다</strong>(2027-01-31 계약 동의 마감, 2027-02-01 기존 약관 종료). ② 반품이 많으면 세이버(월 99,000원, 소형 기준 월 53건이 본전)를 써야 하고, ③ 개봉 검수·부분 환불·리퍼 판매가 필요하면 3PL이 맞습니다. 반품률 12%면 세이버가 108,000원 유리하지만 10%면 세이버 없이 228,000원이 더 쌉니다.</p>
+
+          <h3>Q9. 해외 사입 때 한중 FTA를 꼭 써야 하나요?</h3>
+          <p>품목 세율 차이가 큰 품목이면 반드시 써야 합니다. 사례 4의 무선이어폰(HS 8518.30)은 일반세율 8% → 한중 FTA 1.6%로, 관세가 7,227,792원에서 1,445,558원으로 줄어 <strong>5,782,234원</strong>이 절약됩니다. C/O는 기관발급(협정부호 112)이며 유효기간 1년, 인보이스·패킹리스트와 품명·수량·금액이 일치해야 합니다. 단 <strong>수입 부가세 감소(578,223원)는 매입세액 공제로 환원되므로 손익 개선이 아닙니다</strong>. 품목별 세율(머리핀·가방·보온병 0%, 무선이어폰 1.6%, 가죽 핸드백 3.2%, 면 티셔츠 2.6%, 운동화 9.1%)은 9일차 가이드 표를 통관 전에 확인하고, 품목 분류가 달라지면 FTA 적용 자체가 바뀔 수 있습니다.</p>
+
+          <h3>Q10. 영세율 수출이면 부가세 신고는 어떻게 되나요?</h3>
+          <p>수출(영세율) 매출은 매출세액이 0%이므로, 국내에서 낸 매입세액을 <strong>돌려받습니다</strong>. 사례 5는 영세율 매출 80,400,000원, 국내 매입세액(포장재·통신·소모품) 환급 <strong>204,545원</strong>입니다. 신고 시 수출실적명세서, 외화입금증명서, 소포수령증 등 첨부서류를 갖춰야 하며(5일차 가이드), 환급액은 손익이 아닌 <strong>현금 유입</strong>이라 워터폴에서 다시 더하지 않았습니다. 다만 간이과세자는 영세율이 적용돼도 매입세액 환급이 없으므로(0.5%만 공제), 수출 비중이 큰 셀러는 일반과세가 유리합니다.</p>
+
+          <h3>Q11. 환율이 5% 빠지면 얼마나 타격인가요?</h3>
+          <p>사례 5(월 $5,000, 연 $60,000)는 환율 1,340원에서 1,273원(−5%)으로 내려가면 사업소득이 <strong>1,766,516원(−5.34%)</strong> 줄고, 세금·건보 감소를 반영한 세후 순이익은 <strong>1,330,374원</strong> 줄어듭니다. 반대로 사례 4(중국 사입, 달러 결제)는 환율이 5% 오르면 총착지가가 <strong>4,621,771원</strong> 늘어 사업소득이 104,240,643원 → 99,618,872원으로 줄어듭니다. 환차손익은 <strong>환전한 해에 확정</strong>되므로(소득세법 시행령 제97조), 달러 잔액을 연말까지 들고 있으면 그해 신고에는 평가손익이 없습니다. 수출입 비중이 큰 셀러는 환율 5% 변동 시나리오를 손익계산서에 미리 넣어 두세요.</p>
+
+          <h3>Q12. 매출만 올리면 순이익이 비례해서 늘어나나요?</h3>
+          <p>아닙니다. 매출 +10%일 때 세후 순이익 증가율은 사례 1 <strong>10.01%</strong>, 사례 2 9.08%, 사례 3 <strong>8.52%</strong>, 사례 4 7.74%, 사례 5 8.17%로, 세금·건보 구간이 높은 사례일수록 작습니다. 반대로 원가율을 1%p 낮추면 세후 순이익은 사례 2 <strong>+1,232,355원</strong>, 사례 3 <strong>+2,326,281원</strong>, 사례 4 <strong>+1,453,925원</strong>, 사례 5 <strong>+605,497원</strong> 늘어납니다. 사례 3·4처럼 35% 구간(지방 포함 38.5%)에 걸친 셀러는 <strong>매출 확대보다 원가율·반품률·광고비율을 1%p씩 낮추는 개선</strong>이 순이익에 더 직접적입니다. 매출 2배보다 마진 1%p가 먼저입니다.</p>
+        </section>
+        <!-- ============ 10. 2027년 세무 일정표와 체크리스트 ============ -->
+        <section class="prose-section" id="calendar">
+          <h2>10. 2027년 세무 일정표와 신고 전 체크리스트</h2>
+          <p>2027년 1월 1일은 금요일이고, 1월 10일·1월 31일은 일요일이라 세무 기한이 하루씩 밀립니다(국세기본법 제5조). 남은 기한을 날짜로 정리했습니다.</p>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>날짜(요일)</th><th>할 일</th><th>대상</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>2027-01-01(금)</strong></td><td>최저임금 10,700원 · 장기요양보험료율 13.90% · 국민연금 10% · 고용보험 실업급여 2.0% · 프리랜서 원천징수 2.2% 시행</td><td>전 사업자</td></tr>
+                <tr><td>2027-01-11(월)</td><td>2026년 12월분 원천세 신고·납부(1월 10일이 일요일)</td><td>직원을 둔 사업자</td></tr>
+                <tr><td><strong>2027-01-25(월)</strong></td><td><strong>2026년 2기 부가가치세 확정신고·납부</strong>(개인 일반 2026년 7~12월분, 간이 2026년 1~12월분. 간이는 납부면제도 신고)</td><td>전 과세사업자</td></tr>
+                <tr><td>2027-01-31(일)</td><td>쿠팡 로켓그로스 2027년 계약 동의 마감(2027-02-01 기존 약관 종료)</td><td>로켓그로스 셀러</td></tr>
+                <tr><td>2027-02-01(월)</td><td>로켓그로스 2027년 계약 시작(요금·무료 한도는 공지 확인)</td><td>로켓그로스 셀러</td></tr>
+                <tr><td>2027-02-14(일)</td><td>스마트스토어 Npay 수수료 등급 갱신(2027년 상반기 등급은 2월 14일 결제분부터 적용 — 판매자센터에서 확인)</td><td>스마트스토어 셀러</td></tr>
+                <tr><td>2027-03-31(수) 무렵</td><td>2026년 귀속 단순경비율·기준경비율 고시(2025년 귀속 도소매 단순경비율 86.0%는 국세청고시 제2026-14호)</td><td>추계신고 대상</td></tr>
+                <tr><td><strong>2027-05-01(토)~05-31(월)</strong></td><td><strong>2026년 귀속 종합소득세·지방소득세 확정신고·납부</strong></td><td>개인사업자</td></tr>
+                <tr><td><strong>2027-06-30(수)</strong></td><td>성실신고확인서 제출·납부(도소매 매출 15억 원 이상 등)</td><td>성실신고확인 대상</td></tr>
+                <tr><td>2027-07-01(목)</td><td>간이과세 → 일반과세 전환(2026년 공급대가 1억 400만 원 이상)</td><td>해당 간이과세자</td></tr>
+                <tr><td><strong>2027-07-26(월)</strong></td><td><strong>2027년 1기 부가가치세 확정신고</strong>(7월 25일이 일요일)</td><td>일반과세자</td></tr>
+                <tr><td>2027년 11월</td><td>지역 건강보험료 확정소득 정산 고지(2026년 소득 확정 기준)</td><td>지역가입자</td></tr>
+                <tr><td>2027-12-31(금)</td><td>노란우산공제·IRP·연금저축 2027년분 납입 마감(납입한 해 귀속)</td><td>절세 계좌 이용자</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>10-1. 2027년 1월 1일부터 달라지는 것 — 확정과 미확정 구분</h3>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>항목</th><th>2026년 → 2027년</th><th>근거·상태</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>최저임금</td><td>10,320원 → <strong>10,700원</strong>(+380원, +3.68%) · 월 2,156,880원 → 2,236,300원</td><td>고용노동부고시 제2026-60호 — 확정</td></tr>
+                <tr><td>건강보험료율</td><td>7.19% → <strong>7.19% 동결</strong>(직장 근로자 3.595%)</td><td>건정심 2026-09-08 — 확정</td></tr>
+                <tr><td>장기요양보험료율</td><td>건보료의 13.14% → <strong>13.90%</strong>(소득 대비 0.9448% → 0.9994%)</td><td>대통령령 제37003호(2026-12-29 공포, 2027-01-01 시행) — 확정</td></tr>
+                <tr><td>지역가입자 월 보험료 상·하한</td><td>상한 4,591,740원 → <strong>4,715,790원</strong> · 하한 20,160원 유지(직장 보수월액 상한 9,431,580원)</td><td>보건복지부고시 제2026-280호(2026-12-28, 2027-01-01 시행) — 확정</td></tr>
+                <tr><td>국민연금 보험료율</td><td>9.5% → <strong>10.0%</strong>(근로자·사업주 각 4.75% → 5.0%)</td><td>국민연금법 부칙 — 확정(2027년 1월분부터)</td></tr>
+                <tr><td>고용보험(실업급여)</td><td>1.8% → <strong>2.0%</strong>(근로자 0.9% → 1.0%)</td><td>대통령령 제37053호(2026-12-31 공포) — 확정</td></tr>
+                <tr><td>프리랜서 인적용역 원천징수</td><td>3.3% → <strong>2.2%</strong>(소득세 2% + 지방 0.2%)</td><td>2027-01-01 이후 지급분 — 확정</td></tr>
+                <tr><td>카드·현금영수증 매출 세액공제</td><td>1.3%·연 1,000만 원 → <strong>2027-12-31까지 연장</strong>(2028년 1%·500만 원)</td><td>2026-12-22 공포 조세특례제한법 — 확정</td></tr>
+                <tr><td>2026년 개정 소득세 항목</td><td>월세 세액공제 1,400만 원, 부양가족 기본공제 소득요건 등은 <strong>2027년 지급·과세기간분부터</strong>(2026년 귀속 신고에는 미적용)</td><td>소득세법 법률 제22151호(2026-12-22 공포)</td></tr>
+                <tr><td>간이과세 기준 2억 원 상향</td><td>현행 1억 400만 원 유지(납부면제 4,800만 원)</td><td>의안 2222009·2224454 <strong>국회 심사 중 — 미확정</strong>(2026-12-31 기준)</td></tr>
+                <tr><td>2027년 건보 부과체계 개편</td><td>—</td><td>지역 최저 22,260원·상한 612만 원·보수외 공제 1,000만 원 등 논의 단계 — <strong>미확정</strong></td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>10-2. 1월 25일 부가세 신고 전 체크리스트 (10항목)</h3>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>#</th><th>점검 항목</th><th>기준·확인법</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>1</td><td>7~12월 매출·매입 전자세금계산서 합계를 홈택스 조회분과 대사했는가</td><td>누락 매출세액은 가산세(과소 10%·부정 40%)</td></tr>
+                <tr><td>2</td><td>카드·현금영수증 매출(부가세 포함)을 공급가액·세액으로 분리했는가</td><td>결제금액 ÷ 1.1 = 공급가액, 세액 = 공급가액 × 10%</td></tr>
+                <tr><td>3</td><td>반품·취소를 카드취소일(또는 수정세금계산서 환입일)이 속한 기간에 차감했는가</td><td>12월 판매·1월 취소는 2027년 1기로 이동(13일차 가이드)</td></tr>
+                <tr><td>4</td><td>수입 부가세(사례 4)를 수입세금계산서로 반영했는가</td><td>FTA 적용 시 9,179,296원(사례 4)</td></tr>
+                <tr><td>5</td><td>영세율 수출실적명세서·외화입금증명서를 준비했는가(사례 5)</td><td>매입세액 환급 204,545원</td></tr>
+                <tr><td>6</td><td>간이과세자는 공급대가 4,800만 원 미만(납부면제)·1억 400만 원 미만 확인</td><td>면제도 1월 25일까지 신고. 1억 400만 초과 시 7월 1일 전환</td></tr>
+                <tr><td>7</td><td>카드 매출 세액공제(1.3%·연 1,000만 원) 적용 여부 확인</td><td>일반과세자 카드·현금영수증 매출분, 2027-12-31까지 연장</td></tr>
+                <tr><td>8</td><td>매입세액 불공제 항목(비영업용 승용차·접대비·면세 등)을 섞지 않았는가</td><td><a href="business-card-vs-cash-sourcing-tax.html">4일차 가이드</a> 불공제 8종</td></tr>
+                <tr><td>9</td><td>플랫폼 수수료·물류비 매입세액(쿠팡 sales·쿠팡풀필먼트·네이버파이낸셜)을 빠뜨리지 않았는가</td><td>사례 3 매입세액 27,774,601원</td></tr>
+                <tr><td>10</td><td>납부세액·환급액을 자금계획에 반영했는가</td><td>사례 2 4,661,400 / 사례 3 15,861,763 / 사례 4 11,689,341 / 사례 5 환급 204,545</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>10-3. 5월 종합소득세 신고 전 체크리스트 (10항목)</h3>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>#</th><th>점검 항목</th><th>기준·확인법</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>1</td><td>사업소득금액을 장부(간편장부·복식부기) 또는 단순경비율로 확정했는가</td><td>사례 1: 단순경비율 86.0%가 간편장부보다 399,651원 유리</td></tr>
+                <tr><td>2</td><td>복식부기 의무(도소매 연 3억 초과)에 따라 장부를 작성했는가</td><td>사례 3·4 해당. 기장세액공제 20%·최대 100만 원</td></tr>
+                <tr><td>3</td><td>노란우산 소득공제 구간(600/500/400/200만 원)을 확인했는가</td><td>사업소득 4,000만·6,000만·1억 기준</td></tr>
+                <tr><td>4</td><td>IRP·연금저축 2026년 납입액(최대 900만 원)을 세액공제로 반영했는가</td><td>종합소득금액 4,500만 이하 15%(지방 포함 16.5%), 초과 12%(13.2%)</td></tr>
+                <tr><td>5</td><td>필요경비 증빙(적격증빙 3만 원 초과)을 갖췄는가</td><td>미수취 시 2% 가산세(<a href="business-card-vs-cash-sourcing-tax.html">4일차 가이드</a>)</td></tr>
+                <tr><td>6</td><td>반품충당부채를 장부에 계상했다면 세무조정했는가</td><td>추정 충당금은 손금불산입(<a href="return-rate-hidden-cost-reseller.html">13일차 가이드</a>)</td></tr>
+                <tr><td>7</td><td>이자비용(정책자금·선정산)을 필요경비로 처리했는가</td><td>사업용 차입금 이자만. 사례 3 1,716,000원</td></tr>
+                <tr><td>8</td><td>성실신고확인 대상(도소매 15억 원 이상)인지 확인했는가</td><td>대상이면 6월 30일(수)까지 확인서 제출</td></tr>
+                <tr><td>9</td><td>지역 건보료·장기요양료를 세후 계산에 넣었는가</td><td>부과소득 = 사업소득금액 ÷ 12 × 7.19% (+재산점수 211.5원) → 장기 13.90%</td></tr>
+                <tr><td>10</td><td>신고 후 11월 확정 정산과 분납(소득월액 12회·리플릿 10회) 일정을 확인했는가</td><td>11~12월 조정신청은 2년 정산(<a href="seller-insurance-pl-fire-nhis.html">11일차 가이드</a>)</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>10-4. 매월·분기 마진 점검 체크리스트 (8항목)</h3>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr><th>#</th><th>점검 항목</th><th>기준선(이 글의 사례)</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>1</td><td>이번 달 실효 순마진율(세후 ÷ 결제금액)</td><td>사례 1 27.65% · 사례 2 20.30% · 사례 3 20.10% · 사례 4 25.03% · 사례 5 36.10%</td></tr>
+                <tr><td>2</td><td>반품률 × 반품 1건 손실 L</td><td>L: 10,021.67(사례 1) · 10,393.58(2) · 12,279.85(3) · 12,548.90(4)</td></tr>
+                <tr><td>3</td><td>ROAS vs 손익분기 ROAS</td><td>사례 2: 실적 450% vs 손익분기 316.7%</td></tr>
+                <tr><td>4</td><td>광고비 비중(공급가액 대비)</td><td>사례 2 7.33% · 사례 3 5.50% · 사례 4 6.60%</td></tr>
+                <tr><td>5</td><td>수수료율 등급·요율 변동</td><td>Npay 등급 반기 갱신, 쿠팡 프로모션 종료, eBay 요율</td></tr>
+                <tr><td>6</td><td>반품·보관 비용 고정제(세이버·안심케어) 본전 건수</td><td>세이버 소형 53건/월, 안심케어 반품 편도 4,000원</td></tr>
+                <tr><td>7</td><td>조달 금리(정책자금·셀러월렛·선정산)</td><td>5.72% vs 3.698% vs 16.425%</td></tr>
+                <tr><td>8</td><td>시간당 실수익(세후 ÷ 투입시간)</td><td>사례 1 13,824원 · 2 20,299원 · 3 40,199원 · 4 46,932원 · 5 48,369원</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="callout">
+            <strong>1월에 꼭 해 둘 세 가지</strong> — ① <strong>1월 25일 전에 2026년 2기 부가세</strong>를 신고·납부(간이는 납부면제도 신고). ② <strong>로켓그로스 2027년 계약</strong>을 1월 31일 전에 동의하고, 2월 1일 이후 요금·무료 한도를 확인. ③ <strong>2026년 귀속 종합소득세(5월)와 2027년 절세 계좌(12월 31일 마감)</strong>를 캘린더에 넣고, 노란우산·IRP 납입은 연말에 몰아 하지 말고 월별로 나눠 넣기.
+          </div>
+        </section>
+
+        <div class="ad-slot" role="complementary" aria-label="광고 영역">
+          <span>광고 영역 · Google AdSense (가이드 본문 중단)</span>
+        </div>
+        <!-- ============ 11. 기준일과 출처 ============ -->
+        <section class="prose-section" id="sources">
+          <h2>11. 기준일과 출처 — 13편 시리즈 전체 안내</h2>
+          <p>이 글의 법령·요율·수수료·요금은 <strong>2027년 1월 1일</strong>까지 공개된 공식 자료를 확인해 정리했습니다. 요율·요금·프로모션은 사전 고지 후 바뀔 수 있으므로, 실제 판매·신고 전에는 아래 공식 페이지와 판매자센터 화면을 다시 확인하세요.</p>
+          <ul class="source-list">
+            <li><strong>법령·세율·일정</strong> — 국세청 종합소득세 세율 안내(8구간 6~45%): <a href="https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7670&amp;mi=2231" rel="nofollow noopener" target="_blank">nts.go.kr</a>, 국세청 2027년 세무일정: <a href="https://www.nts.go.kr/nts/ad/taxSchdul/selectList.do?taxYear=2027" rel="nofollow noopener" target="_blank">nts.go.kr</a>, 국세청 종합소득세 신고 안내: <a href="https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7667" rel="nofollow noopener" target="_blank">nts.go.kr</a>, 소득세법·부가가치세법·조세특례제한법: <a href="https://www.law.go.kr/" rel="nofollow noopener" target="_blank">law.go.kr</a>, 노란우산공제 소득공제 한도 안내: <a href="https://www.8899.or.kr/cmnsCnts/view?menuId=C070301010" rel="nofollow noopener" target="_blank">8899.or.kr</a>, 노란우산공제 중소기업중앙회 안내: <a href="https://www.kbiz.or.kr/ko/contents/contents/contents.do?mnSeq=337" rel="nofollow noopener" target="_blank">kbiz.or.kr</a>.</li>
+            <li><strong>2027년 시행 요율·고시</strong> — 월별 건강보험료액 상한·하한 고시(보건복지부고시 제2026-280호, 2026-12-28, 2027-01-01 시행: 지역 상한 4,715,790원·하한 20,160원): <a href="https://www.law.go.kr/LSW/admRulInfoR.do?admRulSeq=2100000290764" rel="nofollow noopener" target="_blank">law.go.kr</a>, 2027년 최저임금 10,700원(최저임금위원회 결정·고시): <a href="https://www.minimumwage.go.kr/minWage/policy/decisionMain.do" rel="nofollow noopener" target="_blank">minimumwage.go.kr</a>·<a href="https://www.minimumwage.go.kr/customer/news/view.do?bultnId=4774" rel="nofollow noopener" target="_blank">고시 공고</a>, 2027년 달라지는 것(장기요양 13.90%·대통령령 제37003호, 국민연금 10%, 고용보험 2.0%·대통령령 제37053호, 프리랜서 원천징수 2.2%): <a href="https://fincalc.kr/changes-2027/" rel="nofollow noopener" target="_blank">fincalc.kr</a>·<a href="https://www.kukinews.com/article/view/kuk202612290017" rel="nofollow noopener" target="_blank">국민일보</a>·<a href="https://biz.damoaplus.com/tips/tip-51.html" rel="nofollow noopener" target="_blank">다모아 창업연구소</a>, 국민건강보험공단 보험료율 안내: <a href="https://www.nhis.or.kr/nhis/policy/wbhada02000m01.do" rel="nofollow noopener" target="_blank">nhis.or.kr</a>, 국민건강보험공단 지역가입자 보험료 계산: <a href="https://www.nhis.or.kr/nhis/minwon/retrieveLocalCalcView.do" rel="nofollow noopener" target="_blank">nhis.or.kr</a>.</li>
+            <li><strong>스마트스토어·네이버페이</strong> — Npay 주문관리 수수료 등급별 요율(영세 1.947%~일반 3.630%, 2025-10-01 결제분부터): <a href="https://help.sell.smartstore.naver.com/faq/content.help?faqId=3713" rel="nofollow noopener" target="_blank">help.sell.smartstore.naver.com</a>·<a href="https://help.sell.smartstore.naver.com/faq/content.help?faqId=5004" rel="nofollow noopener" target="_blank">등급 기준</a>, 수수료의 종류(판매수수료·Npay 과금 기준): <a href="https://help.sell.smartstore.naver.com/faq/content.help?faqId=3558" rel="nofollow noopener" target="_blank">help.sell.smartstore.naver.com</a>, 반품안심케어 공식 안내: <a href="https://campaign2.naver.com/feefree_care_seller/" rel="nofollow noopener" target="_blank">campaign2.naver.com</a>, 반품관리(자동 환불 기준): <a href="https://help.sell.smartstore.naver.com/faq/content.help?faqId=3879" rel="nofollow noopener" target="_blank">help.sell.smartstore.naver.com</a>.</li>
+            <li><strong>쿠팡·로켓그로스</strong> — 로켓그로스 비용·수수료(입출고 600~1,375원·배송 1,350~5,600원, 30/45일 무료, 반품 회수 월 20건 무료, 세이버): <a href="https://marketplace.coupang.com/rocketgrowth-fee-after-zerocostpromotion" rel="nofollow noopener" target="_blank">marketplace.coupang.com</a>, 배송 방법 및 로켓그로스 비교: <a href="https://marketplace.coupang.com/mba/fulfillment" rel="nofollow noopener" target="_blank">marketplace.coupang.com</a>, 쿠팡 수수료 안내(판매수수료 4~10.9%·서비스 이용료 월 55,000원): <a href="https://marketplace.coupang.com/guide-blog/guide-news6" rel="nofollow noopener" target="_blank">marketplace.coupang.com</a>.</li>
+            <li><strong>eBay·Payoneer·Gumroad</strong> — eBay 판매 수수료표: <a href="https://www.ebay.com/help/selling/fees-credits-invoices/fee-tables?id=4822" rel="nofollow noopener" target="_blank">ebay.com</a>, eBay 셀러 수수료(13.6% 등): <a href="https://export.ebay.com/en/fees-regulations-policies/seller-fees/selling-fees-for-managed-payments-sellers/" rel="nofollow noopener" target="_blank">export.ebay.com</a>, eBay 국제 수수료(1.45%): <a href="https://export.ebay.com/en/fees-regulations-policies/seller-fees/international-fees/" rel="nofollow noopener" target="_blank">export.ebay.com</a>, eBay 코리아 수수료 안내: <a href="https://www.ebay.co.kr/knowledge/fee_ebayselling" rel="nofollow noopener" target="_blank">ebay.co.kr</a>, Payoneer 요금(한국어): <a href="https://www.payoneer.com/ko/about/pricing/" rel="nofollow noopener" target="_blank">payoneer.com</a>, Payoneer 외화 인출 안내: <a href="https://www.payoneer.com/ko/resources/how-to-use-payoneer/withdraw-local-currency-and-foreign-currency/" rel="nofollow noopener" target="_blank">payoneer.com</a>, Payoneer 연 계정 수수료: <a href="https://payoneer-ko.custhelp.com/app/answers/detail-eb/a_id/36782/" rel="nofollow noopener" target="_blank">payoneer-ko.custhelp.com</a>, Gumroad 요금(직접 판매 10%+$0.50, Discover 30%): <a href="https://gumroad.com/pricing" rel="nofollow noopener" target="_blank">gumroad.com</a>, Gumroad 수수료 도움말(카드 2.9%+$0.30 포함): <a href="https://gumroad.com/help/article/66-gumroads-fees" rel="nofollow noopener" target="_blank">gumroad.com</a>.</li>
+            <li><strong>외화·은행·환율</strong> — 국민은행 외화 환전 스프레드 안내: <a href="https://obank.kbstar.com/quics?articleId=545&amp;bbsMode=view&amp;boardId=&amp;page=C019777" rel="nofollow noopener" target="_blank">obank.kbstar.com</a>, 토스뱅크 외화통장 우대: <a href="https://www.tossbank.com/articles/preferential-exchange-rate" rel="nofollow noopener" target="_blank">tossbank.com</a>, 한국은행 기준환율: <a href="https://exchange.kfb.or.kr/page/on_commission.php" rel="nofollow noopener" target="_blank">exchange.kfb.or.kr</a>.</li>
+            <li><strong>통관·한중 FTA·KC</strong> — 관세청 구매대행 세액 계산: <a href="https://www.customs.go.kr/kcs/ad/tax/BuyTaxCalculation.do?mi=808" rel="nofollow noopener" target="_blank">customs.go.kr</a>, UNI-PASS 과세환율: <a href="https://unipass.customs.go.kr/clip/com/bsopcomn/baseinfo/otsd/COM0101049Q.do" rel="nofollow noopener" target="_blank">unipass.customs.go.kr</a>, 한중 FTA 협정 세율: <a href="https://seonhs.co.kr/fta/china" rel="nofollow noopener" target="_blank">seonhs.co.kr</a>, 1688 결제 수수료: <a href="https://utransfer.com/blog/1688-%ec%b9%b4%eb%93%9c%ea%b2%b0%ec%a0%9c/" rel="nofollow noopener" target="_blank">utransfer.com</a>, LCL 비용 비교: <a href="https://baedajipick.com/compare/lcl/" rel="nofollow noopener" target="_blank">baedajipick.com</a>, KC 인증 안내: <a href="https://brionpartners.co.kr/kc-certification-guide/" rel="nofollow noopener" target="_blank">brionpartners.co.kr</a>.</li>
+            <li><strong>ERP·SaaS</strong> — 플레이오토 요금: <a href="https://www.plto.com/introduction/Charge/?tabActive=0" rel="nofollow noopener" target="_blank">plto.com</a>, 이카운트 요금: <a href="https://www.ecount.com/kr/ecount/join/pricing" rel="nofollow noopener" target="_blank">ecount.com</a>, 이지어드민 요금: <a href="https://ezadmin.co.kr/sub_01_02.html" rel="nofollow noopener" target="_blank">ezadmin.co.kr</a>.</li>
+            <li><strong>시리즈 1~13일차(일관 기준)</strong> — <a href="simple-vs-general-taxpayer-vat.html">1일차 간이 vs 일반과세자 부가세·세액공제</a>, <a href="ecommerce-income-tax-saving-2027.html">2일차 2027년 종합소득세·필요경비·절세</a>, <a href="business-loan-policy-fund-margin.html">3일차 정책자금·사업자 대출 금리와 순마진</a>, <a href="business-card-vs-cash-sourcing-tax.html">4일차 사업자 카드 vs 현금 사입</a>, <a href="ebay-global-resell-payoneer-fx.html">5일차 eBay·Payoneer 외화정산</a>, <a href="3pl-fulfillment-vs-rocket-growth-cost.html">6일차 3PL vs 로켓그로스 물류비</a>, <a href="smartstore-quick-settlement-cashflow.html">7일차 스마트스토어 빠른정산·선정산</a>, <a href="roas-ad-spend-tax-deduction-margin.html">8일차 광고비 세금계산서·손익분기 ROAS</a>, <a href="sourcing-import-customs-vat-cost.html">9일차 해외 사입 관세·수입 부가세·총착지가</a>, <a href="yellow-umbrella-irp-tax-saving.html">10일차 노란우산 vs IRP·연금저축</a>, <a href="seller-insurance-pl-fire-nhis.html">11일차 PL·화재보험과 지역 건보료</a>, <a href="seller-erp-inventory-saas-roi.html">12일차 엑셀 vs 재고관리·ERP SaaS</a>, <a href="return-rate-hidden-cost-reseller.html">13일차 반품·교환 손실 충당금</a>.</li>
+          </ul>
+          <p>이 글의 5개 사례는 모두 <strong>가정</strong>입니다. 사례 1의 원가율 40%·반품률 5%·월 60시간, 사례 2의 원가율 50%·반품률 8%·광고비 1,200만 원·ROAS 450%, 사례 3의 원가율 42%·반품률 12%·광고비 2,400만 원·임차 월 50만 원, 사례 4의 FOB $6.00·운임 $7,200·보험 $300·물류·통관 2,472,200원·KC 400만 원 3년 상각, 사례 5의 환율 1,340원·실물 원가 35%·국제 배송 $6·광고 4%는 계산을 위한 예시값이며, 여기에 쓰인 <strong>공통 계수</strong>(택배 2,727.27원·포장 363.64원·인건비 1,961.67원·폐기 272.73원·노란우산 600/500/400/200만·IRP 900만·건보 7.19%·장기요양 13.90%·재산점수 211.5원·기본공제 150만)는 2027년 1월 1일 기준 확정치입니다. 실제 값은 본인 판매자센터와 장부로 다시 계산하고, 세무·건보 처리는 세무사·국민건강보험공단 확인을 거치세요.</p>
+          <p>이 글로 2026-12-18부터 시작한 <strong>2주(14편) 마진 계산기 콘텐츠 시리즈를 마칩니다</strong>. 1일차 과세유형 선택부터 14일차 실전 시뮬레이션·FAQ까지 순서대로 읽으면, 수수료·세금·물류·보험·반품·환율이 얽힌 어떤 셀러 구조라도 같은 워터폴로 계산할 수 있습니다. 관련 글로 <a href="../guide.html">마켓별 수수료 가이드</a>, <a href="../index.html#compare">마켓별 비교</a>, <a href="../index.html#faq">자주 묻는 질문</a>이 있습니다.</p>
+          <p style="margin-top:16px"><a class="btn btn-primary" href="../index.html#calculator">계산기로 돌아가 내 마진 계산하기 →</a></p>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="logo" href="../index.html">
+            <span class="logo-mark" aria-hidden="true">₩</span>
+            <span class="logo-text"><small>PlanRoad Tools</small><b>셀러 마진 계산기</b></span>
+          </a>
+          <p>리셀러·스마트스토어·디지털 셀러가 수수료와 세금을 빼고 실제 남는 돈을 바로 확인할 수 있도록 만든 무료 계산 도구입니다.</p>
+          <p class="footer-disclaimer">이 사이트는 쿠팡, 네이버, 11번가, G마켓, 옥션, 토스페이먼츠, KG이니시스, 포트원, 오늘의집, 크림(KREAM), 번개장터, Gumroad, Etsy, eBay, Adobe Stock, Payoneer와 제휴하거나 후원받지 않은 독립 도구입니다. 모든 상표는 각 권리자에게 있습니다. 계산 결과와 가이드 내용은 참고용 정보이며 법적·세무 조언이 아닙니다.</p>
+        </div>
+        <div>
+          <h3>메뉴</h3>
+          <ul class="footer-links">
+            <li><a href="../index.html#calculator">마진 계산기</a></li>
+            <li><a href="../index.html#compare">마켓별 비교</a></li>
+            <li><a href="../guide.html">수수료 가이드</a></li>
+            <li><a href="../index.html#faq">자주 묻는 질문</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>사이트 정보</h3>
+          <ul class="footer-links">
+            <li><a href="../about.html">서비스 소개</a></li>
+            <li><a href="../contact.html">문의하기</a></li>
+            <li><a href="../privacy.html">개인정보처리방침</a></li>
+            <li><a href="../terms.html">이용약관</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-info" style="margin-top:22px">
+        <strong>운영</strong> 씨탑 · 대표 최민준 · 사업자등록번호 619-05-11117 · 통신판매업 신고 2024-고양일산서-1197<br>
+        <strong>사업장</strong> 경기도 고양시 일산서구 산현로15, 5층 502호-B05호 · <strong>이메일</strong> <a href="mailto:contact@byulun.com">contact@byulun.com</a>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026–2027 PlanRoad Tools. All rights reserved.</span>
+        <span>종합·사례 기준일: 2027-01-01 · 소득세법·부가가치세법·조세특례제한법·국민건강보험법·노인장기요양보험법 시행령(대통령령 제37003호)·보건복지부고시 제2026-280호와 각 플랫폼 공식 안내 확인 기준</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
